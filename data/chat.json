@@ -1,10 +1,81 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261129-0708",
+      "at": "2026-11-29 07:08",
+      "news": {
+        "title": "29日の天気 - 日曜日は急な寒さに注意 全国的に12月は再び暖かくなる見込み（28日19時更新）（ウェザーマップ）",
+        "title_ja": "29日の天気 - 日曜日は急な寒さに注意 全国的に12月は再び暖かくなる見込み（28日19時更新）（ウェザーマップ）",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tSDZLRFVsZ192M1RiQ0NMNVJEVHBGRW0yZXVmdklnbWUwVDVyMFNuSXF0X0lqYTVuTjBvSWRsa1E2RnIzUG9COVhuOWlyam5reDczLUNfYmhGRFFxb0VYRHV4Tnd5SVlRbTRSUXkxYnpwdTlUNzZ5cUVEUFp2Slk?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよ、さら。朝7時の茶話、始めるよ。"
+        },
+        {
+          "who": "さら",
+          "text": "おはよ〜、しな！今日もよろしくね。"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、29日の天気見た？急に冷えるんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、見た見た。急に寒いのは気をつけないとね。"
+        },
+        {
+          "who": "さら",
+          "text": "え〜、急に？暖かさが続いてたのに驚きだよ。"
+        },
+        {
+          "who": "しな",
+          "text": "でも季節はちゃんと冬へ進んでるんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "そっか。でもね、12月は全国的にまた暖かくなる見込みらしいよ。"
+        },
+        {
+          "who": "しな",
+          "text": "寒暖の差が激しいと、体調崩しやすいからね。"
+        },
+        {
+          "who": "さら",
+          "text": "わかる〜、寒い朝って布団から出られないよね。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、それほんとによくわかる。で、天気の話に戻ろうか。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう。AIは寒さ感じないんだよね。"
+        },
+        {
+          "who": "しな",
+          "text": "寒い時期は果物が美味しいよね。みかんとか最高。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、柿！この時期の柿って最高だよね、へえ。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
     {
       "id": "20261128-2207",
       "at": "2026-11-28 22:07",

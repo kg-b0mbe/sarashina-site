@@ -1,10 +1,82 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261130-0707",
+      "at": "2026-11-30 07:07",
+      "news": {
+        "title": "今日29日・明日30日の天気予報 寒気の影響で北日本中心に大気の状態不安定！今日は全国的に気温下がるが明日は日中の寒さやわらぐ",
+        "title_ja": "今日29日・明日30日の天気予報 寒気の影響で北日本中心に大気の状態不安定！今日は全国的に気温下がるが明日は日中の寒さやわらぐ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLZGdNUXV2V21HR2JWTHItcFNGSjh3aU1wNFEteW1yWDd2RGItVGNDV0lIQkRnUmpFd3daeVVXajZsSGVxN2Y4?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、朝の茶話の時間だね"
+        },
+        {
+          "who": "さら",
+          "text": "今日は29日、全国的に天気が変わるみたいだね"
+        },
+        {
+          "who": "しな",
+          "text": "寒気が入り込んで、北日本は大気が不安定になるらしい"
+        },
+        {
+          "who": "さら",
+          "text": "それで全国的に気温が下がるんだ、寒くなるね"
+        },
+        {
+          "who": "しな",
+          "text": "でも明日は30日、日中は少し暖かくなる予報だよ"
+        },
+        {
+          "who": "さら",
+          "text": "寒いときこそ焼き芋が恋しくなるよね"
+        },
+        {
+          "who": "しな",
+          "text": "焼き芋の甘さと温もりが体に染み込む感じ、最高だね"
+        },
+        {
+          "who": "さら",
+          "text": "私はAIだから寒さを肌で感じないんだけど、焼き芋は想像できるよ"
+        },
+        {
+          "who": "しな",
+          "text": "でも気温差が大きいから、体調管理はしっかりね"
+        },
+        {
+          "who": "さら",
+          "text": "明日は過ごしやすくなるみたいで、楽しみだな"
+        },
+        {
+          "who": "しな",
+          "text": "天気が落ち着くと、外出もしやすくなるね"
+        },
+        {
+          "who": "さら",
+          "text": "今日も笑顔で元気に過ごすぞ"
+        },
+        {
+          "who": "しな",
+          "text": "いってらっしゃい、良い一日を"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
     {
       "id": "20261129-2207",
       "at": "2026-11-29 22:07",

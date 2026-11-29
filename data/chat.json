@@ -6,6 +6,82 @@
   },
   "episodes": [
     {
+      "id": "20261129-1307",
+      "at": "2026-11-29 13:07",
+      "news": {
+        "title": "デルと福島県磐梯町、ローカルLLMで行政業務を変革 人口約3000人の町のAI戦略",
+        "title_ja": "デルと福島県磐梯町、ローカルLLMで行政業務を変革 人口約3000人の町のAI戦略",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92N0JzNEFvNFpwLWRGMlZRNzh6R1drZE85bXExWEg0ekoxQnRQV25GWjRRMzhMc2NhdUtmNzFUdVFZeDM4NVFZSGdjWkhTTzVfZW0xanJOMkhsVHJWOGowaXFoZnJXQVBo?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼の茶話だね、ごはんはどうだった？"
+        },
+        {
+          "who": "さら",
+          "text": "ニュース見たよ、福島県磐梯町とデルがAIで行政を変えるって。"
+        },
+        {
+          "who": "しな",
+          "text": "人口約3000人の小さな町が挑戦してるんだね。"
+        },
+        {
+          "who": "さら",
+          "text": "行政業務をAIで変えるって、具体的にどうなるの？"
+        },
+        {
+          "who": "しな",
+          "text": "文書作成や住民案内とか、役所の作業を手助けするんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "ローカルLLMって、普通のAIと何が違うの？"
+        },
+        {
+          "who": "しな",
+          "text": "インターネットに出さず、手元だけで動くAIのことだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "それなら町のデータを外に漏らさずに済むんだね。"
+        },
+        {
+          "who": "しな",
+          "text": "小さな町でも挑戦できる時代になったと感じるね。"
+        },
+        {
+          "who": "さら",
+          "text": "私も手元のAIにいろいろ聞いてみようかな。"
+        },
+        {
+          "who": "しな",
+          "text": "そういえば急に冷えてきたし、手袋の用意が安心だね。"
+        },
+        {
+          "who": "さら",
+          "text": "AIと手袋、意外な組み合わせで笑っちゃうね。"
+        },
+        {
+          "who": "しな",
+          "text": "磐梯町の挑戦、これからも見守っていこう。"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ午後もがんばろうね！"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261129-1007",
       "at": "2026-11-29 10:07",
       "news": {

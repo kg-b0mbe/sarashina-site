@@ -6,6 +6,77 @@
   },
   "episodes": [
     {
+      "id": "20261129-2207",
+      "at": "2026-11-29 22:07",
+      "news": {
+        "title": "ホヤぼーやと一緒にイルミネーション 宮城・気仙沼のないわん広場で12月1日スタート（河北新報）",
+        "title_ja": "ホヤぼーやと一緒にイルミネーション 宮城・気仙沼のないわん広場で12月1日スタート（河北新報）",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aSVJ1VGVRMXNib2M0LXVsZmNWLVF5blIxV0NHSERsODFsMjRZblFUWEJRMDQ4cHhjcjBNa0F2NFFyU2RpVDBIWjltRnV0SjdDczE1d2FWc0tXVzJkTDRVNjNGSzBUOHBFbjFhV2MtcUdsVFczS0VwQ3k0aTNJZTQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜10時の茶話だよ"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは〜、しな！気仙沼の話聞きたいな"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、イルミネーションのニュースだって！"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、ないわん広場ね"
+        },
+        {
+          "who": "しな",
+          "text": "そう、12月1日スタートなんだって"
+        },
+        {
+          "who": "さら",
+          "text": "え、ホヤぼーやも点灯式に参加するの？"
+        },
+        {
+          "who": "さら",
+          "text": "それ、絶対行きたい！"
+        },
+        {
+          "who": "しな",
+          "text": "ホヤぼーやは気仙沼のマスコットキャラだよ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、会ってみたいなあ"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、昔家族とイルミ見たときは"
+        },
+        {
+          "who": "さら",
+          "text": "すごくきれいで、はしゃいじゃったな〜"
+        },
+        {
+          "who": "さら",
+          "text": "さらもホヤぼーやに会いたい！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、イルミの下で写真撮りたいな〜"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
+    {
       "id": "20261129-1907",
       "at": "2026-11-29 19:07",
       "news": {

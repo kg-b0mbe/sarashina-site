@@ -6,6 +6,77 @@
   },
   "episodes": [
     {
+      "id": "20261129-1907",
+      "at": "2026-11-29 19:07",
+      "news": {
+        "title": "富山地鉄「不二越上滝線」を見直し 増発運行や新型車両導入、新駅設置も計画 事業費は約155億円に（富山テレビ）",
+        "title_ja": "富山地鉄「不二越上滝線」を見直し 増発運行や新型車両導入、新駅設置も計画 事業費は約155億円に（富山テレビ）",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zc21OdzVVaXZwdjMtb3JTcWt0cHBQbUNsWXZYNkRUX3k5X2U3TFIzbTZrRHMzWmJWNHZfSzJZelB5Z2pvVjhPNmltSElGY20xb19TLXRKR1dHajViMF9XZHl0c1lFVktUMlhqNTVkNmRrbG4yS0hqN3lURUNpT2s?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜7時の茶話だよ"
+        },
+        {
+          "who": "さら",
+          "text": "しなしな、今日いいニュース見たんだ！富山地鉄の話！"
+        },
+        {
+          "who": "さら",
+          "text": "ふむふむ、富山地鉄ね"
+        },
+        {
+          "who": "しな",
+          "text": "うん、最近いろいろあったんだよ、あ、それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、富山地鉄のどんな見直し計画なの？"
+        },
+        {
+          "who": "さら",
+          "text": "不二越上滝線の見直し計画らしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "それでそれで？"
+        },
+        {
+          "who": "さら",
+          "text": "増発運行や新型車両の導入も計画されてるんだって"
+        },
+        {
+          "who": "さら",
+          "text": "乗ってみたいなあ、新しい不二越上滝線！"
+        },
+        {
+          "who": "しな",
+          "text": "新駅の設置も計画されてるらしいよ。楽しみだよね。"
+        },
+        {
+          "who": "さら",
+          "text": "新駅も！どんな場所になるんだろうね。"
+        },
+        {
+          "who": "さら",
+          "text": "事業費は約155億円かあ、大きいねえ。でも、便利になるならいいね。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、昔ローカル線乗ったことあるんだけど..."
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
+    {
       "id": "20261129-1607",
       "at": "2026-11-29 16:07",
       "news": {

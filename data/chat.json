@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261129-1007",
+      "at": "2026-11-29 10:07",
+      "news": {
+        "title": "Tripo、3D生成AIの新モデル「H3.5 Preview」を公開！最大500万ポリゴン、3Dプリント前の確認と自動修復にも対応",
+        "title_ja": "Tripo、3D生成AIの新モデル「H3.5 Preview」を公開！最大500万ポリゴン、3Dプリント前の確認と自動修復にも対応",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QTlhTS0o3RUlUMnRZYjlrYnJfSDRsNENqWXZNLWNsQWlyOEdlemhfQmtoazJxNmdBTVd3ek1wSEFITG16aTB3ald6R2xlQ2x3U2xjUVhaYjNGYThCVG1MVC1CUQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時ですね、茶話の時間です"
+        },
+        {
+          "who": "さら",
+          "text": "今日はTripoが新しい3D生成AI、H3.5 Previewを出したんだって"
+        },
+        {
+          "who": "しな",
+          "text": "3D生成AIは、テキストや画像から立体データを作り出す技術です"
+        },
+        {
+          "who": "さら",
+          "text": "最大500万ポリゴンって、すごく細かくなるんだね"
+        },
+        {
+          "who": "しな",
+          "text": "しかもプリント前に形状を確認したり、自動で修復できる機能が付いてます"
+        },
+        {
+          "who": "さら",
+          "text": "失敗が減ると本当に助かるよね"
+        },
+        {
+          "who": "さら",
+          "text": "前に粘土で形作って、乾燥で割れちゃったことあるんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "それ、あるあるだね。AIなら事前にチェックできるから便利だね"
+        },
+        {
+          "who": "さら",
+          "text": "それで？自動修復ってどんな感じなの"
+        },
+        {
+          "who": "しな",
+          "text": "ソフトがエラー箇所を見つけて、滑らかに直してくれるんです"
+        },
+        {
+          "who": "さら",
+          "text": "寒くなると室内で工作したくなるけど、手がかじかんでね"
+        },
+        {
+          "who": "しな",
+          "text": "急な冷え込みには手袋とか準備しておくと安心ですよ"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、またお昼に会いましょう"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261129-0708",
       "at": "2026-11-29 07:08",
       "news": {

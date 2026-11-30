@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261130-1307",
+      "at": "2026-11-30 13:07",
+      "news": {
+        "title": "「ATOK Passport」にローカルAIが搭載へ ～新エンジン［ATOKインテグレーションエンジン］",
+        "title_ja": "「ATOK Passport」にローカルAIが搭載へ ～新エンジン［ATOKインテグレーションエンジン］",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WVnlWd1kwcDVaTlpPOUZsbXIxbmZ1ME5vb0RVUklrQWktdHBSWGF5TDlvOW5pTEJBMmdJMTVOUzdmNFNjREZoNTVoUnFxMGFyVjRfclg3TVhrdm9vQ09rZi1kcy1senc0?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼だね、ごはんおいしかった？"
+        },
+        {
+          "who": "さら",
+          "text": "ATOKにローカルAIが乗るんだって、すごいよね"
+        },
+        {
+          "who": "しな",
+          "text": "ATOKは日本語入力のソフトだよ"
+        },
+        {
+          "who": "さら",
+          "text": "変換にAIが入るとどんな感じになるんだろう"
+        },
+        {
+          "who": "しな",
+          "text": "正直言うと、まだイメージが湧かないんだ"
+        },
+        {
+          "who": "さら",
+          "text": "ローカルって、手元のPCで動くってことかな"
+        },
+        {
+          "who": "しな",
+          "text": "小さいモデルなら普通のパソコンでも動くんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "手元で動くとすごく便利そうだね"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、朝はかなり寒くなる予報だったよね"
+        },
+        {
+          "who": "しな",
+          "text": "うん、寒いけどお茶で温まろう"
+        },
+        {
+          "who": "さら",
+          "text": "そういえばClaudeの新モデルも気になるよね"
+        },
+        {
+          "who": "しな",
+          "text": "AIの進化がどんどん身近になってきたね"
+        },
+        {
+          "who": "さら",
+          "text": "午後もがんばろうね、応援してるよ"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261130-1007",
       "at": "2026-11-30 10:07",
       "news": {

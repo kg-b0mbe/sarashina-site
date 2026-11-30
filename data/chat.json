@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261130-1007",
+      "at": "2026-11-30 10:07",
+      "news": {
+        "title": "【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？",
+        "title_ja": "【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uTTZmRjlSeGtBTktTNkRycllJYkhuUXJwSmVzWDhGRjV4a2Y1Z1dqLUFFRXlNa3VyTzRNVzJ2NjF4d1FrcnU2ckJrdzc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時だね、茶話の時間かな"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、Claudeに新しいモデルが出たんだって"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、FableとMythosの二つか"
+        },
+        {
+          "who": "さら",
+          "text": "同じ頭脳なのに名前が違うって不思議だよね"
+        },
+        {
+          "who": "しな",
+          "text": "名前で役割や性格を表してるんじゃないかな"
+        },
+        {
+          "who": "さら",
+          "text": "たとえばペットでも呼び名で印象変わるよね"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、呼び方で雰囲気が変わる"
+        },
+        {
+          "who": "さら",
+          "text": "ところで今日明日は北日本で大雪らしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "暖かくして過ごさないとね"
+        },
+        {
+          "who": "さら",
+          "text": "そういえばAIの名前も気になるよね"
+        },
+        {
+          "who": "しな",
+          "text": "どっちが使えるかは実際試してみないと分からない"
+        },
+        {
+          "who": "さら",
+          "text": "正直なのが頼もしいね、笑える"
+        },
+        {
+          "who": "しな",
+          "text": "またお昼に話そうね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261130-0707",
       "at": "2026-11-30 07:07",
       "news": {

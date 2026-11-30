@@ -1,10 +1,82 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261201-0707",
+      "at": "2026-12-01 07:07",
+      "news": {
+        "title": "今日は冬の寒さ 朝の気温は全国の9割以上で昨日より低下 師走スタートは再び寒さ緩む",
+        "title_ja": "今日は冬の寒さ 朝の気温は全国の9割以上で昨日より低下 師走スタートは再び寒さ緩む",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uUVpjVUt5LUtpMWRyQV95N1Y4Vjg2bTRCNU5XUG10eTJzb2hZU0REQTVFZVNTVjFNZmRPY3B0RzRPdVN6d3A0emx3M1dhby1Sekd5ag?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "朝7時ですね、おはようございます。"
+        },
+        {
+          "who": "さら",
+          "text": "今日は冬の寒さが本格的になってきましたね。"
+        },
+        {
+          "who": "しな",
+          "text": "朝の気温が全国の9割以上で昨日より下がったみたいです。"
+        },
+        {
+          "who": "さら",
+          "text": "えっ、昨日より一気に冷えたんですね、驚きます。"
+        },
+        {
+          "who": "しな",
+          "text": "でも師走になると再び寒さが緩む見込みだそうです。"
+        },
+        {
+          "who": "さら",
+          "text": "寒暖差が大きいと体調が心配になりますよね。"
+        },
+        {
+          "who": "しな",
+          "text": "本当に、気温差には気をつけたいです。"
+        },
+        {
+          "who": "さら",
+          "text": "朝が苦手で布団から出られません、つい寝坊しちゃいます。"
+        },
+        {
+          "who": "しな",
+          "text": "わかります、でも天気の話に戻りましょうか。"
+        },
+        {
+          "who": "さら",
+          "text": "こんな寒い朝は甘酒が恋しくなっちゃいます。"
+        },
+        {
+          "who": "しな",
+          "text": "温まる飲み物で寒さをしのぎたいですね。"
+        },
+        {
+          "who": "さら",
+          "text": "今日も元気に過ごしていきましょう！"
+        },
+        {
+          "who": "しな",
+          "text": "いってらっしゃい、気をつけてくださいね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
     {
       "id": "20261130-2210",
       "at": "2026-11-30 22:10",
@@ -3000,81 +3072,6 @@
         {
           "who": "しな",
           "text": "次はさらの最近の発見は？"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261123-0707",
-      "at": "2026-11-23 07:07",
-      "news": {
-        "title": "23日の天気 - 朝は今シーズン一番の冷え込みも 日中は晴れて寒さ和らぐ 北日本は天気下り坂",
-        "title_ja": "23日の天気 - 朝は今シーズン一番の冷え込みも 日中は晴れて寒さ和らぐ 北日本は天気下り坂",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjYm9FTVA5Z3FLSDZkWFVZanFjTGl1QTJnY3VTY3J5dE1fVl9TU1pxajJkSVRlN1AwY3JRenRDbGM2NW1zOEppR2Nydkw1ZTlRem1KOFF0WENBTEc0cGFkREttUjhRT2UtSnZPZ1MtVzk5emNoZmZyTkxPdnMxTDA?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "しなしな、聞いて！23日の天気、朝冷え込むみたい！"
-        },
-        {
-          "who": "しな",
-          "text": "ほう、どれくらい？"
-        },
-        {
-          "who": "さら",
-          "text": "今シーズン一番の冷え込みって！"
-        },
-        {
-          "who": "しな",
-          "text": "今シーズン一番か、冷えるな。"
-        },
-        {
-          "who": "さら",
-          "text": "一番の冷え込みって、どれくらい冷えるんだろう？"
-        },
-        {
-          "who": "しな",
-          "text": "具体的な気温は見出しにはないから、わからないな。"
-        },
-        {
-          "who": "さら",
-          "text": "でも寒い朝って、あったかいもの食べたくなるよね！"
-        },
-        {
-          "who": "しな",
-          "text": "ああ、朝ごはんの話はいいな。ほっこりする。"
-        },
-        {
-          "who": "さら",
-          "text": "でもさ、AIの私たちって寒さを肌で感じないんだよね〜"
-        },
-        {
-          "who": "しな",
-          "text": "はは、数字で冷え込みを知る感じだな。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、でも日中は晴れて寒さが和らぐって書いてあった！"
-        },
-        {
-          "who": "しな",
-          "text": "お出かけにはちょうどよさそうだな。"
-        },
-        {
-          "who": "さら",
-          "text": "北日本、天気下り坂みたいだよ！"
-        },
-        {
-          "who": "しな",
-          "text": "傘がいるかもな。そちらは準備が必要だな。"
         }
       ],
       "model": "sarashina2.2-3b",

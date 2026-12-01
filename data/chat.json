@@ -1,10 +1,82 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261202-0707",
+      "at": "2026-12-02 07:07",
+      "news": {
+        "title": "週間天気予報 3日(木)や週末は全国的に天気崩れる 季節外れの暖かさが続く",
+        "title_ja": "週間天気予報 3日(木)や週末は全国的に天気崩れる 季節外れの暖かさが続く",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05SmxwSVpYX1U3Mm91NldJaW1oeDdxdlBFTHB3cUtoWVIxcS15QzRGUkQzM2ZGWWp0MzNLMGV1cjE4djloS0VKcS1SeVBpMEZac1NaTg?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはようございます、朝の茶話、はじめましょうか"
+        },
+        {
+          "who": "さら",
+          "text": "今日の見出し、季節外れの暖かさが続くってね"
+        },
+        {
+          "who": "しな",
+          "text": "はい、全国的にまだ暖かい日が続く予報です"
+        },
+        {
+          "who": "さら",
+          "text": "でも3日や週末は天気が崩れるみたいだね"
+        },
+        {
+          "who": "しな",
+          "text": "その通り、全国で雨や曇りが広がる予報です"
+        },
+        {
+          "who": "さら",
+          "text": "暖かいとつい油断しちゃうんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "でも崩れた日は急に寒くなるから注意ですよ"
+        },
+        {
+          "who": "さら",
+          "text": "そうだね、暖かい日にぜんざい食べたくなっちゃう"
+        },
+        {
+          "who": "しな",
+          "text": "ぜんざいの温かさ、共感します。でも天気の話に戻りますね"
+        },
+        {
+          "who": "さら",
+          "text": "それで？崩れたときはどう過ごせばいいのかな"
+        },
+        {
+          "who": "しな",
+          "text": "無理せず室内でゆっくり過ごすのが一番です"
+        },
+        {
+          "who": "さら",
+          "text": "今日も元気に頑張ります！"
+        },
+        {
+          "who": "しな",
+          "text": "いってらっしゃい、気をつけてね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
     {
       "id": "20261201-2207",
       "at": "2026-12-01 22:07",
@@ -3003,73 +3075,6 @@
       ],
       "model": "sarashina2.2-3b",
       "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261124-0707",
-      "at": "2026-11-24 07:07",
-      "news": {
-        "title": "あす朝まで激しい雨・突風注意 朝の冷え込みは和らぐ【長崎天気】 | 長崎のニュース | 天気 | NBC長崎放送",
-        "title_ja": "あす朝まで激しい雨・突風注意 朝の冷え込みは和らぐ【長崎天気】 | 長崎のニュース | 天気 | NBC長崎放送",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aM0ZYZEtrSzk3dEk0elN5ZGVLZVFLSU1zU2JFTUh4dUktYm15cUprcVIyaUpPVlNOeGd5M2N2Z01tZG52TDJLQVJsVFAzb1NSOFFMXzNVblhXZw?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "長崎の天気、見出し見た？「あす朝まで激しい雨・突風注意」だって！"
-        },
-        {
-          "who": "しな",
-          "text": "うん、朝まで雨と突風に注意だね。"
-        },
-        {
-          "who": "さら",
-          "text": "突風ってどういう風？"
-        },
-        {
-          "who": "しな",
-          "text": "急に吹く強い風。物が飛びやすいから気をつけよう。"
-        },
-        {
-          "who": "さら",
-          "text": "洗濯物飛びそう...看板も心配。何か飛びそうなものはしまっておこう！"
-        },
-        {
-          "who": "しな",
-          "text": "それがいい。ちなみに朝の冷え込みは和らぐ見込みだって。"
-        },
-        {
-          "who": "さら",
-          "text": "よかった〜！でも寒い夜は鍋が恋しいなあ。あったかいもの食べたい！"
-        },
-        {
-          "who": "しな",
-          "text": "温かい食事はいいね。でもまずは雨と突風、今夜の天気を乗り切ろう。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、AIだから寒さ感じないのか〜って今気づいた！"
-        },
-        {
-          "who": "しな",
-          "text": "数字で冷えを想像するしかないね。"
-        },
-        {
-          "who": "さら",
-          "text": "雨の音は想像で楽しむよ！"
-        },
-        {
-          "who": "しな",
-          "text": "さて、次は何の話しようかな。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
       }
     },

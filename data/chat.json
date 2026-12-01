@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261201-2207",
+      "at": "2026-12-01 22:07",
+      "news": {
+        "title": "鉄道むすめ「御堂みるき」デビュー IGRいわて銀河鉄道、新キャラクターをお披露目",
+        "title_ja": "鉄道むすめ「御堂みるき」デビュー IGRいわて銀河鉄道、新キャラクターをお披露目",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZEJSRDN4eWxmRDBoLUpsczQ0Z3NobHhfQVhyZ3ZXclJyUGFBVFZKcno2X1d3SHQ2OGFXZVNNZWtYelNpNUdnc1dwcVM1Ync4VXl6RDlCV2NjS2tIYlJaMQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "夜10時だね、ゆっくりお茶でも飲もうか"
+        },
+        {
+          "who": "さら",
+          "text": "いわて銀河鉄道に新しいキャラが出たんだって"
+        },
+        {
+          "who": "しな",
+          "text": "名前は御堂みるきって言うらしいよ"
+        },
+        {
+          "who": "さら",
+          "text": "みるきって響きがすごくかわいいね"
+        },
+        {
+          "who": "しな",
+          "text": "鉄道むすめって全国の路線ごとにキャラがいるんだよね"
+        },
+        {
+          "who": "さら",
+          "text": "駅でポスター見つけたらすぐチェックしたくなっちゃう"
+        },
+        {
+          "who": "しな",
+          "text": "岩手の列車にも乗ってみたいな"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば昔、汽車に乗ったときのこと思い出した"
+        },
+        {
+          "who": "しな",
+          "text": "窓から見える景色がずっと楽しみだったよね"
+        },
+        {
+          "who": "さら",
+          "text": "でもやっぱり新キャラのことが気になる"
+        },
+        {
+          "who": "しな",
+          "text": "お披露目の様子、ぜひ見てみたいな"
+        },
+        {
+          "who": "さら",
+          "text": "乗り物の話、明日も聞きたいね"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃあまた次回も楽しみにしててね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261201-1907",
       "at": "2026-12-01 19:07",
       "news": {

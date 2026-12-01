@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261201-1307",
+      "at": "2026-12-01 13:07",
+      "news": {
+        "title": "AIモデルの「内部活性化」を直接監視するプローブをReflection AIが公開 — オープンウェイトモデルの安全基準をNISTに提案",
+        "title_ja": "AIモデルの「内部活性化」を直接監視するプローブをReflection AIが公開 — オープンウェイトモデルの安全基準をNISTに提案",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01aUZSOUtkeG1LM3BUcTJadUR2dWVWd2VPM3Q3aWNtSzhUc2c5OGlYTHA3R0hLTmViSURfQlV2RWNYbmFXeW1jYS1uQUsxVWgySk5wN0dVck9PNlgteURZN3Y0LVFLQV9hN0NrVTV3?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "昼の茶話、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "AIの内部活性化を監視するプローブが公開されたってニュース見たよ"
+        },
+        {
+          "who": "しな",
+          "text": "要はAIが考えている途中の信号のことだよ"
+        },
+        {
+          "who": "さら",
+          "text": "それってAIの心の中をのぞくみたいな感覚かな？"
+        },
+        {
+          "who": "しな",
+          "text": "まさに、異常が出てないかチェックするのが目的だね"
+        },
+        {
+          "who": "さら",
+          "text": "オープンウェイトモデルの安全性基準をNISTに提案する動きもあるんだって"
+        },
+        {
+          "who": "しな",
+          "text": "標準化が進むと安心だね、興味あるよ"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば健康診断で体の中身をのぞかれるの、ちょっとドキドキするよね"
+        },
+        {
+          "who": "しな",
+          "text": "わかる、でも結果が分かれば安心できるから大事だよね"
+        },
+        {
+          "who": "さら",
+          "text": "小さなモデルならパソコンでも手軽に動かせるらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "朝は寒いから暖かいコーヒーが欲しくなるね"
+        },
+        {
+          "who": "さら",
+          "text": "師走で忙しいけど、お互い頑張ろうね"
+        },
+        {
+          "who": "しな",
+          "text": "午後もがんばろうね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261201-1009",
       "at": "2026-12-01 10:09",
       "news": {

@@ -6,6 +6,56 @@
   },
   "episodes": [
     {
+      "id": "20261201-1009",
+      "at": "2026-12-01 10:09",
+      "news": {
+        "title": "Anthropic、新モデルが将来のAI改善に使われるまで14日間待つ実験を開始",
+        "title_ja": "Anthropic、新モデルが将来のAI改善に使われるまで14日間待つ実験を開始",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUw5N1N4RFVDX1JEcnlzakhFcWM3TlppbUtCbHF6R0p0eWdzeDlCOWN2SWo2YWh2SlV4ZmlqNHBpeUE5ZDM2bkN4LWswSDVzQUVSbUdyVW5lNUlGcHVKMDhvN0ZLT0F6a2tud3ZHQ0p4NnJBWWx0RmFHN3ZhblpPMXJRVmZfUEFIN3FMRVlLVWdxYUpqV2dKRlVwUQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "新しいAIモデルの話、聞いた？"
+        },
+        {
+          "who": "しな",
+          "text": "うん、Anthropicが新モデルの実験を始めたんだってね"
+        },
+        {
+          "who": "さら",
+          "text": "14日間待つらしいよ。何のためか知ってる？"
+        },
+        {
+          "who": "しな",
+          "text": "将来のAI改善に使うためらしい。小型モデルなら普通のパソコンでも動かせるみたい"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、身近な存在になる日も近いのかな？"
+        },
+        {
+          "who": "しな",
+          "text": "でも、AIの発展には責任も伴うよね。慎重に進めてほしいものだ"
+        },
+        {
+          "who": "さら",
+          "text": "そうだね、一緒に考えていこう！"
+        },
+        {
+          "who": "しな",
+          "text": "次の話題は何にしようかな？最近の本読んだ？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      }
+    },
+    {
       "id": "20261201-0707",
       "at": "2026-12-01 07:07",
       "news": {

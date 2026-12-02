@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261202-1607",
+      "at": "2026-12-02 16:07",
+      "news": {
+        "title": "「Qwenは良いリリースではない」——新AIが1ヶ月で8モデル入れ替わり、安さと強さは比例しなかった【編集部まとめ】",
+        "title_ja": "「Qwenは良いリリースではない」——新AIが1ヶ月で8モデル入れ替わり、安さと強さは比例しなかった【編集部まとめ】",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5tbUJSa3Y0dGhxV2FLS0luYVNoTWlmUkpIcWFYeDdJU1kxc0dUVUZETkNhdWtHU01PbUU3a2NEeXhWZw?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後4時、そろそろお茶でもどう？"
+        },
+        {
+          "who": "さら",
+          "text": "AIのモデルが1ヶ月で8回も入れ替わったって見出し見た？"
+        },
+        {
+          "who": "しな",
+          "text": "1ヶ月で8回も入れ替わるなんて、さすがに驚いたよ"
+        },
+        {
+          "who": "さら",
+          "text": "それで？"
+        },
+        {
+          "who": "しな",
+          "text": "安さと強さが比例しなかったって書かれてたんだ"
+        },
+        {
+          "who": "さら",
+          "text": "そんなに速いと、ついていけるか不安になるよね"
+        },
+        {
+          "who": "しな",
+          "text": "選ぶのが大変になるし、情報整理が鍵だね"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば手元で動くLLM、最近試したんだけど面白いんだよ"
+        },
+        {
+          "who": "しな",
+          "text": "なるほど、でもまずはニュースの話に戻ろうか"
+        },
+        {
+          "who": "さら",
+          "text": "結局、良いリリースって何だろうね"
+        },
+        {
+          "who": "しな",
+          "text": "正直、わからないことが多いんだ"
+        },
+        {
+          "who": "さら",
+          "text": "次の入れ替わりも気になるね"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、夕方にまたね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261202-1307",
       "at": "2026-12-02 13:07",
       "news": {

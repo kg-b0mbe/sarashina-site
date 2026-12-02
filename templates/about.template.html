@@ -39,9 +39,10 @@
   </div>
 </div>
 <main class="prose">
-  <h2>なぜ作ったのか</h2>
-  <p>海外の生成AIのニュースは毎日のように届きますが、日本で一から作られたAIの話題は、なかなか目に入りません。そこで、自分で調べたSarashinaのことを、あとで読み返しやすいようにまとめ始めました。せっかくなので公開して、お裾分けしています。</p>
-  <p>公式サイトや論文で発表されたことを、私が読み、調べ、手元で試したメモが元になっています。ニュースのように流れていくのではなく、少しずつ積み上がっていく帖（ノート）です。</p>
+  <h2>筆をとったわけ</h2>
+  <p>『更級日記』の作者は、都から遠い東国で育ち、「物語を読みたい」と願いつづけた人でした。都に上ってようやく手にした物語を、昼は一日じゅう、夜は目の覚めているかぎり読みふけったと書き残しています。</p>
+  <p>いまも、海の向こうの生成AIの便りは毎日のように届きますが、日本で一から作られたAIの便りは、遠くまではなかなか届きません。それなら、届いた便りを一つずつ書き留めておこう。そうして綴りはじめた覚え書きを、せっかくなのでお裾分けしています。</p>
+  <p>公式の発表や論文を読み、調べ、手元で試したことが元になっています。流れていく知らせではなく、少しずつ綴じ足していく帖（ノート）です。</p>
 
   <h2>名前と装い</h2>
   <p>Sarashinaの名は、平安時代の『更級日記』に由来します。『更級日記』は、竹芝という地名が歴史上初めて出てくる作品です。SB Intuitionsは、本社のある東京都港区竹芝の地から、世界で活用されるモデルを発信していくという意味を込めたと説明しています（<a href="https://www.sbintuitions.co.jp/news/press/20240614_01/" target="_blank" rel="noopener">2024年6月14日のプレスリリース</a>）。</p>
@@ -56,10 +57,10 @@
 
   <h2>Sarashinaが育てるサイト</h2>
   <p>このサイトの更新は、運営者の手元で動かしているSarashina2.2-3B（MITライセンス）が手伝っています。国産AIの情報サイトを、その国産AI自身が育てていく仕組みです。</p>
-  <p>運営者はDGX Sparkで動かしていますが、Sarashina2.2-3Bは小さなモデルです。llama.cppやLM Studioなどを使えば、メモリ8GBほどのふつうのパソコンでも動かせます（量子化したGGUF版で4GB前後）。</p>
+  <p>運営者はMac mini（メモリ16GB）で動かしています。Sarashina2.2-3Bは小さなモデルなので、llama.cppやLM Studioなどを使えば、メモリ8GBほどのふつうのパソコンでも動かせます（量子化したGGUF版で4GB前後）。茶話のあらすじを組み立てるGLMは大きなモデルなので、DGX Spark 2台で動かしています。</p>
   <div class="flow">
     <div><span class="who">Mac mini</span><b>新しい情報を集める</b>（Hugging Face・公式ブログ・ニュース・arXiv）</div>
-    <div><span class="who">DGX Spark</span><b>Sarashinaが下書きする</b>（名前・分類・日本語の要約、論文の解説）</div>
+    <div><span class="who">Mac mini</span><b>Sarashinaが下書きする</b>（名前・分類・日本語の要約、論文の解説）</div>
     <div><span class="who">Mac mini</span><b>関所で検証する</b>（項目・日付・出典・参照先）</div>
     <div><span class="who">人</span><b>確かめて承認する</b>（プルリクエストをマージすると公開）</div>
   </div>
@@ -70,8 +71,9 @@
   <dl class="credits">
     <dt>論文・AIの回</dt><dd>Sarashina3.2 mini thinking（SB Intuitionsの<a href="https://docs.sarashina.ai/" target="_blank" rel="noopener">Sarashinaサービス</a>のAPI、無償ベータ）が、あらすじからセリフを書きます。中身を外さない正確さが大事な回です。</dd>
     <dt>季節・世間話の回</dt><dd>GLMの下書きを、手元のSarashina2.2-3Bがさらとしなの口調に言い直します。くだけた楽しさが大事な回です。</dd>
+    <dt>声</dt><dd>できあがったセリフを、Sarashina3.2 TTS（同じくSarashinaサービスのAPI）が読み上げます。さらは明るめの女性の声、しなは男性の声です。音声は最近7日分だけを置き、それより前の回や音声のない回は、お使いの端末の読み上げで聴けます。</dd>
   </dl>
-  <p>どちらの回も、最後にGLMが「材料にない事実を足していないか」を確かめます。片方が使えないときはもう片方が受け持つので、茶話は止まりません。各回の下に、その回の担当を書いています。APIに送るのは、公開されているニュースの見出しと論文手帖の要約だけです。</p>
+  <p>どちらの回も、最後にGLMが「材料にない事実を足していないか」を確かめます。片方が使えないときはもう片方が受け持つので、茶話は止まりません。各回の下に、その回の担当を書いています。APIに送るのは、公開されているニュースの見出しと論文手帖の要約、それをもとに作ったセリフだけです。</p>
 
   <h2>ページの案内</h2>
   <div class="pages">
@@ -89,7 +91,8 @@
   <dl class="credits">
     <dt>文章の下書き・季節と世間話の茶話</dt><dd>Sarashina2.2-3B-instruct（SB Intuitions、MIT License）Built with Sarashina</dd>
     <dt>論文とAIの茶話のセリフ</dt><dd>Sarashina3.2 mini thinking（SB Intuitions、Sarashinaサービスの無償ベータのAPI）</dd>
-    <dt>茶話のあらすじ・下書き・確認</dt><dd>GLM（Z.ai、同じDGX Spark上で動かしています）</dd>
+    <dt>茶話の声</dt><dd>Sarashina3.2 TTS（SB Intuitions、Sarashinaサービスの無償ベータのAPI）</dd>
+    <dt>茶話のあらすじ・下書き・確認</dt><dd>GLM（Z.ai、DGX Spark 2台で動かしています）</dd>
     <dt>書体</dt><dd>Yuji Syuku、Shippori Mincho（どちらもGoogle Fonts、SIL Open Font License）</dd>
     <dt>数字</dt><dd>Hugging Face API、Semantic Scholar Academic Graph API</dd>
     <dt>サイトの制作</dt><dd>デザイン・ページ・更新の仕組みは、AnthropicのClaudeと一緒に作りました</dd>

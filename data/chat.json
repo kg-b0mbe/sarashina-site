@@ -6,6 +6,82 @@
   },
   "episodes": [
     {
+      "id": "20261202-1007",
+      "at": "2026-12-02 10:07",
+      "news": {
+        "title": "法人向け生成AIアシスタント『AcroChatAI』がClaude／GPT／Geminiの最新言語・画像生成モデルに対応",
+        "title_ja": "法人向け生成AIアシスタント『AcroChatAI』がClaude／GPT／Geminiの最新言語・画像生成モデルに対応",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aY0ZXUmJVLWl1OUJ5SF9pRkhpT3EtcWRJUjJ3YnBRQUZUVVZ5ZG1SUnk0TXMweGxDUngzY20zcTYzS0tEZUtLLWVoOXB1RGZ4YTdDbQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時、茶話の時間だね、おはよう。"
+        },
+        {
+          "who": "さら",
+          "text": "今日のニュース、法人向け生成AIアシスタントが最新モデルに対応したって。"
+        },
+        {
+          "who": "しな",
+          "text": "複数モデルに対応したんだね、興味深い。"
+        },
+        {
+          "who": "さら",
+          "text": "ClaudeにGPT、Geminiまで一つで使えるなんて驚きだね。"
+        },
+        {
+          "who": "しな",
+          "text": "自社に合うモデルを選べるから、使い勝手が良さそうだね。"
+        },
+        {
+          "who": "さら",
+          "text": "しかも画像生成モデルにも対応したんだって、気になるね。"
+        },
+        {
+          "who": "しな",
+          "text": "画像まで作れるようになると、さらに幅が広がるね。"
+        },
+        {
+          "who": "さら",
+          "text": "実は今朝、髪がまとまらなくて時間かかっちゃってさ。"
+        },
+        {
+          "who": "しな",
+          "text": "それは大変だったね、でも今はAIの話に戻ろうか。"
+        },
+        {
+          "who": "さら",
+          "text": "例えば、報告書作成にこのAIを使ったらどうなるんだろう？"
+        },
+        {
+          "who": "しな",
+          "text": "文章の校正や要約がすぐできるから、かなり助けになると思うよ。"
+        },
+        {
+          "who": "さら",
+          "text": "外は雨模様だけど、今日は前向きに頑張ろうね。"
+        },
+        {
+          "who": "しな",
+          "text": "雨でも気分は晴れやかに、同感だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、またお昼にね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261202-0707",
       "at": "2026-12-02 07:07",
       "news": {

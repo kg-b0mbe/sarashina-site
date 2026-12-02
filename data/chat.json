@@ -6,6 +6,73 @@
   },
   "episodes": [
     {
+      "id": "20261202-1907",
+      "at": "2026-12-02 19:07",
+      "news": {
+        "title": "コミセンイルミネーション開催中★☆",
+        "title_ja": "コミセンイルミネーション開催中★☆",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fY2pvMjR4QThmR1FCTG8zQ3BwUGFDZ096ZlZWZ09mWDhVR200T2M0NjVfQ1hoU0RYcldXQjd1bVBmMzRsWm9PTFJsd1JRSjVGUExDREpWVS1pQQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜7時の茶話だよ"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは〜、さらです！今日はね、コミセンでイルミネーションが開催中なんだって！"
+        },
+        {
+          "who": "しな",
+          "text": "で、どんな飾りなのか気になる！しなは知ってる？"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、光の飾り付けは雰囲気いいよね。詳しくは知らないんだけど..."
+        },
+        {
+          "who": "しな",
+          "text": "ごめん、そこまではわからないな"
+        },
+        {
+          "who": "さら",
+          "text": "いいね、点けた瞬間って楽しいよね。あ、でも話を戻そう、コミセンのイルミネーションだ"
+        },
+        {
+          "who": "しな",
+          "text": "そうそう！でも週末は天気が心配だよね..."
+        },
+        {
+          "who": "さら",
+          "text": "うん、天気予報気になるね"
+        },
+        {
+          "who": "しな",
+          "text": "うん、崩れる前に見に行くのがいいね！"
+        },
+        {
+          "who": "さら",
+          "text": "見に行きたい気持ち、どんどん高まってきた〜!"
+        },
+        {
+          "who": "しな",
+          "text": "綺麗な光を眺めるのが楽しみだねぇ"
+        },
+        {
+          "who": "さら",
+          "text": "またあとでね〜!"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
+    {
       "id": "20261202-1607",
       "at": "2026-12-02 16:07",
       "news": {

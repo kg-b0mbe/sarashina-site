@@ -6,6 +6,73 @@
   },
   "episodes": [
     {
+      "id": "20261202-2209",
+      "at": "2026-12-02 22:09",
+      "news": {
+        "title": "【12/12生中継✨】Jリーグ2026-27 J2第22節 「いわきFC」対「徳島ヴォルティス」",
+        "title_ja": "【12/12生中継✨】Jリーグ2026-27 J2第22節 「いわきFC」対「徳島ヴォルティス」",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GeWNYSTNpemhEVlNURnA1THNsTElZc2l2VDVsUl92S2xmcmxqYTV0MDlLcWdqbkE2WVpqbHRCN1p5OVJxdTltcUQzTUJkRm9FZmpseDJiZEdvY2p2NlBwZG9sU1RYaVpW?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜10時の茶話の時間だよ"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは！今日もよろしくね、しな"
+        },
+        {
+          "who": "さら",
+          "text": "あのね、J2の生中継の見出し見つけたの"
+        },
+        {
+          "who": "さら",
+          "text": "12月12日、いわきFC対徳島ヴォルティスだって"
+        },
+        {
+          "who": "しな",
+          "text": "ふふ、いわきFCと徳島の対戦か"
+        },
+        {
+          "who": "さら",
+          "text": "生中継って響きだけでわくわくする！あ、スタジアムの雰囲気、生で見てみたいなああ"
+        },
+        {
+          "who": "さら",
+          "text": "応援の声が聞こえるのもいいよねぇ"
+        },
+        {
+          "who": "しな",
+          "text": "うんうん、そうだね"
+        },
+        {
+          "who": "しな",
+          "text": "うん、あの一体感は画面じゃ伝わらないかも"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、昔さ、地域の試合を応援したことあるんだ"
+        },
+        {
+          "who": "さら",
+          "text": "手が痛くなるくらい拍手したんだよ"
+        },
+        {
+          "who": "しな",
+          "text": "あは、懐かしいねえ"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
+    {
       "id": "20261202-1907",
       "at": "2026-12-02 19:07",
       "news": {

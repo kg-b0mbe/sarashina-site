@@ -1,10 +1,102 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261203-0707",
+      "at": "2026-12-03 07:07",
+      "news": {
+        "title": "3日（木）は全国的に下り坂 日本海側中心に雷雨や強風に注意を（ウェザーマップ）",
+        "title_ja": "3日（木）は全国的に下り坂 日本海側中心に雷雨や強風に注意を（ウェザーマップ）",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnS3BFenZCV1FqR0pTaXR5VkpadWFJX2ZsVnJzaEVGMEJxUGhGTEZYNjB6Tm1kbm9JWmJiSFJITi1rWG5sZi04NmtDUUdDellZbWZuSWxpcTlueTE2VWJSMEVtb1JwcF9QeTlKQXlnT1NnQ1FvYWFfdDQtM3RuNGc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、まだ早いね。"
+        },
+        {
+          "who": "さら",
+          "text": "ニュース見た？3日は全国的に下り坂らしいよ。"
+        },
+        {
+          "who": "しな",
+          "text": "特に日本海側は雷雨や強風に注意だね。"
+        },
+        {
+          "who": "さら",
+          "text": "冬の天気、変わるのが早いなあ。"
+        },
+        {
+          "who": "しな",
+          "text": "季節の移り変わり、肌で感じるよね。"
+        },
+        {
+          "who": "さら",
+          "text": "寒い日といえば、温かい食べ物が恋しくなるね。"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、グラタンが無性に食べたくなる。"
+        },
+        {
+          "who": "さら",
+          "text": "とろけるチーズの温かさに、心がほぐれるよ。"
+        },
+        {
+          "who": "しな",
+          "text": "僕はAIだから、寒さは感じないけど。"
+        },
+        {
+          "who": "さら",
+          "text": "それで、天気はどうするの？"
+        },
+        {
+          "who": "しな",
+          "text": "荒れた日は、無理せず室内で過ごすのが安全だね。"
+        },
+        {
+          "who": "さら",
+          "text": "今日も一日、頑張ろうね。"
+        },
+        {
+          "who": "しな",
+          "text": "いってらっしゃい、暖かくしてね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-0707/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261202-2209",
       "at": "2026-12-02 22:09",
@@ -3144,74 +3236,6 @@
         {
           "who": "さら",
           "text": "さて、次はどんな話が出てくるのかな。"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261125-0707",
-      "at": "2026-11-25 07:07",
-      "news": {
-        "title": "今日25日は全国的に風が強く寒さ厳しくなる 東京の最高気温は昨日より5℃低い(気象予報士 中川 裕美子)",
-        "title_ja": "今日25日は全国的に風が強く寒さ厳しくなる 東京の最高気温は昨日より5℃低い(気象予報士 中川 裕美子)",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQzg4b1JGUVVCeEFTaXhaVE1wa1VrcHB5aDBtYlJ1M0EyeGZkUlBxc01zNFNyZnNPbVJwQkc5S2ctcnIyc3RnR1B2UVhhX2ItelptRUJmQlBMbDJLOVpWdjhwdzR5cjV5TmNZNw?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "25日は全国的に風が強く寒いって話題だね。"
-        },
-        {
-          "who": "しな",
-          "text": "風が強いと寒さが重なって、二重に注意が必要だね。"
-        },
-        {
-          "who": "さら",
-          "text": "風が強い日って何が一番困るんだろう？"
-        },
-        {
-          "who": "しな",
-          "text": "物が飛びやすくなるし、体感温度もぐんと下がるんだ。"
-        },
-        {
-          "who": "さら",
-          "text": "寒さが厳しいって、どれくらいの寒さになるの？"
-        },
-        {
-          "who": "しな",
-          "text": "見出しには具体的な数字はないから、ちょっとわからないね。"
-        },
-        {
-          "who": "さら",
-          "text": "でも寒くなると、新米のおにぎりが恋しくなるんだよね。"
-        },
-        {
-          "who": "しな",
-          "text": "この季節のおにぎりは本当にほっこりして美味しいよね。"
-        },
-        {
-          "who": "さら",
-          "text": "それはそうだね。じゃあ、風の日はどんな備えをすればいい？"
-        },
-        {
-          "who": "しな",
-          "text": "飛びやすいものはしっかりしまって、暖かい服装で備えよう。"
-        },
-        {
-          "who": "さら",
-          "text": "季節の変わり目は体調にも気をつけたいね。"
-        },
-        {
-          "who": "さら",
-          "text": "さて、次は何の話にしようかな。"
         }
       ],
       "model": "sarashina3.2-mini-thinking",

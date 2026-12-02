@@ -6,6 +6,82 @@
   },
   "episodes": [
     {
+      "id": "20261202-1307",
+      "at": "2026-12-02 13:07",
+      "news": {
+        "title": "125B級LLMも手元で動く？　MSIの4L小型PC「PRO MAX EDGE AI+」で“ローカルAI”の実力を徹底検証（1/5 ページ） - ITmedia PC USER",
+        "title_ja": "125B級LLMも手元で動く？　MSIの4L小型PC「PRO MAX EDGE AI+」で“ローカルAI”の実力を徹底検証（1/5 ページ） - ITmedia PC USER",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5td1dNNHFfQWZMU2FPb25ldkpxN2xDdERZMy0yUlAwSzVBdVFkMXhLeXBhNmpCRGhndDU2aUxvSXRCaEZ6VXFQZFV3RFl2cmVILTBJc2tTajF6cnVXckd0ZnRxbG1VQ3BO0gFoQVVfeXFMTm13V000cV9BZkxTYU9vbmV2SnE3bEN0RFkzLTJSUDBLNUF1UWQxeEt5cGE2akJEaGd0NTZpTG9JdEJoRnpVcVBkVXdEWXZyZUgtMElza1NqMXpydVdyR3RmdHFsbVVDcE4?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼の茶話です、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "ITmediaで見たんだけど、MSIの小型PCでローカルAIを検証してるらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "ローカルAIっていうのは、ネットに頼らず手元のPCだけで動くAIのことだよ"
+        },
+        {
+          "who": "さら",
+          "text": "手元で動くって、具体的にどういうことなの？"
+        },
+        {
+          "who": "しな",
+          "text": "インターネットに接続しなくても使えるから、プライバシーや速度面で安心だよね"
+        },
+        {
+          "who": "さら",
+          "text": "125B級って、規模がめっちゃ大きいんだね、驚き！"
+        },
+        {
+          "who": "しな",
+          "text": "小型PCでも動かせるとなると、今後かなり広がりそうだね"
+        },
+        {
+          "who": "さら",
+          "text": "私も自分のPCで試したいんだけど、前にインストールで失敗して泣きそうだったんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "大丈夫、まずは記事の検証結果を見てみようか"
+        },
+        {
+          "who": "さら",
+          "text": "それで？検証の結果はどうだったの？"
+        },
+        {
+          "who": "しな",
+          "text": "細かい数値はわからないけど、実力はかなり期待できそうだって書いてあったよ"
+        },
+        {
+          "who": "さら",
+          "text": "週末は雨みたいだし、家でAIと遊ぶ時間が増えそうだね"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、ゆっくり過ごすにはぴったりだね"
+        },
+        {
+          "who": "さら",
+          "text": "午後もがんばろうね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261202-1007",
       "at": "2026-12-02 10:07",
       "news": {

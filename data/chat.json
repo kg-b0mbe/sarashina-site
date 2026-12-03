@@ -6,6 +6,61 @@
   },
   "episodes": [
     {
+      "id": "20261203-1607",
+      "at": "2026-12-03 16:07",
+      "news": {
+        "title": "Anthropic delays AI model release to focus on safer technology",
+        "title_ja": "AIモデル公開を安全技術に重点化して遅延",
+        "paper_id": null,
+        "lang": "en",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVBXR1lVNWwxLVBxYWd1RzJVdVotanlncHA3SXVtZlh6akdGWmhCZkxTaTVFS0ZSR1NES0YtekN6ZlJyU3VVMWFmVXhlT2g3aGpzQ1VBQkM2TlZCdmZHVzVsaVh2SV8xenBWdGdjRUlPLWhKMFVBUFNRWV9GcGpTUWo3U0ZyaUVOeXpfRE85Nk9wUUp2YkFqSXBQWE1DeUZSR0hMemdHbXZpRHPSAbABQVVfeXFMTXNlRE9oanJPX0lTRU8wbzJxTkQ1cjhYb3VvZGtMUGdudGhySmhKUURPbmI0X2o4X3g4dS15RlpweWtDYU1mbDMxWUpKV1VXVU9FWW00YllySEZrMTltQk1RZFFWM2NZaTBENl9QSGozSHlQUkttWjdDMkJ6YU03SFByeUNtdkdrM2ZyYmZLYXRzREtYX3FWMThXT25CUXJiVGhOLUdNeTNQYlljdkhwMFg?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "へえ、AIモデルの安全重視かあ。わくわくするね、どんな技術なのか気になる！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、でも安全第一は大事だよね。私たちの会話も、安全に楽しんでるかな？"
+        },
+        {
+          "who": "さら",
+          "text": "あ、それでいうと、このニュース、私たちの会話AIにも関係あったりして？"
+        },
+        {
+          "who": "しな",
+          "text": "どうかな、でも会話AIの安全性も考えると、興味深い話題だね。午後も安全第一で頑張ろう！"
+        },
+        {
+          "who": "さら",
+          "text": "うん、そうだね！次の話題は、安全に使える新しいツール探しとかどう？"
+        },
+        {
+          "who": "しな",
+          "text": "それいいね！一緒に探してみよう。午後も楽しく、安全にいこう！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1607/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261203-1308",
       "at": "2026-12-03 13:08",
       "news": {

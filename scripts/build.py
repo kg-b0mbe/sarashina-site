@@ -10,6 +10,7 @@ Sarashinaなどのローカルモデルが data/ のJSONを書き換えたあと
 使い方: python3 scripts/build.py
 """
 import json
+from html import escape as html_escape
 import re
 import sys
 from pathlib import Path
@@ -29,6 +30,26 @@ PAGES = {"home.template.html": "index.html", "models.template.html": "models.htm
          "papers.template.html": "papers.html", "utaawase.template.html": "utaawase.html",
          "chat.template.html": "chat.html", "about.template.html": "about.html"}
 SITE_NAME = "Sarashina 帖"
+SITE_URL = "https://kg-b0mbe.github.io/sarashina-site/"
+OGP_IMAGE = SITE_URL + "img/ogp.jpg"   # tools/make_ogp.py で作る（1200×630、JPEGに変換）
+
+
+def ogp_tags(html, out):
+    """リンクを貼ったときにカードが出るよう、<title> と description から OGP のタグを作る。"""
+    t = re.search(r"<title>(.*?)</title>", html, re.S)
+    dsc = re.search(r'<meta name="description" content="([^"]*)"', html)
+    title = t.group(1).strip() if t else SITE_NAME
+    desc = dsc.group(1) if dsc else ""
+    url = SITE_URL + ("" if out == "index.html" else out)
+    tags = [("property", "og:type", "website"), ("property", "og:site_name", SITE_NAME),
+            ("property", "og:title", title), ("property", "og:description", desc),
+            ("property", "og:url", url), ("property", "og:image", OGP_IMAGE),
+            ("property", "og:image:width", "1200"), ("property", "og:image:height", "630"),
+            ("property", "og:locale", "ja_JP"),
+            ("name", "twitter:card", "summary_large_image"), ("name", "twitter:title", title),
+            ("name", "twitter:description", desc), ("name", "twitter:image", OGP_IMAGE)]
+    return "\n".join(f'<meta {k}="{n}" content="{html_escape(v)}">' for k, n, v in tags) + \
+        f'\n<link rel="canonical" href="{url}">'
 NAV = [("models.html", "モデル目録"), ("timeline.html", "年譜"), ("papers.html", "論文手帖"),
        ("utaawase.html", "歌合"), ("chat.html", "茶話"),
        ("about.html", "はしがき")]
@@ -329,6 +350,8 @@ def main():
                 .replace("<!--FOOTER-->", FOOTER)
                 .replace("<!--BOOTH-->", (TEMPLATES / "_booth.svg").read_text(encoding="utf-8"))
                 .replace("/*__SITE_JSON__*/", payload))
+        if 'property="og:' not in html:
+            html = html.replace("</title>", "</title>\n" + ogp_tags(html, out), 1)
         (OUT_DIR / out).write_text(html, encoding="utf-8")
     (OUT_DIR / ".nojekyll").write_text("", encoding="utf-8")
     # イラスト（assets/ の画像。SVGは tools/draw_characters.py が描いた予備の絵）

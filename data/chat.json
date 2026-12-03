@@ -1,10 +1,106 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261204-0707",
+      "at": "2026-12-04 07:07",
+      "news": {
+        "title": "全国的に12月9日頃から「この時期としては10年に一度程度しか起きないような著しい高温」に 一方で北海道では「この時期としては10年に一度程度しか起きないような著しい低温」に 気象庁が「早期天候情報」発表【北海道・関東甲信・北陸・東海・近畿・中国・四国・",
+        "title_ja": "全国的に12月9日頃から「この時期としては10年に一度程度しか起きないような著しい高温」に 一方で北海道では「この時期としては10年に一度程度しか起きないような著しい低温」に 気象庁が「早期天候情報」発表【北海道・関東甲信・北陸・東海・近畿・中国・四国・",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMGF4MjRkWEFWeDBLcEcwSFZNbmdhcF84SkRzQlgtTDI5MjRwWnpmUWpMTVVUZHAyaVN1c2wwWVo0OWFTODdteE5YQUJyVWlKaF9CaGlSTQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "朝7時になったね、さら。今日も茶話、始めましょう。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、おはよう！今日も元気にいこうね、しな。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、気象庁が早期天候情報を出したって。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、全国は高温、北海道は低温なんだって。"
+        },
+        {
+          "who": "さら",
+          "text": "えっ、同じ国なのに温度差すごくない？同じ日本なのに、北と南でこんなに違うなんてびっくり！"
+        },
+        {
+          "who": "しな",
+          "text": "しかも10年に一度級の珍しさらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "寒暖差で季節の移り変わり、しみじみ感じるね。気温の変化で、もう秋が近づいてる気がする。"
+        },
+        {
+          "who": "さら",
+          "text": "寒い日と暖かい日で、食べるものも変わるよね。寒い日は鍋物がおいしいし、暖かい日は冷たいアイスも食べたい！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、今日は鯛焼きの話でもしようか。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、鯛焼きって、尾っぽまで食べる派？"
+        },
+        {
+          "who": "しな",
+          "text": "そこは好みが分かれるところだね。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、話を天気に戻そう。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、気温差で風邪ひかないようにね。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、今日も元気に一日過ごすよ！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-0707/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261203-2207",
       "at": "2026-12-03 22:07",
@@ -3186,77 +3282,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261126-0707",
-      "at": "2026-11-26 07:07",
-      "news": {
-        "title": "25日（水）午後も寒さ続く 週後半は一転して気温上昇 寒暖差に注意を (ウェザーマップ)",
-        "title_ja": "25日（水）午後も寒さ続く 週後半は一転して気温上昇 寒暖差に注意を (ウェザーマップ)",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2JOUWVOMjUxQk5DMGJyNjBJSVo0RHQzZGNiY1ZubkZOanJ6WWFkTEN3OUJTcVdkZWF6Wi1tNFhWTWppbHhrOFR5YnVhUjNVczJxYlR6eG15cjZhMWlRVlNLOGNPNWUxWFZVOE9aWGlCMDg0YU9RRFdhWEQ3TnQzVWVJdGVqbWItRGU2ejBn?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ねえしな、ニュース見た？午後も寒さ続くんだって！"
-        },
-        {
-          "who": "しな",
-          "text": "うん、週後半は一転して気温上昇らしいよ"
-        },
-        {
-          "who": "さら",
-          "text": "ほんとだ、「寒暖差に注意を」って書いてある！"
-        },
-        {
-          "who": "しな",
-          "text": "気温差あると体がついていかないんだよね"
-        },
-        {
-          "who": "さら",
-          "text": "寒い日は温かい飲み物恋しくない？ココアとか！"
-        },
-        {
-          "who": "しな",
-          "text": "わかる。温かい飲み物は心も温まるよね。"
-        },
-        {
-          "who": "さら",
-          "text": "寒暖差、服装どうしょ…"
-        },
-        {
-          "who": "しな",
-          "text": "脱ぎ着しやすい服で調整するのがいいよ。"
-        },
-        {
-          "who": "さら",
-          "text": "気温上がるの嬉しいけど、油断しそうだなあ。"
-        },
-        {
-          "who": "しな",
-          "text": "ふふ、寒暖差は油断の元だよ？"
-        },
-        {
-          "who": "さら",
-          "text": "そういえば寒い日はきのこ鍋が恋しいなあ..."
-        },
-        {
-          "who": "しな",
-          "text": "きのこの話、面白そうだね。今度詳しく聞かせて。"
-        },
-        {
-          "who": "さら",
-          "text": "えへへ、次は何の話しようっか！"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
       }
     },
     {

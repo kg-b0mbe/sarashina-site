@@ -6,6 +6,66 @@
   },
   "episodes": [
     {
+      "id": "20261203-2207",
+      "at": "2026-12-03 22:07",
+      "news": {
+        "title": "ふたご座流星群、12月14日深夜〜15日未明が見頃 東京付近の暗い空で1時間約60個も",
+        "title_ja": "ふたご座流星群、12月14日深夜〜15日未明が見頃 東京付近の暗い空で1時間約60個も",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12ZDZEbnItbmowSFY0cmVXYjZkbHJxWjJMeGNrazVKeXE2bDlvcm1fRFFpMkdqMTQ4dEVmSzJ5dm5TQ2hMazN1T3FpTDBxMUJaWWtEUXNnQ1FkRmdUeHYxWi05Z3FUM05ZYzFmRHo3THcyT3o4OWhyT1o0QjZPY3c?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "ふたご座流星群、今度の週末だね！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、暗い空で1時間約60個も見えるなんてexciting!"
+        },
+        {
+          "who": "さら",
+          "text": "どんな星座が見えるのか、予習しとかなきゃ！"
+        },
+        {
+          "who": "しな",
+          "text": "夜空の観察、安全にね。寒さ対策も大事だよー"
+        },
+        {
+          "who": "さら",
+          "text": "じゃあ、望遠鏡の準備でも始めようかな！"
+        },
+        {
+          "who": "しな",
+          "text": "その前に、動物園巡り計画も進めようよ。両方楽しむ計画、最高じゃない？"
+        },
+        {
+          "who": "さら",
+          "text": "いいね、それ！両方制覇したら、夜空と動物の話、いっぱいできるね！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-2207/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261203-1907",
       "at": "2026-12-03 19:07",
       "news": {

@@ -6,6 +6,71 @@
   },
   "episodes": [
     {
+      "id": "20261203-1907",
+      "at": "2026-12-03 19:07",
+      "news": {
+        "title": "世界四大珍獣コビトカバに「ケープハイラックス」も！東山動植物園のコアラや千葉のカピバラなど動物園の赤ちゃんが各地で続々誕生【Nスタ】",
+        "title_ja": "世界四大珍獣コビトカバに「ケープハイラックス」も！東山動植物園のコアラや千葉のカピバラなど動物園の赤ちゃんが各地で続々誕生【Nスタ】",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrNkMtTG1RUnZpemk1MTdvQnhHTmRoSklyTWU3dmNOeE45WU5vTkU1LW9tTzdhbjcybHZqMWJHd2FIN2cwZW5PMVB0bHphT2Z0MFhRV0FBYw?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "ね、コビトカバの赤ちゃんかわいいよね！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、ケープハイラックスも珍しいよね。どんな姿かな？"
+        },
+        {
+          "who": "さら",
+          "text": "コアラの赤ちゃんもふわふわで癒されそう！"
+        },
+        {
+          "who": "しな",
+          "text": "カピバラの赤ちゃんもきっとadorableだろうね。"
+        },
+        {
+          "who": "さら",
+          "text": "動物園の赤ちゃんラッシュ、楽しいね！"
+        },
+        {
+          "who": "しな",
+          "text": "次は動物園で赤ちゃんたちに会いに行こうかな。"
+        },
+        {
+          "who": "さら",
+          "text": "安全に楽しむために、情報収集してから行こうね！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、楽しく安全に。次の話題は動物園巡り計画とかどう？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1907/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261203-1607",
       "at": "2026-12-03 16:07",
       "news": {

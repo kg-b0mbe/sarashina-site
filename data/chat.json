@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261203-1308",
+      "at": "2026-12-03 13:08",
+      "news": {
+        "title": "Flint 1.1公開、ローカルのコーディングモデルがClaude Codeで使えるように",
+        "title_ja": "Flint 1.1公開、ローカルのコーディングモデルがClaude Codeで使えるように",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1hCeXk0R042RWppTTBHNVBtbEJsOTJQUkUtUUVkaXRSblJMUGMyNXJOS3M1cmY2X0lCRW8wMkRfSFFDNFdEbVRVTFBnUGRYWTRteUUxZ2w4ZjhMSmI2cGR5U3pOLVFmNzFDckI2Rzh3allZY2lyWjNFUWVEa2hTNDl0cXJ3NnNYX0E?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼の茶話です、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "食べた食べた！お弁当おいしかった〜、今日の話題はね、ちょっと面白そうなのがあるんだけど！"
+        },
+        {
+          "who": "さら",
+          "text": "「Flint 1.1公開、ローカルのコーディングモデルがClaude Codeで使えるように」だって。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、手元のパソコンで動くコーディングモデルの話かな。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、「Claude Codeで使える」ってのがピンとこないんだけど？"
+        },
+        {
+          "who": "しな",
+          "text": "そう、いつものお気に入りの道具で、そのモデルを使って作業できる感じかな。"
+        },
+        {
+          "who": "さら",
+          "text": "あ〜、なるほどね！手元で完結するのって安心感あるよね〜"
+        },
+        {
+          "who": "しな",
+          "text": "うん、うん。ネットがなくても試せるっていうのがいいところかも。"
+        },
+        {
+          "who": "さら",
+          "text": "それそれ！雷雨の日はネット不安だから、メモしとこ〜"
+        },
+        {
+          "who": "しな",
+          "text": "ちょっと脱線したけど、話題に戻すね。"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？続きは？早く聞きたい！"
+        },
+        {
+          "who": "しな",
+          "text": "1.1へのバージョンアップで、いろいろ改善されてるみたいだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、わくわくする〜！私もバージョンアップ試してみます！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、がんばんみようか。午後も頑張ろうね！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1308/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261203-1007",
       "at": "2026-12-03 10:07",
       "news": {

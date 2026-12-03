@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261203-1007",
+      "at": "2026-12-03 10:07",
+      "news": {
+        "title": "AI時代、音楽家1千人超が「無音アルバム」発表 英国政府案に抗議",
+        "title_ja": "AI時代、音楽家1千人超が「無音アルバム」発表 英国政府案に抗議",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SDg5VU00SDZkWkdwVlA1MzVMWGIwR0M5NXU4Z2tSWDlIVVVXdjJENDAzckpSc2Yxbk5SSUtHdVBzMlRSaS0tV1ZPeHZhc3BHckNUZG8xOEdzZU5uWHpqYUlqb3EwNHM?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時、茶話の時間だよ"
+        },
+        {
+          "who": "さら",
+          "text": "あ、しな、おはようございます！"
+        },
+        {
+          "who": "しな",
+          "text": "おはよ、さら"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、変なニュース見たんだけど..."
+        },
+        {
+          "who": "しな",
+          "text": "うんうん"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、音楽家1千人超が無音のアルバムを出したんだって"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "無音のアルバム？"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、無音のアルバム？音ゼロなんだ！"
+        },
+        {
+          "who": "さら",
+          "text": "音がぜんぜんない？それは、なんともいえないなあ"
+        },
+        {
+          "who": "しな",
+          "text": "うん、アルバムなのに無音って、不思議な感じ"
+        },
+        {
+          "who": "しな",
+          "text": "どんな意図があるんだろうね、気になる..."
+        },
+        {
+          "who": "しな",
+          "text": "うん、首をひねるよ"
+        },
+        {
+          "who": "さら",
+          "text": "でしょ？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1007/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261203-0707",
       "at": "2026-12-03 07:07",
       "news": {

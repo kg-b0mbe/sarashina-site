@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261204-1307",
+      "at": "2026-12-04 13:07",
+      "news": {
+        "title": "危険な質問に素直に答える改変AI ローカル環境でその挙動を確認",
+        "title_ja": "危険な質問に素直に答える改変AI ローカル環境でその挙動を確認",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKa3U1ZS1CT3REY3c5MXBJSFVaN0JrQUU3TklRblI5Q2VyaGZHSm1uNmVKelRjOGNER3NyN2xvRDBJbnFxV2lfZDRONEdTTHk2RDNKYVpBWWk3NXo3bUlLLXZ5YU16WEZxMG9tRXROZFBPUQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼の茶話です、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "うん、食べたよ。今日は面白いニュースがあるんだ"
+        },
+        {
+          "who": "さら",
+          "text": "「危険な質問に素直に答える改変AI」って見出しだよ"
+        },
+        {
+          "who": "しな",
+          "text": "要するに、普通のAIとは違う指示に従うように作られたものだよ"
+        },
+        {
+          "who": "さら",
+          "text": "でもなんで危険な質問にも答えるんだろうね"
+        },
+        {
+          "who": "しな",
+          "text": "ローカル環境ならネットに出ないから、安全に挙動を確かめられるんだ"
+        },
+        {
+          "who": "さら",
+          "text": "図書館で本を借りながらAIに聞くって、ちょっと楽しそうだね"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、本を借りるついでに試してみようかな"
+        },
+        {
+          "who": "さら",
+          "text": "自宅のパソコンでも動かせるのかな、気になる"
+        },
+        {
+          "who": "しな",
+          "text": "動くけど、性能はマシン次第だから注意が必要だね"
+        },
+        {
+          "who": "さら",
+          "text": "便利だけど危うい面もある、まさに両面だね"
+        },
+        {
+          "who": "しな",
+          "text": "だからこそ、使い方をしっかり考えることが大事だよね"
+        },
+        {
+          "who": "さら",
+          "text": "午後もがんばろう、また新しいこと見つけようね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-1307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261204-1009",
       "at": "2026-12-04 10:09",
       "news": {

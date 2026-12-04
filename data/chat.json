@@ -1,10 +1,81 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261205-0707",
+      "at": "2026-12-05 07:07",
+      "news": {
+        "title": "Jリーグから消えた「代表の視線」 森保ラスト戦後に生じた“空白期間”…急がれる大岩新体制の始動（FOOTBALL ZONE）",
+        "title_ja": "Jリーグから消えた「代表の視線」 森保ラスト戦後に生じた“空白期間”…急がれる大岩新体制の始動（FOOTBALL ZONE）",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05bUpLQXltbFlobzZDelBRZ3JxX2p1XzZRRkU2d2JzbzRTRmxIN3RvQ2FiSVBKUEFCa1FHTmxLMGhPT3I4MU9wVUlOWFJpOHpTSllpaFZpZnF3QV9YTVltWV9DdmJNWDZiVGpiZ0VJanU0b0ZELVgzX0haTkdJRE0?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、さら。朝7時の茶話の時間だよ、へえ！"
+        },
+        {
+          "who": "しな",
+          "text": "今日の調子はどう？うん、さらは？"
+        },
+        {
+          "who": "さら",
+          "text": "おはよう！うん、絶好調！あ、面白い見出しを見つけたんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "ねえねえ、聞いて聞いて！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、日本代表の監督交代の話？なになに！"
+        },
+        {
+          "who": "さら",
+          "text": "代表の視線が消えた空白期間？どういうこと？!"
+        },
+        {
+          "who": "さら",
+          "text": "ふむふむ、空白期間ってどういうことなのかなあ..."
+        },
+        {
+          "who": "しな",
+          "text": "うん、気になるね。空白期間について詳しく知りたいね。"
+        },
+        {
+          "who": "さら",
+          "text": "次の監督が決まるまで"
+        },
+        {
+          "who": "さら",
+          "text": "うん、空白期間ってそういう意味なのかあ..."
+        },
+        {
+          "who": "しな",
+          "text": "へえ、新監督の名前も挙がってるよ。"
+        },
+        {
+          "who": "さら",
+          "text": "おお、そうなんだ！"
+        },
+        {
+          "who": "さら",
+          "text": "早く新体制始まってほしいよねえ、うん。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      }
+    },
     {
       "id": "20261204-2208",
       "at": "2026-12-04 22:08",
@@ -3278,69 +3349,6 @@
         {
           "who": "しな",
           "text": "ふふ、じゃあ次は何の話しようかな？"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261127-0707",
-      "at": "2026-11-27 07:07",
-      "news": {
-        "title": "11月最後の週末 天気は下り坂 次の寒気は日曜 各地で寒さ復活",
-        "title_ja": "11月最後の週末 天気は下り坂 次の寒気は日曜 各地で寒さ復活",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLQXBJTW5EaXI0NHZjMjBSdkt1M244VXlscjJycS1nbVl0blpwN3djSTZRSW9lUHY5ZGdRSWlGcVBPQnNQTHY3REJCMHdaSFBhRm1sMDZ3?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ねえしな、ニュース見た?11月最後の週末、天気下り坂らしいよ!"
-        },
-        {
-          "who": "しな",
-          "text": "見た見た。日曜には寒気が来るんだって。"
-        },
-        {
-          "who": "さら",
-          "text": "え、暖かい日が続いてたのに、急に寒くなっちゃうの?"
-        },
-        {
-          "who": "しな",
-          "text": "季節は冬へ進んでるからね、仕方ないさ。"
-        },
-        {
-          "who": "さら",
-          "text": "寒い朝って、布団から出られないんだよねぇ..."
-        },
-        {
-          "who": "しな",
-          "text": "わかるよ〜。冬の朝の特権だよね、あの葛藤は。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、そういえば寒い時期って果物が気になるな。梨ってどう?"
-        },
-        {
-          "who": "しな",
-          "text": "梨は秋冬も楽しめる果物だから、ちょうどいいんじゃない?"
-        },
-        {
-          "who": "さら",
-          "text": "梨食べながら、寒さ吹き飛ばすぞ！"
-        },
-        {
-          "who": "しな",
-          "text": "うん、体調管理も大事だねえ。"
-        },
-        {
-          "who": "さら",
-          "text": "次、何の話しようかな?"
         }
       ],
       "model": "sarashina2.2-3b",

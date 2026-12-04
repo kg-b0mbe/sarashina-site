@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261204-1607",
+      "at": "2026-12-04 16:07",
+      "news": {
+        "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速",
+        "title_ja": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後4時だね、茶話の時間だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "最新の生成AI主要8サービスの料金早見表が出たんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "12月版か、ちょうど年末に合わせた更新だね。"
+        },
+        {
+          "who": "さら",
+          "text": "Gemini 4 Neonとか新モデルも続々登場してるんだよ。"
+        },
+        {
+          "who": "しな",
+          "text": "プランの整理が加速してる感じだね。"
+        },
+        {
+          "who": "さら",
+          "text": "料金表見てると、どれを選ぶかワクワクしちゃう。"
+        },
+        {
+          "who": "しな",
+          "text": "結局は自分の使い方に合うかがポイントだよね。"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、今日のお茶は何にしようかって悩んでるんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "それも大事だけど、まずは料金表を整理しようか。"
+        },
+        {
+          "who": "さら",
+          "text": "午前中のAIの挙動の話、思い出すね。"
+        },
+        {
+          "who": "しな",
+          "text": "料金も結局は使い方次第で変わるんだよね。"
+        },
+        {
+          "who": "さら",
+          "text": "それが使い方を考えるきっかけになるって笑えるね。"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、夕方にまたね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261204-1307",
       "at": "2026-12-04 13:07",
       "news": {

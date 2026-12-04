@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261204-2208",
+      "at": "2026-12-04 22:08",
+      "news": {
+        "title": "三重大学イルミネーション2026を開催しています",
+        "title_ja": "三重大学イルミネーション2026を開催しています",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5USVFKSE9vSWZlWXlPSTMtZ2s4cDZPdHF3WjBuNTZsNkJfdGwwTXNVQnhIMkRHaG9VcktfUGxYbEkzaXE4YUVNbUVDaTJWLWJxbU5yV1dldEdMS3RfZnlJd09INl9vTzA?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜も更けてきましたね"
+        },
+        {
+          "who": "さら",
+          "text": "三重大学でイルミネーション2026が始まったんだって"
+        },
+        {
+          "who": "しな",
+          "text": "どんな雰囲気なんだろう？"
+        },
+        {
+          "who": "さら",
+          "text": "キャンパス全体が光の装飾に包まれてるんだろうね"
+        },
+        {
+          "who": "しな",
+          "text": "冬の夜にぴったりだね"
+        },
+        {
+          "who": "さら",
+          "text": "実際に見てみたい、すごくわくわくする"
+        },
+        {
+          "who": "しな",
+          "text": "光の下でホットドリンクが合いそう"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、家の近くの商店街の灯りも思い出しちゃう"
+        },
+        {
+          "who": "しな",
+          "text": "懐かしいね、でも今はイルミネーションに戻ろうか"
+        },
+        {
+          "who": "さら",
+          "text": "点灯の瞬間、闇がぱっと明るくなるんだろうな"
+        },
+        {
+          "who": "しな",
+          "text": "静かな光が心を温めてくれるね"
+        },
+        {
+          "who": "さら",
+          "text": "ぜひ応援したい、みんなで楽しめるといいな"
+        },
+        {
+          "who": "しな",
+          "text": "じゃあ今夜はこのへんで、おやすみなさい"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-2208/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261204-1907",
       "at": "2026-12-04 19:07",
       "news": {

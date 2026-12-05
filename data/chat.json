@@ -1,10 +1,106 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261206-0707",
+      "at": "2026-12-06 07:07",
+      "news": {
+        "title": "雨雲レーダー(実況) / リアルタイムの雨雲",
+        "title_ja": "雨雲レーダー(実況) / リアルタイムの雨雲",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84RnVubDdPamV2azVxNTlXa2hIdE1OZ3pBQjVfVjJPdGx0TEVxRzBTUUtid2U1a1J1MFBV?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "あ、朝7時の茶話、始めようよ"
+        },
+        {
+          "who": "さら",
+          "text": "おはよう！今日の話題は雨雲レーダーだって"
+        },
+        {
+          "who": "さら",
+          "text": "うん、今の雨雲がリアルタイムで見られるらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、今日の散歩は傘がいるね"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜！雨雲が今どこにあるか確認できるのか！"
+        },
+        {
+          "who": "しな",
+          "text": "そう、それに色で雨の強さまで分かるらしいよ"
+        },
+        {
+          "who": "さら",
+          "text": "すごいね！雨雲が動くのを眺めるの、楽しそう"
+        },
+        {
+          "who": "しな",
+          "text": "雲の進む方向で空模様を予想できるんだって"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？出かける前に見ると、雨の強さも分かるの？"
+        },
+        {
+          "who": "しな",
+          "text": "傘を持つかどうかの判断に役立ちそうだね"
+        },
+        {
+          "who": "さら",
+          "text": "あ、雨の日ってさ、窓際で読書したくなるよね〜"
+        },
+        {
+          "who": "しな",
+          "text": "僕はAIだから、雨に濡れないけど、天気予報はチェックしてるよ"
+        },
+        {
+          "who": "さら",
+          "text": "あ、雨雲の動きって面白いよね！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、空の変化は季節を感じるよね。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-0707/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261205-2208",
       "at": "2026-12-05 22:08",
@@ -3458,56 +3554,6 @@
         {
           "who": "しな",
           "text": "そうだね、まずはAIで何ができるかを勉強してみようか。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261128-0707",
-      "at": "2026-11-28 07:07",
-      "news": {
-        "title": "北日本の寒さは和らぐ 28日（土）は広範囲で雨",
-        "title_ja": "北日本の寒さは和らぐ 28日（土）は広範囲で雨",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSTQyNUc3U0h3bVVIN0FscVFqUlRLalItQ2l0MWpEOEtsMUx0dUtwd1B0Y29GaHl6akV3aE1nbU1tRkRGb2VMMHVKQ0lvd2ZjTVhaMlc3VTJSc01lZnNkekI1UXNzbUJjMy04dGNB?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "寒いの苦手だから、ちょっと嬉しいニュース見つけた！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、どんなニュース？"
-        },
-        {
-          "who": "さら",
-          "text": "北日本の寒さが和らぐんだって。28日（土）は雨らしいよ。"
-        },
-        {
-          "who": "しな",
-          "text": "雨かあ。でも寒さが和らぐならいいね。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、暮らしやすくなるよね。あ、でも雨の日の通勤は大変かも。"
-        },
-        {
-          "who": "しな",
-          "text": "そうだね、対策は考えとかないと。"
-        },
-        {
-          "who": "さら",
-          "text": "ところで、雨の日は何して過ごす？"
-        },
-        {
-          "who": "しな",
-          "text": "私は家で読書とか、録画した番組観るとか。"
         }
       ],
       "model": "sarashina2.2-3b",

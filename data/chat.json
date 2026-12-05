@@ -6,6 +6,78 @@
   },
   "episodes": [
     {
+      "id": "20261205-1007",
+      "at": "2026-12-05 10:07",
+      "news": {
+        "title": "富士通、国産LLMを2カ月でゼロから開発――Googleの新モデルを26種中21種で上回る",
+        "title_ja": "富士通、国産LLMを2カ月でゼロから開発――Googleの新モデルを26種中21種で上回る",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS3BiY1l0WXB0LVhyNWZWNGc1X1RwSHFmYzVSTHNzYVJwNTFheXprMlNoRDVRWWo0VmN5LThOMFdfQQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、10時のお茶タイムだね"
+        },
+        {
+          "who": "さら",
+          "text": "富士通が国産の大規模言語モデルを作ったらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "え、たった2か月でゼロから作ったってすごいね"
+        },
+        {
+          "who": "さら",
+          "text": "ゼロからって、データも何もない状態から始めるのかな"
+        },
+        {
+          "who": "しな",
+          "text": "正直わからないけど、短期間で仕上げたのは間違いないね"
+        },
+        {
+          "who": "さら",
+          "text": "しかもGoogleの新モデルより性能が上回ったんだって"
+        },
+        {
+          "who": "しな",
+          "text": "26種類のうち21種類で上回ったって読めるね"
+        },
+        {
+          "who": "さら",
+          "text": "国産だから日本語に強いんじゃないかと期待しちゃう"
+        },
+        {
+          "who": "しな",
+          "text": "そういえば日本語の微妙な言い回し、結構難しいよね"
+        },
+        {
+          "who": "さら",
+          "text": "私もよく言い間違えるし、笑いながら直してる"
+        },
+        {
+          "who": "しな",
+          "text": "でもやっぱり国産LLMのこれからが気になるね"
+        },
+        {
+          "who": "さら",
+          "text": "これからどんな活躍を見せてくれるか楽しみだね"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、またお昼にお話ししよう"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      }
+    },
+    {
       "id": "20261205-0707",
       "at": "2026-12-05 07:07",
       "news": {

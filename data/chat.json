@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261205-2208",
+      "at": "2026-12-05 22:08",
+      "news": {
+        "title": "2026年最高の「ふたご座流星群」が活動開始、12月14日に極大 1時間に150個の流星や火球も",
+        "title_ja": "2026年最高の「ふたご座流星群」が活動開始、12月14日に極大 1時間に150個の流星や火球も",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1BZamx4dDVDTngzdjZiNm5YQXdfdWtHTDhCOWxtbi1hajNEZDFjQkVUTDdEajVsZlJoRWZiR0VuTjNTc2RkV19sWklUbkxpSkNMS003Q1dpWE44SDNhU0tHRkNNVV9CaWVHTWFvN2hlcWM5aFg5R1BYY3cyckRoa2FwRUJTaU9q?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "夜10時だね、お茶でもどう？"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、ふたご座流星群のニュース見たよ。"
+        },
+        {
+          "who": "しな",
+          "text": "ふたご座か、どんな感じ？"
+        },
+        {
+          "who": "さら",
+          "text": "12月14日がピークらしいんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "1時間に150個も流れるかもしれないって。"
+        },
+        {
+          "who": "さら",
+          "text": "それに火球も出るかもで、胸が高鳴るね。"
+        },
+        {
+          "who": "しな",
+          "text": "子供の頃、庭で星が流れたときのこと思い出すよ。"
+        },
+        {
+          "who": "さら",
+          "text": "そのときは願い事をささやいたっけ。"
+        },
+        {
+          "who": "しな",
+          "text": "今年はみんなで観測できたらいいね。"
+        },
+        {
+          "who": "さら",
+          "text": "寒い夜だけど、ぜひ見に行きたいな。"
+        },
+        {
+          "who": "しな",
+          "text": "暖かいコート着て、空を見上げよう。"
+        },
+        {
+          "who": "さら",
+          "text": "夜空の楽しみ、ずっと応援したいね。"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、おやすみなさい。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-2208/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261205-1907",
       "at": "2026-12-05 19:07",
       "news": {

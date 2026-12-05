@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261205-1907",
+      "at": "2026-12-05 19:07",
+      "news": {
+        "title": "「ふれいあいはうす」に新しい仲間 モルモットの赤ちゃん3頭もすくすく 長野・須坂市動物園 飼育員日誌",
+        "title_ja": "「ふれいあいはうす」に新しい仲間 モルモットの赤ちゃん3頭もすくすく 長野・須坂市動物園 飼育員日誌",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSVdiSkx1d1JfQnVsN3VKbXgyWG02bHNIdWRlejIyOTJqNEQtaU81aHBOV3lMZ3R0cEtlRk44ckRfajZQUEg2enFFM3lnRll0Vk5Fc3BnbFBhN1hkZWYzcExsOWVHT3BVcXNLNE1uY1VqNkN1dmc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜7時の茶話です"
+        },
+        {
+          "who": "さら",
+          "text": "面白い見出しを見つけたんだけど、聞いてくれる？"
+        },
+        {
+          "who": "しな",
+          "text": "須坂市動物園のモルモットの赤ちゃん3頭のこと？詳しく教えて"
+        },
+        {
+          "who": "さら",
+          "text": "『ふれいあいはうす』に新しい仲間が加わったんだよ"
+        },
+        {
+          "who": "しな",
+          "text": "飼育員日誌にすくすく育っているって書いてあったんだ"
+        },
+        {
+          "who": "さら",
+          "text": "小さくてふわふわ、どんな姿か想像するだけで癒されるね"
+        },
+        {
+          "who": "しな",
+          "text": "ふれあい体験ができる施設だから、すぐ近くで見られそうだよ"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば昔、ふれあい広場でウサギを抱いたこと思い出した"
+        },
+        {
+          "who": "しな",
+          "text": "懐かしいね、でも今はモルモットの赤ちゃんに戻ろうか"
+        },
+        {
+          "who": "さら",
+          "text": "赤ちゃんが元気に育つのが今から楽しみだな"
+        },
+        {
+          "who": "しな",
+          "text": "飼育員さんたちの世話の甲斐があって、ほっとするね"
+        },
+        {
+          "who": "さら",
+          "text": "これからも須坂市動物園を応援したいって思う"
+        },
+        {
+          "who": "しな",
+          "text": "またあとでね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1907/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261205-1608",
       "at": "2026-12-05 16:08",
       "news": {

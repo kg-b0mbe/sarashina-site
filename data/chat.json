@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261205-1608",
+      "at": "2026-12-05 16:08",
+      "news": {
+        "title": "Google、音声対話AI「Gemini 4 Live」発表 応答開始0.39秒で従来の3倍速、同時通訳は70言語以上で2秒未満に",
+        "title_ja": "Google、音声対話AI「Gemini 4 Live」発表 応答開始0.39秒で従来の3倍速、同時通訳は70言語以上で2秒未満に",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbVZwSW1NejYxaUxtdmptY084Nnc2ejBic0tjdUc5S3dqRWlndC02RFBtdWsxWTN4eVNNRldZUl9wLUoydnpRNVVIOGQtWFNnM2o2NzMzUE54SE5GNERjTWRObVNfakU?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後4時、お茶の時間だね。さら、来た？ へえ、AIの音声対話の話、聞いてる？"
+        },
+        {
+          "who": "さら",
+          "text": "来た来た！あ、いい匂い。ねえねえ、AIの音声対話、すごく速くなったらしいよ！"
+        },
+        {
+          "who": "しな",
+          "text": "お、Googleの？Gemini 4 Liveか。へえ、応答開始0.39秒だって。"
+        },
+        {
+          "who": "さら",
+          "text": "そうそう、速すぎ！どんな会話ができるんだろうね。"
+        },
+        {
+          "who": "さら",
+          "text": "……0.39秒って、体感的にどれくらいなの？"
+        },
+        {
+          "who": "しな",
+          "text": "うーん、従来の3倍速らしいよ。ほぼためらわず会話できるって。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ～！それでそれで？"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、同時通訳もすごいんだよ。70言語以上で2秒未満らしい。"
+        },
+        {
+          "who": "しな",
+          "text": "2秒未満は速いね。旅行中の会話がもっと楽になりそう。"
+        },
+        {
+          "who": "さら",
+          "text": "だよね〜。あ、でもさ、この前うちの音声アシスタント、全然違うもの出してきて笑った。"
+        },
+        {
+          "who": "しな",
+          "text": "あはは、それはまあ……速さの話に戻すけど、応答が速いと会話が成立しやすいかもね。"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん。待ち時間がないと、テンポが全然変わるよね。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、そういえば朝話したローカルLLMとも、関連ある話だね。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1608/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261205-1308",
       "at": "2026-12-05 13:08",
       "news": {

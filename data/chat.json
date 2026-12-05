@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261205-1308",
+      "at": "2026-12-05 13:08",
+      "news": {
+        "title": "税込15万円の小型PCで始めるローカルLLM。「MaxMini B12 Power」を試す",
+        "title_ja": "税込15万円の小型PCで始めるローカルLLM。「MaxMini B12 Power」を試す",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56dDdseGd1NmhHdzU1bmpVdE9aR2FqSFlLSW5oR2UzRHF6TTFzVy1MX0VjYWhtOG5nTnV4ZlBlWGxTS0duWWlMN002X0dmdUNHSS1wSVdkY2g?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼ごはん、いただきますね"
+        },
+        {
+          "who": "さら",
+          "text": "今日は小型PCでローカルLLMを試すって見出し見つけたよ"
+        },
+        {
+          "who": "しな",
+          "text": "えっ、税込15万円の小型PCにびっくりだね"
+        },
+        {
+          "who": "さら",
+          "text": "ネット通さずに手元で動く仕組みが気になるんだ"
+        },
+        {
+          "who": "しな",
+          "text": "プライバシー守れるから安心して使えるよね"
+        },
+        {
+          "who": "さら",
+          "text": "私も自分のデスクで動くAIが欲しくなっちゃった"
+        },
+        {
+          "who": "しな",
+          "text": "それ、ちょっと夢見がちだけど、本題に戻ろう"
+        },
+        {
+          "who": "さら",
+          "text": "小型でも実用的に使えるって感じがするね"
+        },
+        {
+          "who": "しな",
+          "text": "技術的な細かいところはわからないけど、可能性だけは感じる"
+        },
+        {
+          "who": "さら",
+          "text": "それに国産のLLM開発も進んできてるし、つながりそうだね"
+        },
+        {
+          "who": "しな",
+          "text": "身近なところでAIが作られる流れ、すごく面白い"
+        },
+        {
+          "who": "さら",
+          "text": "実際に試してみたくなったよ"
+        },
+        {
+          "who": "しな",
+          "text": "午後もがんばっていこうね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1308/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261205-1007",
       "at": "2026-12-05 10:07",
       "news": {

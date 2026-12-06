@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0407",
+      "at": "2026-12-07 04:07",
+      "news": {
+        "title": "還暦を祝う赤い花火６０発 松本では華松煙火が打ち上げ",
+        "title_ja": "還暦祝う赤い花火60発 松本の華松煙火",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBNVJ4eVk3SVBab0E3cUZUMG9paXZ4dVhOY3pNRXhiYWdrbkF3MHByV2ExS2lUZnhnbW9aNEdiQlh3MjdHUWt0a0V0cXFzMWVYcm5TanNYZVVNNmFzYjBtbU1LMVo?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "深夜4時の茶話、静かに始めましょうか。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、聞こえる？松本で花火のニュースだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "還暦を祝う赤い花火、60発打ち上げられたって。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、還暦に60発か。うまいこと考えてるね。"
+        },
+        {
+          "who": "さら",
+          "text": "赤い花火って、あ、珍しくない？"
+        },
+        {
+          "who": "しな",
+          "text": "華松煙火は、地元の老舗花火師の名前が由来らしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、老舗か。華松煙火、なんだか素敵な名前だね。"
+        },
+        {
+          "who": "さら",
+          "text": "由来は何だろう？気になるね。"
+        },
+        {
+          "who": "しな",
+          "text": "ごめん、由来までは私もわからないや。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そういえば昔、お祭りの花火見たことあるよ。"
+        },
+        {
+          "who": "さら",
+          "text": "川の近くで、すごく賑やかだったなあ。"
+        },
+        {
+          "who": "しな",
+          "text": "それでそれで？"
+        },
+        {
+          "who": "さら",
+          "text": "あ、音より光がきれいで、見とれちゃった。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0407/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0307",
       "at": "2026-12-07 03:07",
       "news": {

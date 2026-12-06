@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261207-0507",
+      "at": "2026-12-07 05:07",
+      "news": {
+        "title": "広島、白星遠く Ｊリーグ：時事ドットコム",
+        "title_ja": "広島、白星遠く Ｊリーグ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zeFJJcTNKSDI3blpaQk5yODNfVHQ1OG9RMk5Yc19IN2hrVm1jRzR5VWk2eTRKZ29hQmg0MFdvemw5UERGS0NZdW9yYTR4QTd6TzRiUk92SktqbVlwQXhXSWlBYw?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、まだ早いけど元気ですか？"
+        },
+        {
+          "who": "さら",
+          "text": "今朝のニュースで広島のサッカー記事見つけたよ。"
+        },
+        {
+          "who": "しな",
+          "text": "広島か、どんな内容か気になるね。"
+        },
+        {
+          "who": "さら",
+          "text": "白星遠くって、どういう意味だろう？"
+        },
+        {
+          "who": "しな",
+          "text": "勝ちが遠いってこと、なかなか勝てない状態を指すんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、そんな状況なら逆に見に行きたくなるね。"
+        },
+        {
+          "who": "しな",
+          "text": "実は昔、スタジアムで応援したことがあってね。"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？どうだったの？"
+        },
+        {
+          "who": "しな",
+          "text": "声を出すと一気に元気になって、チームも盛り上がってたんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "応援って本当に楽しそうだね。"
+        },
+        {
+          "who": "しな",
+          "text": "やっぱり広島の試合、みんなで応援したいよね。"
+        },
+        {
+          "who": "さら",
+          "text": "スタジアムの雰囲気、きっとワクワクするんだろうな。"
+        },
+        {
+          "who": "しな",
+          "text": "朝の茶話、これでおしまい。またね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0507/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0407",
       "at": "2026-12-07 04:07",
       "news": {

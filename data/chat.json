@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261206-2207",
+      "at": "2026-12-06 22:07",
+      "news": {
+        "title": "ガーデンイルミネーションIN西大寺2026",
+        "title_ja": "西大寺でガーデンイルミネーション2026",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2VzloRDAyeFgySUNDMXd5MG8tdks2bElJNGdhM0VoSmoxU1F4bTFqTnRBdUtjTDdRS1RDVjhONFpYWl94WWpxNzlSUGZobzdqMEtnanRZZ2dRSFY0NEtVNQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜10時の茶話の時間よ。しなです。"
+        },
+        {
+          "who": "さら",
+          "text": "さらです。今夜もゆるくおつきあいくださいね。あ、西大寺でガーデンイルミネーションの話聞いたんだけど..."
+        },
+        {
+          "who": "さら",
+          "text": "そうそう、「ガーデンイルミネーションIN西大寺2026」って見出しを見たんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、2026年だって。まだ先だけど、楽しみだね。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、ガーデンイルミネーションってなんだろう？"
+        },
+        {
+          "who": "さら",
+          "text": "えっと、庭や植物を光で飾る催しみたい。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、光に包まれた庭って、きれいだろうなあ。"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、想像しただけでわくわくする。"
+        },
+        {
+          "who": "さら",
+          "text": "冬の夜って、あったか〜い飲み物が欲しくなるよね。"
+        },
+        {
+          "who": "さら",
+          "text": "見ながら温かいものを飲んだら、幸せそう/**だよね**/**."
+        },
+        {
+          "who": "しな",
+          "text": "うんうん、それ、いいねえ。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、ごめん、話がそれた。イルミネーションに戻るね。"
+        },
+        {
+          "who": "しな",
+          "text": "イルミネーション、どんな見どころがあるか、しなちゃんどう思う？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-2207/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261206-2107",
       "at": "2026-12-06 21:07",
       "news": {

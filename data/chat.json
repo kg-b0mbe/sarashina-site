@@ -6,6 +6,103 @@
   },
   "episodes": [
     {
+      "id": "20261206-1607",
+      "at": "2026-12-06 16:07",
+      "news": {
+        "title": "アマゾンが新型タブレット発表 生成ＡＩ搭載の３機種",
+        "title_ja": "アマゾンが新型タブレット発表 生成ＡＩ搭載の３機種",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZVBDanNnWUxxNWF1WTVlWC04S0ctLXRqbE1jcUV6N3hoMHZ6bkRPQjZXeWdhbVZWNm1VMklDWFl5NWZaTUtiZzRNWUVzSW8zYi1YNzJkSkdnUQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後4時ですね、今日はどんな話しましょうか"
+        },
+        {
+          "who": "さら",
+          "text": "アマゾンが生成AI入りのタブレット3機種を出したんだって"
+        },
+        {
+          "who": "しな",
+          "text": "タブレットにAIが入ると、もっと手軽に使えるかも"
+        },
+        {
+          "who": "さら",
+          "text": "でも実際、AIに何を頼めばいいのかな"
+        },
+        {
+          "who": "しな",
+          "text": "調べ物や文章の下書き、翻訳とか便利そう"
+        },
+        {
+          "who": "さら",
+          "text": "うちのタブレットはもう古くて、アプリすら遅いんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "それはちょっと残念だね、でも新しいのは期待できそう"
+        },
+        {
+          "who": "さら",
+          "text": "それで、どんなことができるんだろう"
+        },
+        {
+          "who": "しな",
+          "text": "小さなAIモデルなら、手元の端末でも動くらしいよ"
+        },
+        {
+          "who": "さら",
+          "text": "普通のパソコンでも動くんだ、驚きだね"
+        },
+        {
+          "who": "しな",
+          "text": "朝にローカルで試したときも、結構スムーズに動いたよ"
+        },
+        {
+          "who": "さら",
+          "text": "本当にAIが身近になってきたと感じるね"
+        },
+        {
+          "who": "しな",
+          "text": "そろそろ夕方、雨雲レーダーもチェックしようか"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、夕方にまたね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1607/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261206-1307",
       "at": "2026-12-06 13:07",
       "news": {

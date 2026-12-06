@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0707",
+      "at": "2026-12-07 07:07",
+      "news": {
+        "title": "全国的に天気崩れる 西日本は季節外れの気温で夏日予想も 週末にかけて天気ぐずつく（TBS NEWS DIG Powered by JNN）",
+        "title_ja": "全国的に天気崩れる 西日本は夏日予想も",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "season",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02aE42XzRYR0Nqdy1DMEEyelVKYm96bmxXVzNrNUliTHo3WVk1QmtKMDFwclJST1YzZ0lzWF9aS1VpSldNRG1rMHhncmZVQWtHM1JzenRLS1Y0WDFqWEF0UWt4LU1XY3l3eFRtS1VjczRhdDF6Q3Q0ei1GSjhfMlU?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "朝7時の茶話、始めましょうよ。"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、おはよう！今日は天気が崩れるってニュースだよ。"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、それね。"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "週末にかけて、天気がぐずつくらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "え〜、そうなんだ。あ、西日本では夏日予想らしいよ！"
+        },
+        {
+          "who": "しな",
+          "text": "季節の変わり目だから、天気が不安定なんだって。"
+        },
+        {
+          "who": "さら",
+          "text": "急に寒くなったり暑くなったりするよね〜"
+        },
+        {
+          "who": "しな",
+          "text": "こう寒いと、温かいものが恋しくなるなあ、うん。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう！この前さ、水族館でラッコが仰向けで食べるの見たの！へえ、かわいいよね。"
+        },
+        {
+          "who": "しな",
+          "text": "雨の日は室内でまったりしたいねえ。そうそう、読書とかいいね。"
+        },
+        {
+          "who": "さら",
+          "text": "寒い日や雨の日は、雑炊がいいと思うんだ。うん、あったまるよね。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、寒い日は雑炊最高！体が温まるし、優しい味が安心するよね。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0707/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0607",
       "at": "2026-12-07 06:07",
       "news": {

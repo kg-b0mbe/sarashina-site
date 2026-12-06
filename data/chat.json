@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261206-1008",
+      "at": "2026-12-06 10:08",
+      "news": {
+        "title": "「AI生成楽曲はサブスク収益対象外」とユーチューブ発表 人間の声の権利保護",
+        "title_ja": "「AI生成楽曲はサブスク収益対象外」とユーチューブ発表 人間の声の権利保護",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNZE9aODlneHZEQkZjeEtKS0pvYkszUlBrc1poeklzY0h0WjV6TzBFQlgxa1RUeWQyUGFLSVRjWlJSU2d6V1FWb1E3VXU1eFMyT2dyN1FNTEFlSzhhVzN4dWJFOGdQU3dTQzF3VGtRNE5vVGZPWGc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時、お茶の時間だね。うん、お茶すすめていい？"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、お茶すすめていい？あ、ユーチューブでAI楽曲の話があったんだって"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、AIの曲がどうしたの？"
+        },
+        {
+          "who": "しな",
+          "text": "うん、AIが曲作れるようになったんだって。どんなのか聞いてみたいな"
+        },
+        {
+          "who": "さら",
+          "text": "それが、サブスクの収益から外れるらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "うん、AI生成楽曲は収益対象外なんだって"
+        },
+        {
+          "who": "さら",
+          "text": "あと、人間の声の権利保護って書いてあったけど"
+        },
+        {
+          "who": "さら",
+          "text": "それってどういうこと？"
+        },
+        {
+          "who": "しな",
+          "text": "人の声は特別な価値を持つ方針らしいよ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、歌って声が命だもんね"
+        },
+        {
+          "who": "さら",
+          "text": "歌い手さんの声って大事だなあ"
+        },
+        {
+          "who": "しな",
+          "text": "声の良しあしは奥深いけどね"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、この前カラオケでさ、声を張りすぎて、"
+        },
+        {
+          "who": "さら",
+          "text": "のどがかれちゃった！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261206-0707",
       "at": "2026-12-06 07:07",
       "news": {

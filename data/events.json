@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-21",
+  "updated_at": "2026-12-07",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -143,6 +143,71 @@
         "https://docs.sarashina.ai/models",
         "https://sarashina.ai/"
       ]
+    },
+    {
+      "id": "auto-2026-06-30-0c9e37",
+      "date": "2026-06-30",
+      "kind": "release",
+      "title": "Sarashina3 mini / Sarashina3 nano 公開",
+      "summary": "Sarashina3シリーズの新たな思考モデル、Sarashina3 mini / Sarashina3 nanoをフルスクラッチで開発し公開。",
+      "models": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rb2Y3Q1FXSTZnY2pHM0NJZ0JWU0NQZ2pNUEVYMmFMeHBDRzcxd3phVjRHNzVTQmxoeXdtYTVGZVc5a3RKcmlkaHBtNXBhSDZUQV9YQWxxQVVsNEI4S05xQVE2UFhnWUozUHdR?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "auto-2026-08-12-9e179d",
+      "date": "2026-08-12",
+      "kind": "company",
+      "title": "SBTと順天堂大の医療特化LLM共同研究発表",
+      "summary": "SB Intuitionsが順天堂大などと医療特化LLMの共同研究を開始。診断・文書作成支援での活用を目指す。",
+      "models": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdWtLTnN5bW5vTDJzV3BCX3ZYVy1mMkFXQmRCTHY0eEpxb21TaVBMbklhZnd3MURDODlaZ3hVU1hhcm1EQkhqN29UMXBFSkZZdHFzZS0wb0FXZw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "auto-2026-06-30-89523c",
+      "date": "2026-06-30",
+      "kind": "release",
+      "title": "Sarashinaクラウドサービス西日本データセンター提供開始発表",
+      "summary": "ソフトバンクが国産生成AI「Sarashina」のクラウドサービスを西日本のデータセンターで10月に提供開始予定と発表。",
+      "models": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EdHpKRDIyY2FUNnlhTzNYZE1aNVV3QmtpOFlmeUlwTVVuUVJ6T3M0cHlvZzR0MFZRZEliTDVOZU9PcmJETVZyUlVfTllKYzdzWmJ3NWxqTkV2aXJRUi0zYkV2aw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "auto-2025-03-10-702ca4",
+      "date": "2025-03-10",
+      "kind": "release",
+      "title": "Sarashina2.2シリーズ公開",
+      "summary": "SB Intuitionsが日本語処理に特化した小規模言語モデル「Sarashina2.2」シリーズを公開。パラメータ数5億、10億、30億で商用利用可能。",
+      "models": [
+        "sarashina2.2-0.5b-instruct",
+        "sarashina2.2-1b-instruct",
+        "sarashina2.2-3b-instruct",
+        "sarashina2.2-base"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1weUlxekcteEdDRkJ4T0poU1JKTS1wcXgyVTl5V2RTeHVjV1JFeDM0RWoyOGRYbTNlR3ZuR0lvNlN6RGFFMjFLLVJWaEl1M1hNZjhDdzU2eUdjTnBBZDdwVHhkbjhCd3dvR0N6UWh1OU1BUQ?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "auto-2024-06-18-820cc8",
+      "date": "2024-06-18",
+      "kind": "release",
+      "title": "Sarashinaシリーズ一般公開と3900億パラメータLLM構築目標発表",
+      "summary": "ソフトバンク子会社SB Intuitionsが独自LLM「Sarashina」シリーズの一般公開を発表。24年度中の3900億パラメータLLM構築を目指す。",
+      "models": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GRGZ5QUNQdXhEYV9ONU5YbjlnUUg5SGo5NjFXWFdNTXZtRTlQMlFfRnFnLVQ3VjRFR2twcEgwX0dxSjFKN1o1cGthRXljSEc4NGV5cDVPMFItRWNkYWt6S1Vxek5CeHdDZHg2Xw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ],
   "world": [
@@ -397,6 +462,17 @@
       "sources": [
         "https://openai.com/ja-JP/index/gpt-6-astra/"
       ]
+    },
+    {
+      "id": "claude-fable-5-1",
+      "date": "2026-09-05",
+      "company": "anthropic",
+      "title": "Anthropic「Claude Fable 5.1」発表",
+      "summary": "Anthropicがコスト減と脆弱性検知に対応したAIモデル「Claude Fable 5.1」を発表",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUFc3aHVxN2k2WnNSNnpkb3hUU09TT0RkWmlpWUt2S3hFWHE4ZmJyX2NHLUZJRFlpZ1g4a0tZRW9SYmdHblhyRHFrcjdsUkI3M2xXb184SmFydVJlLWhibWRidUI1bzVaVVFka0dJV0I3dw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ]
 }

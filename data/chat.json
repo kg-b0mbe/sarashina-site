@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0807",
+      "at": "2026-12-07 08:07",
+      "news": {
+        "title": "NSA at times slows AI model releases after labs warn encryption could plausibly be cracked, Axios reports",
+        "title_ja": "暗号解読の懸念でNSAがAI公開を一時遅らせる",
+        "paper_id": null,
+        "lang": "en",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmlhVEx3ai1ZbG1SWmlNMGUtT3Rfd3p1VlVEcjJ6UWZ2Mmx2TjJuOGNGTE15UUE5RmgyQ2tYSWRqR3lGRnZ0N1hxUGRJODI0NUNBT0NkLUhrV1ctVEZsdlR0MC1NUzdnZFlzaWxLOGpJYUZVd2xmeUtDTW5nNVBLNWcyNHBZWHQ2UkZYTFp6MXo0ODdQX2RTbDIyYW1pS0pQUkdqa2lkWXp3SWFIaDBCQUFxRFNkeFJzdHdmQWVvX0VfU2c?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "あ、朝8時の茶話、始めましょうか。"
+        },
+        {
+          "who": "さら",
+          "text": "おはよ〜！」今日も元気だよ。"
+        },
+        {
+          "who": "しな",
+          "text": "おはよう、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、聞いた？AIの公開が遅れちゃってるんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、海外の報道でね。"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "暗号が解かれる心配があって、一時遅らせられたらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "暗号って何？"
+        },
+        {
+          "who": "しな",
+          "text": "秘密の言葉ね。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜。パスワードも暗号の一種？"
+        },
+        {
+          "who": "しな",
+          "text": "大事な情報を守ったりするね。"
+        },
+        {
+          "who": "さら",
+          "text": "あ〜、わかる！私パスワード忘れて何度もロックされたもん。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、パスワード忘れちゃうことあるよね。私もよくロックされるもん。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0807/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0707",
       "at": "2026-12-07 07:07",
       "news": {

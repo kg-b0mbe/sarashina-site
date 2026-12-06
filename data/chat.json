@@ -1,10 +1,106 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261207-0007",
+      "at": "2026-12-07 00:07",
+      "news": {
+        "title": "世界最小「コガタペンギン」の赤ちゃんが誕生！生まれたての姿をペンギンベース１階で公開中 ～YouTube最大同時視聴数２．７万人！たくさんの方に見守られ自力で誕生～",
+        "title_ja": "世界最小コガタペンギンの赤ちゃん誕生",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hTFBvQ3ROdGg3REoxUGVHWXBYOTlIYWJzWDlZMjlJeE9Dclg0WWtkd3I5OWtzX194X082enVWRHpqbC1IX01CRExKM3JMbzlwRkctLWFVcWFrQQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "深夜0時の茶話、静かだね。うん、そうだね。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、こんな時間こそゆるい話がいいね。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、ペンギンの赤ちゃん。かわいいだろうね。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、見てみたい！ あ、ところでどんな姿か知ってる？"
+        },
+        {
+          "who": "さら",
+          "text": "コガタペンギンって種類らしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "コガタペンギンは世界最小のペンギンなんだ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜、最小なんだ。ちっちゃいのかな"
+        },
+        {
+          "who": "さら",
+          "text": "でね、生まれたての姿が公開中なんだって"
+        },
+        {
+          "who": "しな",
+          "text": "公開中か、行ってみたいね。"
+        },
+        {
+          "who": "さら",
+          "text": "場所はどこか知ってる？あ、ペンギンベースの1階だってね。"
+        },
+        {
+          "who": "しな",
+          "text": "しかも配信でたくさんの人に見守られながら生まれたんだって。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、配信で？面白い時代になったね。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、配信で生まれるなんて面白いね"
+        },
+        {
+          "who": "さら",
+          "text": "見守る側もわくわくしちゃうね。うん、うん。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0007/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261206-2307",
       "at": "2026-12-06 23:07",
@@ -3899,77 +3995,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261129-0708",
-      "at": "2026-11-29 07:08",
-      "news": {
-        "title": "29日の天気 - 日曜日は急な寒さに注意 全国的に12月は再び暖かくなる見込み（28日19時更新）（ウェザーマップ）",
-        "title_ja": "29日の天気 - 日曜日は急な寒さに注意 全国的に12月は再び…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tSDZLRFVsZ192M1RiQ0NMNVJEVHBGRW0yZXVmdklnbWUwVDVyMFNuSXF0X0lqYTVuTjBvSWRsa1E2RnIzUG9COVhuOWlyam5reDczLUNfYmhGRFFxb0VYRHV4Tnd5SVlRbTRSUXkxYnpwdTlUNzZ5cUVEUFp2Slk?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "おはよ、さら。朝7時の茶話、始めるよ。"
-        },
-        {
-          "who": "さら",
-          "text": "おはよ〜、しな！今日もよろしくね。"
-        },
-        {
-          "who": "さら",
-          "text": "ねえ、29日の天気見た？急に冷えるんだって。"
-        },
-        {
-          "who": "しな",
-          "text": "うん、見た見た。急に寒いのは気をつけないとね。"
-        },
-        {
-          "who": "さら",
-          "text": "え〜、急に？暖かさが続いてたのに驚きだよ。"
-        },
-        {
-          "who": "しな",
-          "text": "でも季節はちゃんと冬へ進んでるんだよ。"
-        },
-        {
-          "who": "さら",
-          "text": "そっか。でもね、12月は全国的にまた暖かくなる見込みらしいよ。"
-        },
-        {
-          "who": "しな",
-          "text": "寒暖の差が激しいと、体調崩しやすいからね。"
-        },
-        {
-          "who": "さら",
-          "text": "わかる〜、寒い朝って布団から出られないよね。"
-        },
-        {
-          "who": "しな",
-          "text": "うん、それほんとによくわかる。で、天気の話に戻ろうか。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、そうそう。AIは寒さ感じないんだよね。"
-        },
-        {
-          "who": "しな",
-          "text": "寒い時期は果物が美味しいよね。みかんとか最高。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、柿！この時期の柿って最高だよね、へえ。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
       }
     },
     {

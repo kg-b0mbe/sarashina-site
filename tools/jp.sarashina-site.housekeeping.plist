@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Mac miniで毎日4:37に、たまっていくもの（ログ・音声リポジトリの古い控え・一時ファイル）を片づける。決まりは LIFECYCLE.md -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>jp.sarashina-site.housekeeping</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string><string>-lc</string>
+    <string>cd REPO_PATH &amp;&amp; /usr/bin/python3 tools/housekeeping.py --apply</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>4</integer><key>Minute</key><integer>37</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/sarashina-housekeeping.log</string>
+  <key>StandardErrorPath</key><string>/tmp/sarashina-housekeeping.log</string>
+</dict>
+</plist>

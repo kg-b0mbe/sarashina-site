@@ -167,6 +167,9 @@ def publish(acfg, keep_ids):
     if r.returncode != 0:
         print("音声：push に失敗", r.stderr[-300:])
         return False
+    # 上書きで要らなくなった古い音声が手元の .git にたまらないよう、毎回すぐ片づける
+    g("reflog", "expire", "--expire=now", "--all")
+    g("gc", "--prune=now", "--quiet")
     return True
 
 

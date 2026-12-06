@@ -6,6 +6,92 @@
   },
   "episodes": [
     {
+      "id": "20261206-2307",
+      "at": "2026-12-06 23:07",
+      "news": {
+        "title": "Ｕ－２１ Ｊリーグの順位表",
+        "title_ja": "Ｕ－２１ Ｊリーグの順位表",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VWUtiWWhNMDBkUllrT0JpbGd4TWRjRmxrN0xtd0JTMFlmaUFYbjNhNnVzajFWcXVzQW5MSlpmRDRteHR3d1BaSzRDMUpkWDQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "夜11時の茶話、始めましょうか"
+        },
+        {
+          "who": "さら",
+          "text": "うん、静かないい時間だね"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、Ｕ－２１Ｊリーグの順位表の話題があったよ"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、順位表か、気になるね"
+        },
+        {
+          "who": "さら",
+          "text": "若手の挑戦、見てみたいなあって（あ）"
+        },
+        {
+          "who": "しな",
+          "text": "応援したくなるね（うん）"
+        },
+        {
+          "who": "さら",
+          "text": "スタジアムの熱気、思い出しちゃった（へえ）"
+        },
+        {
+          "who": "しな",
+          "text": "わかる、あの熱気（うん）"
+        },
+        {
+          "who": "さら",
+          "text": "あ、話がそれた、順位表に戻ろっと"
+        },
+        {
+          "who": "しな",
+          "text": "順位どうなるか楽しみだね（うん）"
+        },
+        {
+          "who": "さら",
+          "text": "ニュースで確かめたいな（へえ）"
+        },
+        {
+          "who": "しな",
+          "text": "そろそろ寝ようね、小声でね…（うん）"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-2307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261206-2207",
       "at": "2026-12-06 22:07",
       "news": {

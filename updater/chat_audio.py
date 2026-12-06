@@ -42,7 +42,9 @@ GAP = 11  # 1分6回の上限に合わせて、1行ごとに空ける秒数
 
 # TTSが受け付けない文字を、読める形に直す
 REPL = {"…": "、", "‥": "、", "〜": "ー", "～": "ー", "×": "かける", "°": "度", "℃": "度",
-        "￥": "円", "♪": "", "☆": "", "★": "", "※": "", "→": "、", "・": "、"}
+        "￥": "円", "♪": "", "☆": "", "★": "", "※": "", "→": "、", "・": "、",
+        "“": "「", "”": "」", "„": "「", "‟": "「", "‘": "", "’": "", "″": "", "′": "", "＂": "", '"': "",
+        "―": "、", "—": "、", "–": "、", "‐": "ー", "‑": "ー", "«": "「", "»": "」", "《": "「", "》": "」"}
 
 
 def speakable(text):
@@ -75,12 +77,15 @@ def audio_cfg():
             "keep_days": int(os.environ.get("CHAT_AUDIO_KEEP_DAYS", "7"))}
 
 
+BAD_CHAR = re.compile(r"unsupported character: '(.)'")
+
+
 def tts(acfg, text, voice):
-    body = json.dumps({"model": MODEL, "input": text, "voice": voice,
-                       "response_format": "mp3", "speed": acfg["speed"]}).encode()
-    req = urllib.request.Request(acfg["base_url"] + "/audio/speech", data=body, headers={
-        "Authorization": "Bearer " + acfg["api_key"], "Content-Type": "application/json"})
-    for _ in range(4):
+    for _ in range(8):
+        body = json.dumps({"model": MODEL, "input": text, "voice": voice,
+                           "response_format": "mp3", "speed": acfg["speed"]}).encode()
+        req = urllib.request.Request(acfg["base_url"] + "/audio/speech", data=body, headers={
+            "Authorization": "Bearer " + acfg["api_key"], "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 return r.read()
@@ -88,7 +93,15 @@ def tts(acfg, text, voice):
             if e.code == 429:
                 time.sleep(int(e.headers.get("Retry-After") or 15))
                 continue
-            print(f"音声：失敗 {e.code} {e.read()[:200].decode('utf-8', 'replace')}")
+            msg = e.read()[:300].decode("utf-8", "replace")
+            m = BAD_CHAR.search(msg)
+            if e.code == 400 and m and m.group(1) in text:
+                # 読めない文字だと言われたら、その文字を外して読み直す（1行の音声が欠けて回ごと声なしになるのを防ぐ）
+                print(f"音声：読めない文字 {m.group(1)!r} を外して読み直します")
+                text = text.replace(m.group(1), "").strip() or "うん。"
+                time.sleep(GAP)
+                continue
+            print(f"音声：失敗 {e.code} {msg[:200]}")
             return None
         except (urllib.error.URLError, TimeoutError) as e:
             print("音声：つながりません", e)

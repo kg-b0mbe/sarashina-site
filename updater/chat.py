@@ -338,7 +338,8 @@ def clean_title(title):
 
 
 # 末尾の媒体名・番組名：「（産経）」「(Nスタ)」「【日テレNEWS】」「 - 産経ニュース」「 ― TBS NEWS DIG」など
-MEDIA_TAIL = re.compile(r"\s*(?:[（(【\[][^（）()【】\[\]0-9０-９]{1,12}[）)】\]]|\s[-－―–—]\s*[^-－―–—]{2,20})\s*$")
+MEDIA_TAIL = re.compile(r"\s*(?:[（(][^（）()0-9０-９]{0,12}[（(][^（）()]{1,10}[）)][）)]"  # （テレビ朝日系（ANN））
+                        r"|[（(【\[][^（）()【】\[\]0-9０-９]{1,12}[）)】\]]|\s[-－―–—]\s*[^-－―–—]{2,20})\s*$")
 
 
 def strip_media(title):
@@ -776,7 +777,7 @@ def main():
         return
     with single_run():
         if not args.dry_run:
-            if u.git("status", "--porcelain").stdout.strip():
+            if u.git("status", "--porcelain", "--untracked-files=no").stdout.strip():  # 置いただけのファイルでは止めない
                 sys.exit("作業ツリーに未コミットの変更があります。")
             u.git("checkout", cfg["branch"])
             u.git("pull", "--ff-only")

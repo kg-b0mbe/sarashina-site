@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0607",
+      "at": "2026-12-07 06:07",
+      "news": {
+        "title": "海遊館でラッコ4頭、きょうから展示 9年ぶり、アラスカで保護",
+        "title_ja": "海遊館でラッコ4頭、きょうから展示",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nUjYzVnhrYVZYQXlGTy1LaERzOHpmeWFDVjFQcnhBNU1pWl9YU0pPZ182MEg4NXlWMWxFVzFxTmFqX2d4ZDFGUzREdzNybjlvQU9rdlJDQ0xBN2g4ZWJiVzk5ZTQtNFE?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "あ、朝6時、茶話の時間だよ、さら。"
+        },
+        {
+          "who": "しな",
+          "text": "しなと、今日もよろしくね、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、さらで〜す！"
+        },
+        {
+          "who": "しな",
+          "text": "今日もよろしくね、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "あのね、海遊館のニュース！ラッコ4頭、きょうから展示だって！"
+        },
+        {
+          "who": "さら",
+          "text": "9年ぶりの展示らしいよ！"
+        },
+        {
+          "who": "しな",
+          "text": "おっ、ラッコね。どんなラッコが来るのかな？"
+        },
+        {
+          "who": "しな",
+          "text": "9年ぶりなら、ファンも多かっただろうね。"
+        },
+        {
+          "who": "さら",
+          "text": "9年ぶりってどういうこと？あ、新しいラッコが来るの？"
+        },
+        {
+          "who": "しな",
+          "text": "アラスカで保護された子たちなんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜、見てみたいなあ"
+        },
+        {
+          "who": "しな",
+          "text": "仰向けで食べる姿が人気なんだ"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、昔水族館で見たことある！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0607/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0507",
       "at": "2026-12-07 05:07",
       "news": {

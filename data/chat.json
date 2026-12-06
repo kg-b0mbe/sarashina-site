@@ -6,6 +6,103 @@
   },
   "episodes": [
     {
+      "id": "20261206-1307",
+      "at": "2026-12-06 13:07",
+      "news": {
+        "title": "StrataでQwen4 35Bをローカル実行するのに必要なグラボ",
+        "title_ja": "StrataでQwen4 35Bをローカル実行するのに必要なグラボ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iX0xYU1pNTlQ3T1V5ajU0Mk0yZDY4MHFiWHBqcHdHY0k3c09zd0xHenQxRGczcjdQVjlSUVRwZm5DSlVHb3dtNkVMMFJyN3FPQkgyS1h4NU9EcTdPS3pQUkowSDU5QVpkZmRGRzVReU53b1lWLVhoYQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "お昼の茶話、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "カラオケでのどをからせた話、続き聞いてくれる？"
+        },
+        {
+          "who": "しな",
+          "text": "それは大変だったね、大丈夫？"
+        },
+        {
+          "who": "さら",
+          "text": "声を出す機械があれば、すぐに歌えるかもって考えてたんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "実はAIを家のパソコンで動かす方法があるらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "ローカルで動くって、どういうこと？"
+        },
+        {
+          "who": "しな",
+          "text": "ネットを通さず、手元のPCだけで計算する仕組みだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "見出し読んだら、StrataでQwen4 35Bをローカル実行するのに必要なグラボって書いてあった。"
+        },
+        {
+          "who": "しな",
+          "text": "グラボの性能次第で、動くかどうかが決まるんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "うちのパソコンでも動くのかな、気になる。"
+        },
+        {
+          "who": "しな",
+          "text": "正直わからないけど、スペック調べてみるのはどう？"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、昨日の雨雲レーダーで急に雨が来たよね。"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、でも今はAIの話に戻ろうか。"
+        },
+        {
+          "who": "さら",
+          "text": "午後もがんばろうね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261206-1008",
       "at": "2026-12-06 10:08",
       "news": {

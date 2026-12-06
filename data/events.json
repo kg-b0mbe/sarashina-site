@@ -129,6 +129,20 @@
       "sources": [
         "https://www.sbbit.jp/article/cont1/187994"
       ]
+    },
+    {
+      "id": "sarashina3.2v-nano-thinking",
+      "date": "2026-12",
+      "kind": "release",
+      "title": "画像を読める思考モデル「Sarashina3.2v nano thinking」を追加",
+      "summary": "Sarashinaサービスに、画像を入力できるマルチモーダルの思考モデルが加わった。グラフの読み取りや縦書き文書のOCRに対応し、言語の力と画像を読む力を両立させたとしている。",
+      "models": [
+        "sarashina3.2v-nano-thinking"
+      ],
+      "sources": [
+        "https://docs.sarashina.ai/models",
+        "https://sarashina.ai/"
+      ]
     }
   ],
   "world": [

@@ -1,0 +1,11 @@
+{
+  "_説明": "テックブログ以外の発信を、テックブログの一覧・表・図に混ぜる。rss は新しい記事しか返さないので、毎日取り込んで少しずつためる。チームは題名の言葉で決め、当てはまらなければ default_team。",
+  "feeds": [
+    {
+      "rss": "https://note.com/sb_intuitions/rss",
+      "source": "note",
+      "team_rules": [{"pattern": "DevRel", "team": "DevRelチーム"}],
+      "default_team": "公式note（インタビューなど）"
+    }
+  ]
+}

@@ -601,8 +601,9 @@
       "released": "2026-06-30",
       "hf_repo": null,
       "spark": "api",
-      "notes": "入力の安全性を判定する専用モデル（文章は生成しない）。有害な入力にはT1〜T12のカテゴリコードを返す。",
+      "notes": "入力と応答の両方を判定し、有害なものはT1〜T12の12カテゴリに分ける専用モデル（文章は生成しない）。一般対話用のSarashinaをもとに学習。社内の日本語テストでは、入出力平均のF1が68.1で、比べた中で最も高かった他社モデル（gpt-oss-safeguard-20b、66.6）を上回ったと公式ブログで報告。",
       "sources": [
+        "https://www.sbintuitions.co.jp/blog/entry/2026/07/01/071349",
         "https://docs.sarashina.ai/models"
       ]
     },
@@ -728,6 +729,85 @@
       "hf_repo": null,
       "spark": "api",
       "notes": "Sarashina3 translateの後継。入力は最大5,000文字。日本語出力の文体（である調／です・ます調）を指定可能（ベータ）。",
+      "sources": [
+        "https://docs.sarashina.ai/models"
+      ]
+    },
+    {
+      "id": "sarashina3.2v-nano-thinking",
+      "name": "Sarashina3.2v nano thinking",
+      "generation": "Sarashina3.2",
+      "kind": "vision",
+      "modality": [
+        "text",
+        "image"
+      ],
+      "params_b": null,
+      "architecture": null,
+      "training_tokens": null,
+      "context_length": 32768,
+      "license": {
+        "name": "API（提供元の利用規約に従う）",
+        "commercial": null
+      },
+      "availability": "api",
+      "released": "2026-12",
+      "hf_repo": null,
+      "spark": "api",
+      "notes": "画像を読める思考モデル。グラフ（チャート）の読み取りや縦書き文書のOCRができる。速さと軽さを重視した設計で、reasoning_effortで考える量を指定できる。",
+      "sources": [
+        "https://docs.sarashina.ai/models",
+        "https://sarashina.ai/"
+      ]
+    },
+    {
+      "id": "sarashina3.2-tts",
+      "name": "Sarashina3.2 TTS",
+      "generation": "Sarashina3.2",
+      "kind": "tts",
+      "modality": [
+        "text",
+        "audio"
+      ],
+      "params_b": null,
+      "architecture": null,
+      "training_tokens": null,
+      "context_length": null,
+      "license": {
+        "name": "API（提供元の利用規約に従う）",
+        "commercial": null
+      },
+      "availability": "api",
+      "released": null,
+      "hf_repo": null,
+      "spark": "api",
+      "notes": "文章を読み上げる音声合成。日本語の声は女性2種類・男性1種類。1回に700文字まで。この帖の茶話の声にも使っている。",
+      "sources": [
+        "https://docs.sarashina.ai/models"
+      ]
+    },
+    {
+      "id": "sarashina3.2-asr",
+      "name": "Sarashina3.2 ASR",
+      "generation": "Sarashina3.2",
+      "kind": "asr",
+      "modality": [
+        "text",
+        "audio"
+      ],
+      "params_b": null,
+      "architecture": null,
+      "training_tokens": null,
+      "context_length": null,
+      "license": {
+        "name": "API（提供元の利用規約に従う）",
+        "commercial": null
+      },
+      "availability": "api",
+      "released": null,
+      "hf_repo": null,
+      "spark": "api",
+      "notes": "音声を文字にする音声認識。Sarashinaサービスで提供。",
       "sources": [
         "https://docs.sarashina.ai/models"
       ]

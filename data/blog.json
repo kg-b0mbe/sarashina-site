@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "source": "https://www.sbintuitions.co.jp/blog/archive",
+  "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347",
+      "date": "2026-12-03",
+      "title": "Sarashina3.2v nano thinking: フルスクラッチで開発したNative Multimodal LLM",
+      "tag": "model",
+      "models": [
+        "sarashina3.2v-nano-thinking"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "date": "2026-12-01",
+      "title": "日本語に強いLLMなら、なでしこでDOOM風FPSも書けるのか？",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/120020",
+      "date": "2026-12-01",
+      "title": "Sarashina × Prometheus / Grafanaで監視するぞ",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "date": "2026-11-30",
+      "title": "SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000",
+      "date": "2026-11-26",
+      "title": "Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング",
+      "tag": "howto",
+      "models": [
+        "sarashina3-embedding"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/25/170000",
+      "date": "2026-11-25",
+      "title": "日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発",
+      "tag": "model",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721",
+      "date": "2026-11-20",
+      "title": "Sarashina3.2 ASR：日本語トップクラスの認識精度を実現！リアルタイム・専門用語にも強い音声認識モデル",
+      "tag": "model",
+      "models": [
+        "sarashina3.2-asr"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/17/170000",
+      "date": "2026-11-17",
+      "title": "Sarashina を利用した RAG 検索精度の改善 (2/2)",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/12/170000",
+      "date": "2026-11-12",
+      "title": "Sarashina を利用した RAG 検索精度の改善 (1/2)",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/09/170000",
+      "date": "2026-11-09",
+      "title": "Learning to Act with Visual Priors",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "date": "2026-11-06",
+      "title": "Sarashina をコーディングエージェントで使う: OpenCode・Hermes Agent・Crush での利用と、サブエージェントとしての活用",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/05/163543",
+      "date": "2026-11-05",
+      "title": "Sarashina3.2 translate: 常体・敬体を指定できる翻訳モデル",
+      "tag": "model",
+      "models": [
+        "sarashina3.2-translate"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/02/01",
+      "date": "2026-11-02",
+      "title": "Sarashina3.2 mini thinking の安全性",
+      "tag": "trust",
+      "models": [
+        "sarashina3.2-mini-thinking"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000",
+      "date": "2026-10-29",
+      "title": "国産LLM Sarashina3.2 mini thinking の紹介",
+      "tag": "model",
+      "models": [
+        "sarashina3.2-mini-thinking"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/27/170000",
+      "date": "2026-10-27",
+      "title": "Sarashina を利用した RAG システム実現例",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/23/170000",
+      "date": "2026-10-23",
+      "title": "Sarashina3のAPIを、6モデル全部呼んでみた",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n8c46f54c57d9",
+      "date": "2026-10-06",
+      "title": "開発と運用の“架け橋”になる。Inference PFチームリーダーが考えるエンジニアの本質",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n1bd5e787920c",
+      "date": "2026-10-01",
+      "title": "DevRel日記#8 JSAI × テックブログ企画Part 4「OCRデモのバウンディングボックスの面白さに魅せられて 後編」",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/09/30/170000",
+      "date": "2026-09-30",
+      "title": "Training-Free Memory Policies for Revisit Consistency in Video World Models",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/09/28/110000",
+      "date": "2026-09-28",
+      "title": "J-MultiChallenge：日本語マルチターン対話能力評価ベンチマークの公開",
+      "tag": "evaluation",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nde705b113023",
+      "date": "2026-09-28",
+      "title": "【新卒エンジニア座談会】入社半年の4人が語る、現在地とSB Intuitionsで描く未来",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nbc203c6e6209",
+      "date": "2026-09-17",
+      "title": "DevRel日記#7: JSAI × テックブログ企画Part 3「OCRデモのバウンディングボックスの面白さに魅せられて 前編」",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/09/04/123517",
+      "date": "2026-09-04",
+      "title": "Sarashina Image 2.6B: 日本語に強い画像生成基盤モデルへの取り組み",
+      "tag": "model",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/31/105922",
+      "date": "2026-08-31",
+      "title": "YANS2026 参加報告",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n64090028fa5a",
+      "date": "2026-08-31",
+      "title": "4カ国語操るエンジニア、目指す「ちょうどいい塩梅」の機械翻訳とは",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n169553b3b502",
+      "date": "2026-08-26",
+      "title": "DevRel日記#6: JSAI × テックブログ企画Part 2「国産AIの安全性を支える技術を読み解く レッドチーミングチャレンジでガードレールに触れて感じること 後編」",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/19/100000",
+      "date": "2026-08-19",
+      "title": "Streaming Speech-Driven Video Generation for Real-Time Conversational Characters",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/18/083500",
+      "date": "2026-08-18",
+      "title": "Few-Step World Action Models: Action-Side Distillation of Fast-WAM",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nca86e05b6735",
+      "date": "2026-08-14",
+      "title": "DevRel日記#5: JSAI × テックブログ企画Part 1「国産AIの安全性を支える技術を読み解く レッドチーミングチャレンジでガードレールに触れて感じること 前編」",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/13/100002",
+      "date": "2026-08-13",
+      "title": "数百の社内LLMを、人からもシステムからも探せるように - モデルカタログを2ヶ月で作った話",
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/07/170000",
+      "date": "2026-08-07",
+      "title": "トークナイズとトークン効率",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/08/07/143003",
+      "date": "2026-08-07",
+      "title": "Behind the Scenes of Physical AI: UMI Data Collection for a Custom QDD Robot Arm",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n2466ed5e896b",
+      "date": "2026-08-03",
+      "title": "DevRel日記#4: NVIDIAオンサイトイベント「Build-a-Claw-Tokyo」でNVIDIA® NemoClaw™を活用した日本語ASR・同音異義語の個人デモを展示発表しました",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nbfbf22ab2d0e",
+      "date": "2026-07-30",
+      "title": "人とAIの「接点」をつくるHCIチームリーダー。目指す「AIが主役にならない社会」とは",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/07/29/100000",
+      "date": "2026-07-29",
+      "title": "JMT-Safety：日本語マルチターン安全性評価ベンチマークを公開",
+      "tag": "trust",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/07/14/100002",
+      "date": "2026-07-14",
+      "title": "Sarashina3 translate: 翻訳品質を追求した日英・英日翻訳モデル",
+      "tag": "model",
+      "models": [
+        "sarashina3-translate"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/07/03/100056",
+      "date": "2026-07-03",
+      "title": "Sarashina3 rerank: 日本語検索に指示付きリランキングを導入する",
+      "tag": "model",
+      "models": [
+        "sarashina3-rerank"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/07/02/101054",
+      "date": "2026-07-02",
+      "title": "Sarashina3 embedding: 日本語に強い最新のテキスト埋め込みモデル",
+      "tag": "model",
+      "models": [
+        "sarashina3-embedding"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/07/01/071349",
+      "date": "2026-07-01",
+      "title": "Sarashina3 guard: 日本語特化ガードレールモデル",
+      "tag": "trust",
+      "models": [
+        "sarashina3-guard"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000",
+      "date": "2026-06-30",
+      "title": "Sarashina3 mini / Sarashina3 nano: フルスクラッチで開発した最新の国産LLM",
+      "tag": "model",
+      "models": [
+        "sarashina3-mini",
+        "sarashina3-nano"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/06/19/100154",
+      "date": "2026-06-19",
+      "title": "日本語エージェントベンチマーク「J-tau telecom」の公開",
+      "tag": "evaluation",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/06/17/173105",
+      "date": "2026-06-17",
+      "title": "Sarashina2.2-OCRデモアプリケーション展示報告（JSAI2026）",
+      "tag": "event",
+      "models": [
+        "sarashina2.2-ocr"
+      ]
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n88e1c931d492",
+      "date": "2026-06-17",
+      "title": "DevRel日記#3: 番外編！[コード全公開] SB Intuitions nest-ja-0.1bを使い、自分の声でASRできるのか？",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n433d3caeb26d",
+      "date": "2026-06-08",
+      "title": "[イベントレポート]第1回オフライン交流会",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n8b0211068aad",
+      "date": "2026-05-29",
+      "title": "DevRel日記#2: SB Intuitions nest-ja-0.1bでASR fine-tuneしてみた（後編）",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n32d8b72f0e6b",
+      "date": "2026-05-27",
+      "title": "「想定外だった」日本でのキャリア ユニークなチームと挑む、R&D本部長の見据える未来",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/na52968580d23",
+      "date": "2026-05-18",
+      "title": "DevRel日記#1: SB Intuitions nest-ja-0.1bでASR fine-tuneしてみた（前編）",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "howto",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/04/23/081304",
+      "date": "2026-04-23",
+      "title": "学習率減衰なしの事前学習LLMにより、下流タスクで高い性能（ICLR 2026)",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/03/19/161848",
+      "date": "2026-03-19",
+      "title": "DEIM2026参加報告",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/naee0869da627",
+      "date": "2026-03-11",
+      "title": "「より大規模な計算リソース」を求めて。Speech LLMの可能性を切り拓く飽くなき探究心",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n9d17902caa61",
+      "date": "2026-01-28",
+      "title": "LLMに「耳と口」を。大規模基盤という本丸で挑む、「日本人の感性に寄り添う音声AI」の追求",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nbc77485da30c",
+      "date": "2026-01-21",
+      "title": "[イベントレポート] Humanoids Summit 2025",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/11/25/100000",
+      "date": "2025-11-25",
+      "title": "Sarashina2.2-Vision-3B: コンパクトかつ性能が高いVLMの公開",
+      "tag": "model",
+      "models": [
+        "sarashina2.2-vision-3b"
+      ]
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n85005907b337",
+      "date": "2025-11-21",
+      "title": "FIT2025に参加して感じた、金融業界における生成AIへの期待と課題",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n6d09e0065bd7",
+      "date": "2025-10-09",
+      "title": "視野を広げるため挑んだSB Intuitionsインターン",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n65607a68c4dc",
+      "date": "2025-09-17",
+      "title": "新卒エンジニア4人の声 — SB Intuitionsでの挑戦とこれから",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/09/16/160351",
+      "date": "2025-09-16",
+      "title": "WildGuardTestJP: 日本語ガードレールベンチマークの開発",
+      "tag": "trust",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/09/09/113132",
+      "date": "2025-09-09",
+      "title": "『JamC-QA』: 日本の文化や風習に特化した質問応答ベンチマークの構築・公開（後編）",
+      "tag": "evaluation",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/09/09/113113",
+      "date": "2025-09-09",
+      "title": "『JamC-QA』: 日本の文化や風習に特化した質問応答ベンチマークの構築・公開（前編）",
+      "tag": "evaluation",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n41d5e0270eab",
+      "date": "2025-09-03",
+      "title": "思い立った瞬間に自然とAIを活用できる、そんな世界観を実現したい。情報システムチーム リーダーが目指すものとは。",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/08/20/160139",
+      "date": "2025-08-20",
+      "title": "Sarashina-Embedding-v2-1B: 日本語に特化した指示を付与できるテキスト埋め込みモデル",
+      "tag": "model",
+      "models": [
+        "sarashina-embedding-v2-1b"
+      ]
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n4d9a0afe646a",
+      "date": "2025-08-04",
+      "title": "データでSB Intuitionsを支える。データプラットフォームエンジニアの挑戦",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nf9b9f1c96591",
+      "date": "2025-07-01",
+      "title": "SB IntuitionsにKaggle Grandmasterが誕生！Deep Researchチームの奥山が語るAIと競技、そして次の挑戦",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/06/20/143234",
+      "date": "2025-06-20",
+      "title": "ICML 2025に論文が採択されました",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/05/26/115839",
+      "date": "2025-05-26",
+      "title": "日本語ModernBERTの開発: トークナイザと性能の関係編 (3/3)",
+      "tag": "model",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/05/26/115827",
+      "date": "2025-05-26",
+      "title": "日本語ModernBERTの開発: 分析編 (2/3)",
+      "tag": "model",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/05/26/115815",
+      "date": "2025-05-26",
+      "title": "日本語ModernBERTの開発: 開発と評価編 (1/3)",
+      "tag": "model",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n545283cc9ac6",
+      "date": "2025-04-30",
+      "title": "外資出身の採用リクルーターが目指すのは、圧倒的な規模拡大と世界で勝てる組織作り",
+      "team": "公式note（インタビューなど）",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n3355bf3988cb",
+      "date": "2025-04-30",
+      "title": "生成AIという革新の中心地からの情報発信。広報・DevRelの熱い場所",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "people",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/31/095704",
+      "date": "2025-03-31",
+      "title": "COLING2025の参加報告",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/19/120122",
+      "date": "2025-03-19",
+      "title": "日本語 LLM の安全性境界テスト",
+      "tag": "trust",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/17/111703",
+      "date": "2025-03-17",
+      "title": "Sarashina2-Vision-8B, 14Bの性能評価",
+      "tag": "evaluation",
+      "models": [
+        "sarashina2-vision-8b",
+        "sarashina2-vision-14b"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/17/111659",
+      "date": "2025-03-17",
+      "title": "Sarashina2-Vision: 日本語特化の大規模視覚言語モデルの公開",
+      "tag": "model",
+      "models": [
+        "sarashina2-vision-8b",
+        "sarashina2-vision-14b"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/12/100614",
+      "date": "2025-03-12",
+      "title": "バックトラッキングを活用したマルチエージェントシステムによる複数制約充足プランニング",
+      "tag": "research",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/07/093143",
+      "date": "2025-03-07",
+      "title": "Sarashina2.2-Instruct：コンパクトかつ性能の高い日本語Instructモデル",
+      "tag": "model",
+      "models": [
+        "sarashina2.2-0.5b-instruct",
+        "sarashina2.2-1b-instruct",
+        "sarashina2.2-3b-instruct"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/03/06/112144",
+      "date": "2025-03-06",
+      "title": "Sarashina2.2：数学・コーディングタスクの性能を向上させた日本語言語モデル",
+      "tag": "model",
+      "models": [
+        "sarashina2.2-base"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/02/03/180848",
+      "date": "2025-02-03",
+      "title": "Sarashina-Embedding-v1-1B: 日本語LLMをベースにしたテキスト埋め込み(2/2)~発展編~",
+      "tag": "model",
+      "models": [
+        "sarashina-embedding-v1-1b"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2025/01/15/170342",
+      "date": "2025-01-15",
+      "title": "Sarashina-Embedding-v1-1B: 日本語LLMをベースにしたテキスト埋め込み(1/2)~基本編~",
+      "tag": "model",
+      "models": [
+        "sarashina-embedding-v1-1b"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/11/25/175000",
+      "date": "2024-11-25",
+      "title": "Sarashina2-8x70Bの公開",
+      "tag": "model",
+      "models": [
+        "sarashina2-8x70b"
+      ]
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/11/12/171947",
+      "date": "2024-11-12",
+      "title": "LLMの盗用を守るフィンガープリンティング",
+      "tag": "trust",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/10/24/155238",
+      "date": "2024-10-24",
+      "title": "SIGDIAL2024の参加報告",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/10/18/090000",
+      "date": "2024-10-18",
+      "title": "多肢選択形式のVLMベンチマーク",
+      "tag": "evaluation",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/10/07/100444",
+      "date": "2024-10-07",
+      "title": "Interspeech 2024の参加報告",
+      "tag": "event",
+      "models": []
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2024/09/17/150213",
+      "date": "2024-09-17",
+      "title": "ACL 2024の参加報告",
+      "tag": "event",
+      "models": []
+    }
+  ]
+}

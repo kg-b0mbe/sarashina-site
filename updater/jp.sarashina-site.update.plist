@@ -12,7 +12,7 @@
   <array>
     <string>/bin/zsh</string>
     <string>-lc</string>
-    <string>cd REPO_PATH &amp;&amp; /usr/bin/python3 updater/hf_stats.py; /usr/bin/python3 updater/paper_stats.py; /usr/bin/python3 updater/update.py</string>
+    <string>cd REPO_PATH &amp;&amp; /usr/bin/python3 updater/hf_stats.py; /usr/bin/python3 updater/blog_index.py; /usr/bin/python3 updater/paper_stats.py; /usr/bin/python3 updater/update.py</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>

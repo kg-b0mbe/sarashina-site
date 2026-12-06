@@ -59,6 +59,34 @@ details.past summary .when { font-size: 12px; color: var(--sub); display: block;
 details.past summary .t { font-family: var(--mincho); font-weight: 600; font-size: 15px; }
 details.past[open] .talk { margin-top: 12px; }
 .empty { color: var(--sub); padding: 18px 0; }
+/* ラジオ：押せば流れ、終われば前の回へ続く */
+.booth .bigplay { position: absolute; left: 50%; top: 62%; transform: translate(-50%, -50%); width: 17cqw; height: 17cqw; min-width: 64px; min-height: 64px;
+  border-radius: 50%; border: 0; background: rgba(142, 53, 74, .92); color: #FFF6EC; font-size: 6cqw; cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.25);
+  display: grid; place-items: center; padding-left: 1cqw; }
+.booth .bigplay:focus-visible { outline: 3px solid #FFF6EC; }
+.booth.live .bigplay { opacity: 0; pointer-events: none; }
+.booth .onair { transition: opacity .3s; }
+.booth:not(.live) .onair { opacity: .35; }
+.booth.live .onair { animation: onair 2.4s ease-in-out infinite; }
+@keyframes onair { 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .booth.live .onair { animation: none; } }
+.radio { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; margin: -6px 0 18px; padding: 10px 12px; background: var(--paper-2); border-left: 3px solid var(--suou); }
+.radio .play { font-family: var(--fude); font-size: 17px; color: var(--paper); background: var(--suou); border: 0; padding: 8px 18px 7px; cursor: pointer; letter-spacing: .1em; white-space: nowrap; }
+.radio.live .play { background: var(--hanada); }
+.radio .st { font-size: 13px; line-height: 1.5; color: var(--sub); min-width: 0; }
+.radio .st b { display: block; color: var(--ink); font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.radio .nx { font: inherit; font-size: 13px; background: none; border: 0; border-bottom: 1px solid var(--rule); color: var(--accent); cursor: pointer; padding: 0 0 2px; white-space: nowrap; }
+.mail { margin: 34px 0 10px; padding: 18px 16px; background: var(--paper-2); border-top: 3px solid var(--kobai); }
+.mail h2 { font-family: var(--fude); font-weight: 400; font-size: 22px; margin: 0 0 4px; letter-spacing: .08em; }
+.mail p { font-size: 13px; margin: 0 0 10px; color: var(--sub); line-height: 1.7; }
+.mail input, .mail textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 8px 10px; border: 1px solid var(--rule); background: #FFFDF8; margin: 0 0 8px; }
+.mail textarea { min-height: 84px; resize: vertical; }
+.mail .row { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.mail .count { font-size: 12px; color: var(--sub); }
+.mail button { font-family: var(--fude); font-size: 16px; color: var(--paper); background: var(--suou); border: 0; padding: 7px 20px 6px; cursor: pointer; letter-spacing: .1em; }
+.mail button:disabled { opacity: .5; cursor: default; }
+.mail .hp { position: absolute; left: -9999px; }
+.mail .done { color: var(--hanada); font-size: 14px; margin-top: 8px; }
 details.group { border: 1px solid var(--rule); border-radius: 6px; margin: 14px 0; padding: 0 16px; background: rgba(255,255,255,.35); }
 details.group > summary { cursor: pointer; list-style: none; padding: 14px 0; }
 details.group > summary::-webkit-details-marker { display: none; }
@@ -79,7 +107,7 @@ details.group details.past:last-child { border-bottom: 0; }
   <div class="tate" aria-hidden="true">さらとしな</div>
   <div>
     <h1>茶話</h1>
-    <p>手元で動くAIたちがつくる、「さら」と「しな」のラジオ番組です。朝は天気や季節、午前と夜は生成AI、昼はローカルLLM、夕方はよもやま話。新しい論文があれば午後に「論文コーナー」で、SB Intuitionsの論文をやさしく紹介します。1日6回、新しい話題が増えます。</p>
+    <p>手元で動くAIたちがつくる、「さら」と「しな」のラジオ番組です。朝は天気や季節、午前と夜は生成AI、昼はローカルLLM、夕方はよもやま話。新しい論文があれば午後に「論文コーナー」で、SB Intuitionsの論文をやさしく紹介します。1時間ごとに新しい回が増え、1日5回は、みなさんからのお便りを読む「お便りコーナー」です。▶を押せば、ラジオのように続けて流れます。</p>
   </div>
 </div>
 <main>
@@ -87,13 +115,31 @@ details.group details.past:last-child { border-bottom: 0; }
     <img src="img/booth.webp" width="1600" height="900" alt="ラジオブースで、ヘッドホンを着けた十二単のさらと烏帽子のしなが、マイクと湯呑を前に並んでいる" fetchpriority="high">
     <span class="onair" aria-hidden="true">ON AIR</span>
     <span class="sign" aria-hidden="true">さらとしなの茶話</span>
+    <button class="bigplay" id="bigplay" aria-label="茶話を聴く（音が出ます）">▶</button>
   </figure>
+  <div class="radio" id="radio">
+    <button class="play" id="rplay">▶ 聴く</button>
+    <div class="st" id="rstatus"><b>押すと、最新の回から声で流れます</b>終わったら、ひとつ前の回へ続けて流します</div>
+    <button class="nx" id="rnext" hidden>次の回へ</button>
+  </div>
   <div class="cast">
     <div class="who-card sara"><img class="full" src="img/sara.webp" width="768" height="768" alt="短冊を手に、にっこり笑う十二単のさら" loading="lazy"><div><b>さら</b><span>十二単の姫君。新しいものにすぐわくわくする聞き役。</span></div></div>
     <div class="who-card shina"><img class="full" src="img/shina.webp" width="768" height="768" alt="笏を手に、穏やかにほほえむ烏帽子のしな" loading="lazy"><div><b>しな</b><span>烏帽子の公達。落ち着いた物知りのツッコミ役。</span></div></div>
   </div>
 
   <section id="now"></section>
+
+  <section class="mail" id="mail" hidden>
+    <h2>お便りを送る</h2>
+    <p>さらとしなへの質問や、季節のたより、感想などをどうぞ。お便りコーナー（1日5回）で読まれることがあります。すべては読めないことと、AIが答えるので間違えることがあることを、ご了承ください。<br>本名・住所・連絡先など、個人がわかることは書かないでください。読まれなかったお便りは公開しません。</p>
+    <form id="mailform">
+      <input id="mname" maxlength="20" placeholder="ラジオネーム（なくてもOK）" autocomplete="off">
+      <textarea id="mtext" maxlength="300" placeholder="お便り（300字まで）" required></textarea>
+      <input class="hp" id="mhp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="row"><span class="count" id="mcount">0 / 300</span><button id="msend" type="submit">送る</button></div>
+      <div class="done" id="mdone" hidden></div>
+    </form>
+  </section>
 
   <h2 class="sec">これまでの茶話</h2>
   <div id="past"></div>
@@ -127,6 +173,7 @@ details.group details.past:last-child { border-bottom: 0; }
   function tagOf(ep) {
     if (ep.news.kind === 'paper') return '論文のはなし';
     if (ep.news.kind === 'season') return '季節のはなし';
+    if (ep.news.kind === 'mail') return 'お便りコーナー';
     return ep.news.kind === 'ai' ? 'AIのはなし' : ep.news.lang === 'en' ? '海外のよもやま' : 'よもやま';
   }
   function paperLink(ep) {
@@ -138,6 +185,8 @@ details.group details.past:last-child { border-bottom: 0; }
   function titleOf(ep) { return ep.news.title_ja || ep.news.title; }
   function origOf(ep) { return ep.news.lang === 'en' ? '<span class="orig">原題：' + esc(ep.news.title) + '（日本語の見出しはSarashinaによる意訳）</span>' : ''; }
   function newsHtml(ep) {
+    if (ep.news.kind === 'mail') return '<span class="tag">' + tagOf(ep) + '</span>' + esc(titleOf(ep)) +
+      (ep.news.from === 'listener' && ep.news.name ? '<span class="orig">ラジオネーム：' + esc(ep.news.name) + 'さん</span>' : '');
     return '<span class="tag">' + tagOf(ep) + '</span><a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + esc(titleOf(ep)) + '</a>' + origOf(ep);
   }
 
@@ -148,16 +197,9 @@ details.group details.past:last-child { border-bottom: 0; }
       '<div class="talk" id="now-talk">' + ep.lines.map(function (l) { return lineHtml(l, animate); }).join('') + '</div>' +
       '<div class="links">' + paperLink(ep) + madeOf(ep) + '</div>' +
       '<div class="typing" id="typing" hidden>・・・</div>' +
-      '<div class="controls-row">' + (canVoice(ep) ? '<button class="listen" id="listen">声で聴く</button>' : '') +
-      '<button id="replay">もう一度読む</button><button id="skip">全部表示</button></div></div>';
-    document.getElementById('replay').onclick = function () { stopVoice(); play(); };
-    document.getElementById('skip').onclick = function () { stopVoice(); reveal(true); };
-    if (canVoice(ep)) document.getElementById('listen').onclick = function () {
-      if (speakingBtn === this) { stopVoice(); reveal(true); return; }
-      if (timer) { clearTimeout(timer); timer = null; }
-      document.getElementById('typing').hidden = true;
-      speak(ep, document.getElementById('now-talk'), this, true);
-    };
+      '<div class="controls-row"><button id="replay">文字だけもう一度</button><button id="skip">全部表示</button></div></div>';
+    document.getElementById('replay').onclick = function () { if (radioOn) radioStop(); play(); };
+    document.getElementById('skip').onclick = function () { reveal(true); };
     if (animate) play();
   }
   function reveal(all) {
@@ -187,7 +229,7 @@ details.group details.past:last-child { border-bottom: 0; }
     return '<details class="past"><summary><span class="when">' + esc(ep.at) + '</span><span class="t"><span class="tag">' + tagOf(ep) + '</span>' + esc(titleOf(ep)) + '</span>' + origOf(ep) +
       (canVoice(ep) ? '<button class="listen-past" data-i="' + i + '">声で聴く</button>' : '') + '</summary>' +
       '<div class="talk">' + ep.lines.map(function (l) { return lineHtml(l, false); }).join('') + '</div>' +
-      '<div class="links"><a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : '元の記事') + '</a>' + paperLink(ep) + madeOf(ep) + '</div></details>';
+      '<div class="links">' + (ep.news.kind === 'mail' ? '' : '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : '元の記事') + '</a>') + paperLink(ep) + madeOf(ep) + '</div></details>';
   }
   // 今週の分はそのまま並べ、先週・先々週・それより前（月ごと）は、まとめカードにする
   function atOf(ep) {
@@ -233,7 +275,11 @@ details.group details.past:last-child { border-bottom: 0; }
       return x.g.key === 'w0' ? x.items.map(function (y) { return pastHtml(y.ep, y.i); }).join('') : groupCard(x.g, x.items);
     }).join('') || '<p class="empty">まだありません。</p>';
   }
-  function render(eps, animate) { stopVoice(); showNow(eps[0], animate); showPast(eps.slice(1)); }
+  function render(eps, animate) {
+    allEps = eps;
+    if (typeof radioOn !== 'undefined' && radioOn) { showPast(eps.slice(1)); return; }  // 流している最中は止めない
+    stopVoice(); showNow(eps[0], animate); showPast(eps.slice(1));
+  }
 
   // ---- 声で聴く（ブラウザに入っている日本語の音声で読み上げる。サーバーも費用も不要） ----
   var synth = null, canSpeak = false, speakingBtn = null, pastEps = [];
@@ -290,13 +336,24 @@ details.group details.past:last-child { border-bottom: 0; }
     if (nodes[i]) { nodes[i].classList.remove('hidden'); nodes[i].classList.add('speaking'); }
   }
   // 0番は番組の頭、1番からが各セリフ。読み込めなかったら、そこからブラウザの読み上げに切り替える
+  // iPhoneでは、一度押して鳴らした audio を使い回すと、続けて流せる
+  var _audio = null;
+  function sharedAudio() { if (!_audio) _audio = new Audio(); return _audio; }
+  var epDone = null;  // 1回分を話し終えたときに呼ぶ（ラジオで次の回へ進むため）
+  function finishEp(token) {
+    if (token !== playToken) return;
+    var f = epDone; epDone = null;
+    stopVoice();
+    if (f) f();
+  }
   function playFiles(ep, nodes, token) {
     var files = ep.audio.files, i = 0;
     function next() {
       if (token !== playToken) return;
-      if (i >= files.length) { setTimeout(stopVoice, 400); return; }
+      if (i >= files.length) { setTimeout(function () { finishEp(token); }, 400); return; }
       var k = i++;
-      player = new Audio(ep.audio.base + files[k]);
+      player = sharedAudio();
+      player.src = ep.audio.base + files[k];
       player.onended = function () { setTimeout(next, 120); };
       player.onerror = function () { if (token === playToken) synthFrom(ep, nodes, Math.max(0, k - 1)); };
       if (k > 0) mark(nodes, k - 1);
@@ -307,19 +364,22 @@ details.group details.past:last-child { border-bottom: 0; }
   }
   function synthFrom(ep, nodes, start) {
     if (player) { try { player.pause(); } catch (e) {} player = null; }
-    if (!canSpeak) { nodes.forEach(function (n) { n.classList.remove('hidden'); }); setTimeout(stopVoice, 400); return; }
+    var token = playToken;
+    if (!canSpeak) { nodes.forEach(function (n) { n.classList.remove('hidden'); }); setTimeout(function () { finishEp(token); }, 400); return; }
     ep.lines.slice(start).forEach(function (l, j) {
       var i = start + j;
       var u = utter(l.text, l.who, function () { mark(nodes, i); });
-      if (i === ep.lines.length - 1) u.onend = function () { setTimeout(stopVoice, 400); };
+      if (i === ep.lines.length - 1) u.onend = function () { setTimeout(function () { finishEp(token); }, 400); };
       synth.speak(u);
     });
   }
-  function speak(ep, box, btn, revealAsYouGo) {
+  function speak(ep, box, btn, revealAsYouGo, done) {
     stopVoice();
+    epDone = done || null;
+    var token = playToken;
     var nodes = Array.prototype.slice.call(box.querySelectorAll('.line'));
     if (revealAsYouGo) nodes.forEach(function (n) { n.classList.add('hidden'); });
-    speakingBtn = btn; btn.classList.add('on'); btn.textContent = '止める';
+    speakingBtn = btn; if (btn) { btn.classList.add('on'); btn.textContent = '止める'; }
     if (canAudio && ep.audio && ep.audio.files && ep.audio.files.length) { playFiles(ep, nodes, playToken); return; }
     // 番組の頭：しなが今日の話題を読む
     synth.speak(utter('さらとしなの茶話。今日の話題は、' + titleOf(ep) + '。', 'しな'));
@@ -328,7 +388,7 @@ details.group details.past:last-child { border-bottom: 0; }
         nodes.forEach(function (n) { n.classList.remove('speaking'); });
         if (nodes[i]) { nodes[i].classList.remove('hidden'); nodes[i].classList.add('speaking'); }
       });
-      if (i === ep.lines.length - 1) u.onend = function () { setTimeout(stopVoice, 400); };
+      if (i === ep.lines.length - 1) u.onend = function () { setTimeout(function () { finishEp(token); }, 400); };
       synth.speak(u);
     });
   }
@@ -337,23 +397,76 @@ details.group details.past:last-child { border-bottom: 0; }
     document.getElementById('past').addEventListener('click', function (e) {
       var b = e.target.closest('.listen-past'); if (!b) return;
       e.preventDefault();  // 見出しの開閉はさせない
-      if (speakingBtn === b) { stopVoice(); return; }
-      var d = b.closest('details'); d.open = true;
-      var g = d.parentElement && d.parentElement.closest('details.group'); if (g) g.open = true;
-      speak(pastEps[Number(b.dataset.i)], d.querySelector('.talk'), b, false);
+      radioPlay(allEps.indexOf(pastEps[Number(b.dataset.i)]));
     });
   }
+  // ---- ラジオ：▶で最新の回から流し、終わったら前の回へ。新しい回が届いたら、次はそれを流す ----
+  var allEps = [], radioOn = false, radioIdx = 0, freshId = null;
+  function setLive(on) {
+    radioOn = on;
+    document.querySelector('.booth').classList.toggle('live', on);
+    document.getElementById('radio').classList.toggle('live', on);
+    document.getElementById('rplay').textContent = on ? '■ 止める' : '▶ 聴く';
+    document.getElementById('rnext').hidden = !on;
+  }
+  function radioPlay(idx) {
+    if (idx < 0 || idx >= allEps.length) { radioStop(); return; }
+    var ep = allEps[idx];
+    radioIdx = idx; setLive(true);
+    showNow(ep, false);
+    document.getElementById('rstatus').innerHTML = '<b>' + esc(tagOf(ep) + '：' + titleOf(ep)) + '</b>' + esc(ep.at) + 'の回' +
+      (idx + 1 < allEps.length ? '　→ 次はひとつ前の回' : '');
+    speak(ep, document.getElementById('now-talk'), null, false, function () {
+      if (!radioOn) return;
+      var nx = freshId ? allEps.findIndex(function (e) { return e.id === freshId; }) : radioIdx + 1;
+      freshId = null;
+      setTimeout(function () { if (radioOn) radioPlay(nx); }, 1500);
+    });
+  }
+  function radioStop() {
+    epDone = null; stopVoice(); setLive(false);
+    document.getElementById('rstatus').innerHTML = '<b>止めました</b>▶で、また最新の回から流れます';
+  }
+  function startRadio() { if (radioOn) radioStop(); else radioPlay(0); }
+  document.getElementById('bigplay').onclick = startRadio;
+  document.getElementById('rplay').onclick = startRadio;
+  document.getElementById('rnext').onclick = function () { epDone = null; radioPlay(radioIdx + 1); };
+  if (!canSpeak && !canAudio) document.getElementById('radio').hidden = true;
   // 開いたままでも、新しい茶話が増えたら続きを流す（10分ごとに確認）
   var latest = chat.episodes.length ? chat.episodes[0].id : '';
   setInterval(function () {
     try {
       fetch('chat.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
         if (d && d.episodes && d.episodes.length && d.episodes[0].id !== latest) {
-          latest = d.episodes[0].id; render(d.episodes, true);
+          latest = d.episodes[0].id;
+          if (radioOn) { var cur = allEps[radioIdx]; freshId = latest; render(d.episodes, false); radioIdx = d.episodes.indexOf(d.episodes.filter(function (e) { return cur && e.id === cur.id; })[0]); }
+          else render(d.episodes, true);
         }
       }).catch(function () {});
     } catch (e) {}
   }, 600000);
+  // ---- お便り：Apps Script のウェブアプリへ送る（読み出しは運営者だけ） ----
+  (function () {
+    var url = (DATA.mailbox || {}).post_url;
+    if (!url) return;
+    var sec = document.getElementById('mail'); sec.hidden = false;
+    var t = document.getElementById('mtext'), c = document.getElementById('mcount'), b = document.getElementById('msend'), done = document.getElementById('mdone');
+    t.addEventListener('input', function () { c.textContent = t.value.length + ' / 300'; });
+    document.getElementById('mailform').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = t.value.trim();
+      if (text.length < 5) { done.hidden = false; done.textContent = 'もう少しだけ書いてみてください。'; return; }
+      b.disabled = true;
+      var body = JSON.stringify({ name: document.getElementById('mname').value.trim(), text: text, hp: document.getElementById('mhp').value });
+      fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body })
+        .then(function () {
+          t.value = ''; c.textContent = '0 / 300'; done.hidden = false;
+          done.textContent = 'お便りを受け取りました。ありがとうございます！お便りコーナーで読まれるかもしれません。';
+        })
+        .catch(function () { done.hidden = false; done.textContent = 'うまく送れませんでした。少し時間をおいて、もう一度お試しください。'; })
+        .then(function () { setTimeout(function () { b.disabled = false; }, 30000); });
+    });
+  })();
   render(chat.episodes, true);
   document.getElementById('updated').textContent = DATA.updated_at;
 })();

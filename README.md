@@ -11,7 +11,9 @@ updater/             自動更新（Mac miniで実行）
 spark/               Sarashinaの起動スクリプト（DGX Sparkで実行）
 data/papers.json     「論文手帖」の論文と解説
 data/hf_stats.json   Hugging Faceのダウンロード数・いいね数（updater/hf_stats.py が作る）
-data/chat.json       「さらとしなの茶話」の会話（updater/chat.py が1日6回追加）
+data/mailbox.json    お便りの送り先（Apps Script のURL。tools/mailbox_apps_script.gs）
+data/blog.json       SB Intuitions テックブログの記事一覧（updater/blog_index.py が作る。タイトル・日付・URLのみ）
+data/chat.json       「さらとしなの茶話」の会話（updater/chat.py が1時間ごとに追加）
 data/paper_stats.json 論文の引用件数（updater/paper_stats.py がSemantic Scholarから作る）
 data/kokusan.json    「国産AI歌合」の名寄せ（国産モデル一覧）と各番の判定
 data/events.json     年譜の「出来事」（設立・発表・サービス開始など）と、
@@ -85,7 +87,7 @@ launchctl load ~/Library/LaunchAgents/jp.sarashina-site.update.plist
 
 ## さらとしなの茶話（遊びのページ）
 
-Mac miniが1日6回、番組表（朝：天気・季節／午前：生成AI／昼：ローカルLLM／午後：論文コーナー／夕方：よもやま／夜：生成AI）に沿って見出しを1つ拾い、「さら」と「しな」の雑談を作って `docs/chat.html` に追加する。
+Mac miniが1時間ごとに、番組表（朝：天気・季節／昼前後：生成AI・ローカルLLM／午後：論文コーナー／夜・深夜：よもやま、9・12・15・18・21時：お便りコーナー）に沿って見出しかお便りを1つ拾い、「さら」と「しな」の雑談を作って `docs/chat.html` に追加する。
 台本は、DGX SparkのGLMがあらすじと下書きを書き、Sarashina2.2-3Bがさらとしなの口調に言い直し、最後にGLMが事実を確かめる。
 GLMが使えないとき・確認が通らないときは、Sarashinaが台本から書く（各回の `made` に担当が残る）。遊びのページなので人の承認は挟まず、main に直接pushする。
 
@@ -100,7 +102,7 @@ GLMが使えないとき・確認が通らないときは、Sarashinaが台本�
 ```bash
 # Mac miniで実行：1回分を作って表示するだけ
 python3 updater/chat.py --dry-run
-# 1日6回の実行を登録（REPO_PATH を書き換えてから）
+# 毎時の実行を登録（REPO_PATH を書き換えてから）
 sed "s|REPO_PATH|$HOME/sarashina-site|" updater/jp.sarashina-site.chat.plist \
   > ~/Library/LaunchAgents/jp.sarashina-site.chat.plist
 launchctl load ~/Library/LaunchAgents/jp.sarashina-site.chat.plist

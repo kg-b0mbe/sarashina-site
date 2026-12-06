@@ -132,8 +132,8 @@
   var DATA = JSON.parse(document.getElementById('site-data').textContent);
   var models = DATA.models;
   var KIND_LABEL = { base: '事前学習', instruct: '対話', thinking: '思考', vision: '画像理解', ocr: 'OCR',
-    tts: '音声合成', embedding: '埋め込み', rerank: 'リランク', guard: '安全性判定', translate: '翻訳' };
-  var KIND_GROUP = { base: 'base', instruct: 'chat', thinking: 'chat', vision: 'vision', ocr: 'vision', tts: 'tts',
+    tts: '音声合成', asr: '音声認識', embedding: '埋め込み', rerank: 'リランク', guard: '安全性判定', translate: '翻訳' };
+  var KIND_GROUP = { base: 'base', instruct: 'chat', thinking: 'chat', vision: 'vision', ocr: 'vision', tts: 'tts', asr: 'tts',
     embedding: 'retrieval', rerank: 'retrieval', guard: 'other', translate: 'other' };
   var SPARK = { ok: 'そのまま動く', quant: '量子化すれば動く', no: '手元では難しい', api: 'APIのみ' };
   var state = { q: '', avail: 'all', kind: 'all', spark: false, commercial: false, sort: 'new' };
@@ -175,6 +175,9 @@
     (m.sources || []).forEach(function (u, i) {
       if (m.hf_repo && u.indexOf(m.hf_repo) !== -1) return;
       links.push('<a href="' + esc(u) + '" target="_blank" rel="noopener">出典' + (i + 1) + '</a>');
+    });
+    (DATA.blog || []).filter(function (p) { return (p.models || []).indexOf(m.id) !== -1; }).slice(0, 3).forEach(function (p) {
+      links.push('<a href="' + esc(p.url) + '" target="_blank" rel="noopener" title="' + esc(p.title) + '">公式ブログ（' + esc(p.date.slice(0, 7).replace('-', '年')) + '月）</a>');
     });
     var marks = '';
     if (m.license && m.license.commercial === false) marks += ' <span class="mark warn">非商用</span>';

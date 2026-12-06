@@ -37,6 +37,54 @@
 .mitem .who { font-size: 13px; }
 .mitem .who small { color: var(--sub); }
 .mitem .sum { font-size: 13px; line-height: 1.8; margin: 0; }
+.blog { margin-top: 56px; padding-top: 28px; border-top: 3px solid transparent; border-image: var(--juni) 1; }
+.blog h2 { font-family: var(--fude); font-weight: 400; font-size: 24px; letter-spacing: .08em; margin: 0 0 6px; }
+.blog .lead { font-size: 14px; margin: 0 0 10px; }
+.blist { list-style: none; margin: 14px 0 0; padding: 0; }
+.blist li { display: grid; grid-template-columns: 6.5em 1fr; gap: 2px 14px; padding: 10px 0; border-bottom: 1px dotted var(--rule); }
+.blist .d { font-size: 12px; color: var(--sub); padding-top: 3px; }
+.blist .t { font-size: 15px; line-height: 1.6; }
+.blist .t a { color: inherit; text-decoration: none; }
+.blist .t a:hover { text-decoration: underline; }
+.blist .tg { display: inline-block; font-size: 11px; color: var(--brand); border: 1px solid var(--rule); padding: 0 6px; margin-right: 6px; vertical-align: 2px; }
+.blist .ms { grid-column: 2; font-size: 12px; display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.blist .tm { grid-column: 2; font-size: 12px; color: var(--sub); }
+.blist .tm b { font-weight: 500; color: var(--brand); }
+.bmore { margin-top: 14px; }
+.bviz { margin: 16px 0 22px; position: relative; }
+.bviz h3 { font-family: var(--fude); font-weight: 400; font-size: 18px; letter-spacing: .08em; color: var(--brand); margin: 18px 0 2px; }
+.bviz .cap { font-size: 12px; color: var(--sub); margin: 0 0 8px; }
+.bheat-wrap { overflow-x: auto; }
+.bheat { border-collapse: separate; border-spacing: 2px; font-size: 12px; min-width: 520px; }
+.bheat th { font-weight: 500; color: var(--sub); padding: 4px 6px; text-align: center; white-space: nowrap; }
+.bheat th.r { text-align: left; color: var(--ink); max-width: 11em; overflow: hidden; text-overflow: ellipsis; }
+.bheat td { text-align: center; padding: 6px 4px; min-width: 3.4em; border-radius: 4px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.bheat td.z { color: transparent; }
+.bheat td.dk { color: #FBF8F0; }
+.bheat td.go { cursor: pointer; }
+.bheat td.go:hover { outline: 2px solid var(--ink); outline-offset: -2px; }
+.bheat td.tot, .bheat tr.tot td { background: none !important; color: var(--sub); font-weight: 600; }
+.btime-box { display: grid; grid-template-columns: 7.2em 1fr; }
+.btime-labels div { height: 34px; display: flex; align-items: center; font-size: 12px; color: var(--ink); white-space: nowrap; }
+.btime-labels { padding-top: 8px; }
+.btime-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.btime { display: block; }
+.btime text { font-family: var(--mincho); fill: var(--sub); font-size: 11px; }
+.btime .row text { fill: var(--ink); font-size: 12px; }
+.btime .grid { stroke: var(--rule); stroke-width: 1; }
+.btime circle { fill: var(--hanada); stroke: var(--paper); stroke-width: 2; cursor: pointer; }
+.btime circle.on { fill: var(--suou); }
+.btime circle.nt { fill: var(--paper); stroke: var(--hanada); stroke-width: 2; }
+.btime circle.nt.on { fill: var(--suou); stroke: var(--suou); }
+.bkey { font-size: 12px; color: var(--sub); margin: 4px 0 0; display: flex; gap: 16px; }
+.bkey i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--hanada); margin-right: 5px; vertical-align: -1px; }
+.bkey i.nt { background: var(--paper); border: 2px solid var(--hanada); width: 5px; height: 5px; }
+.blist .src { display: inline-block; font-size: 11px; color: var(--paper); background: var(--sub); padding: 0 6px; margin-right: 6px; vertical-align: 2px; }
+.btip { position: absolute; z-index: 5; max-width: 260px; background: #FFFDF8; border: 1px solid var(--rule); box-shadow: 0 4px 14px rgba(43,38,32,.15);
+  padding: 8px 10px; font-size: 12px; line-height: 1.6; pointer-events: auto; }
+.btip b { display: block; font-size: 13px; color: var(--ink); font-weight: 600; }
+.btip a { font-size: 12px; }
+@media (max-width: 560px) { .blist li { grid-template-columns: 1fr; } .blist .ms, .blist .tm { grid-column: 1; } }
 .models { font-size: 13px; display: flex; flex-wrap: wrap; gap: 2px 12px; }
 </style>
 </head>
@@ -68,6 +116,37 @@
   </div>
   <p class="count" id="count"></p>
   <div id="list"></div>
+  <section class="blog" id="blog" aria-labelledby="blog-h">
+    <h2 id="blog-h">テックブログ</h2>
+    <p class="lead">SB Intuitionsの公式テックブログと、公式note（DevRelチームの「DevRel日記」や、社員インタビューなど）の記事の一覧です。新しいモデルの紹介から、安全性の取り組み、使ってみた記録、学会の参加報告まで。タイトル・日付・書いたチームは、公式のブログから毎日取り込んでいます。</p>
+    <div class="bviz" id="bviz">
+      <h3>どのチームが、どの分野を書いているか</h3>
+      <p class="cap">数字は記事の本数。色が濃いほど多い。マスを押すと、その記事だけを下の一覧に出します。</p>
+      <div class="bheat-wrap"><table class="bheat" id="bheat"></table></div>
+      <h3>いつ、どの分野の記事が出たか</h3>
+      <p class="cap">点が1本の記事。点に触れると題名が出ます。</p>
+      <p class="bkey" id="bkey" hidden><span><i></i>テックブログ</span><span><i class="nt"></i>公式note</span></p>
+      <div class="btime-box"><div class="btime-labels" id="btime-labels" aria-hidden="true"></div>
+        <div class="btime-wrap" id="btime-wrap"><svg class="btime" id="btime" role="img" aria-label="テックブログの記事を、分野ごとに時系列で並べた図"></svg></div></div>
+      <div class="btip" id="btip" hidden></div>
+    </div>
+    <div class="filter-row" id="f-blog">
+      <span class="label">種類</span>
+      <button class="opt" data-v="all" aria-pressed="true">すべて</button>
+      <button class="opt" data-v="model" aria-pressed="false">モデル紹介</button>
+      <button class="opt" data-v="trust" aria-pressed="false">安全・信頼</button>
+      <button class="opt" data-v="evaluation" aria-pressed="false">評価・ベンチマーク</button>
+      <button class="opt" data-v="howto" aria-pressed="false">使ってみた</button>
+      <button class="opt" data-v="research" aria-pressed="false">研究</button>
+      <button class="opt" data-v="event" aria-pressed="false">学会・イベント</button>
+      <button class="opt" data-v="people" aria-pressed="false">人・インタビュー</button>
+    </div>
+    <div class="filter-row" id="f-team" hidden>
+      <span class="label">チーム</span>
+    </div>
+    <ul class="blist" id="blist"></ul>
+    <button class="opt bmore" id="bmore" hidden>もっと見る</button>
+  </section>
   <section class="media" id="media" aria-labelledby="media-h">
     <h2 id="media-h">ふみと語り</h2>
     <p class="lead">SB Intuitionsの人が書いた本、出演した動画、受けたインタビューです。論文よりも気軽に、つくり手の考えにふれられます。</p>
@@ -199,8 +278,156 @@
     fm.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     mstate = b.dataset.v; mrender();
   });
+  var BTAG = { people: '人・インタビュー', model: 'モデル紹介', trust: '安全・信頼', evaluation: '評価・ベンチマーク', howto: '使ってみた', research: '研究', event: '学会・イベント' };
+  var bstate = 'all', bteam = 'all', bshow = 15;
+  function brender() {
+    var all = (DATA.blog || []).filter(function (p) {
+      return (bstate === 'all' || p.tag === bstate) && (bteam === 'all' || p.team === bteam);
+    });
+    var list = all.slice(0, bshow);
+    document.getElementById('blist').innerHTML = list.map(function (p) {
+      var ms = (p.models || []).filter(function (id) { return byId[id]; }).map(function (id) {
+        return '<a href="models.html#m-' + esc(id) + '">' + esc(byId[id].name) + '</a>';
+      }).join('');
+      return '<li><span class="d">' + esc(mdate(p.date)) + '</span>' +
+        '<span class="t">' + (p.source === 'note' ? '<span class="src">note</span>' : '') + '<span class="tg">' + esc(BTAG[p.tag] || '') + '</span>' +
+        '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a></span>' +
+        (p.team ? '<span class="tm"><b>' + esc(p.team) + '</b></span>' : '') +
+        (ms ? '<span class="ms">' + ms + '</span>' : '') + '</li>';
+    }).join('');
+    var more = document.getElementById('bmore');
+    more.hidden = all.length <= bshow;
+    more.textContent = 'もっと見る（あと' + (all.length - bshow) + '件）';
+  }
+  if (!(DATA.blog || []).length) document.getElementById('blog').hidden = true;
+  var fb = document.getElementById('f-blog');
+  fb.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    fb.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    bstate = b.dataset.v; bshow = 15; brender();
+  });
+  // ---- 図：チーム×分野の表（色の濃さ＝本数）と、分野ごとの時系列 ----
+  var BORDER = ['model', 'trust', 'evaluation', 'howto', 'research', 'event', 'people'];
+  function setFilter(tag, team) {
+    bstate = tag; bteam = team; bshow = 15;
+    document.querySelectorAll('#f-blog button').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.v === tag ? 'true' : 'false'); });
+    document.querySelectorAll('#f-team button').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.v === team ? 'true' : 'false'); });
+    brender();
+    document.getElementById('blist').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function shade(n, max) {  // 和紙の色 → 縹（はなだ）の5段
+    var steps = ['#E6EDF2', '#C3D5E3', '#A2BFD5', '#7CA4C5', '#2F6E9C'];  // 文字は4段目まで墨、5段目だけ白（どれもコントラスト4.5以上）
+    return n ? steps[Math.min(4, Math.floor((n / max) * 4.999))] : 'transparent';
+  }
+  (function heat() {
+    var posts = DATA.blog || [];
+    if (!posts.length) { document.getElementById('bviz').hidden = true; return; }
+    var cnt = {};
+    posts.forEach(function (p) { var t = p.team || ''; cnt[t] = (cnt[t] || 0) + 1; });
+    var named = Object.keys(cnt).filter(function (t) { return t; }).sort(function (a, b) { return cnt[b] - cnt[a]; });
+    var top = named.slice(0, 8), other = named.slice(8);
+    var rows = top.map(function (t) { return { label: t, team: t, test: function (p) { return p.team === t; } }; });
+    if (other.length) rows.push({ label: 'その他のチーム', team: null, test: function (p) { return other.indexOf(p.team) !== -1; } });
+    if (cnt['']) rows.push({ label: named.length ? 'チーム名なし' : '（チーム名は取り込み後に入ります）', team: null, test: function (p) { return !p.team; } });
+    var max = 0, grid = rows.map(function (r) {
+      return BORDER.map(function (tg) {
+        var n = posts.filter(function (p) { return r.test(p) && p.tag === tg; }).length; if (n > max) max = n; return n;
+      });
+    });
+    var html = '<thead><tr><th></th>' + BORDER.map(function (tg) { return '<th scope="col">' + esc(BTAG[tg]) + '</th>'; }).join('') + '<th scope="col">計</th></tr></thead><tbody>';
+    rows.forEach(function (r, i) {
+      var sum = grid[i].reduce(function (a, b) { return a + b; }, 0);
+      html += '<tr><th class="r" scope="row" title="' + esc(r.label) + '">' + esc(r.label) + '</th>' + grid[i].map(function (n, j) {
+        var bg = shade(n, max), dk = bg === '#2F6E9C';
+        var go = n && r.team;
+        return '<td class="' + (n ? '' : 'z ') + (dk ? 'dk ' : '') + (go ? 'go' : '') + '" style="background:' + bg + '"' +
+          (go ? ' data-team="' + esc(r.team) + '" data-tag="' + BORDER[j] + '" title="' + esc(r.label + '・' + BTAG[BORDER[j]] + '：' + n + '本') + '"' : '') + '>' + n + '</td>';
+      }).join('') + '<td class="tot">' + sum + '</td></tr>';
+    });
+    var col = BORDER.map(function (tg) { return posts.filter(function (p) { return p.tag === tg; }).length; });
+    html += '<tr class="tot"><th class="r" scope="row">計</th>' + col.map(function (n, j) {
+      return '<td class="go" data-team="all" data-tag="' + BORDER[j] + '">' + n + '</td>';
+    }).join('') + '<td>' + posts.length + '</td></tr></tbody>';
+    var tb = document.getElementById('bheat');
+    tb.innerHTML = html;
+    tb.addEventListener('click', function (e) {
+      var td = e.target.closest('td.go'); if (td) setFilter(td.dataset.tag, td.dataset.team);
+    });
+  })();
+  (function timeline() {
+    var posts = (DATA.blog || []).filter(function (p) { return /^\d{4}-\d{2}-\d{2}$/.test(p.date); });
+    if (!posts.length) return;
+    var svg = document.getElementById('btime'), tip = document.getElementById('btip');
+    // 分野の名前は左に固定し、図だけを横にスクロールできるようにする（スマホでも点がつぶれない大きさ）
+    var wrap = document.getElementById('btime-wrap');
+    var W = Math.max(560, wrap.clientWidth || 560), L = 6, R = 14, RH = 34, T = 8, H = T + RH * BORDER.length + 26;
+    document.getElementById('btime-labels').innerHTML = BORDER.map(function (tg) { return '<div>' + esc(BTAG[tg]) + '</div>'; }).join('');
+    var t = function (d) { return new Date(d + 'T00:00:00').getTime(); };
+    var first = posts.reduce(function (a, p) { return Math.min(a, t(p.date)); }, Infinity);
+    var d0 = new Date(first); d0 = new Date(d0.getFullYear(), Math.floor(d0.getMonth() / 3) * 3, 1);
+    var x0 = d0.getTime(), x1 = Date.now();
+    var X = function (ms) { return L + (ms - x0) / (x1 - x0) * (W - L - R); };
+    var out = ['<g class="axis">'];
+    for (var d = new Date(d0); d.getTime() <= x1; d.setMonth(d.getMonth() + 3)) {
+      var xx = X(d.getTime());
+      out.push('<line class="grid" x1="' + xx + '" x2="' + xx + '" y1="' + T + '" y2="' + (H - 22) + '"/>');
+      if (d.getMonth() === 0 || d.getTime() === d0.getTime()) out.push('<text x="' + (xx + 3) + '" y="' + (H - 6) + '">' + d.getFullYear() + '年' + (d.getMonth() + 1) + '月</text>');
+      else out.push('<text x="' + (xx + 3) + '" y="' + (H - 6) + '">' + (d.getMonth() + 1) + '月</text>');
+    }
+    out.push('</g>');
+    BORDER.forEach(function (tg, r) {
+      var cy = T + RH * r + RH / 2, placed = [];
+      out.push('<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + cy + '" y2="' + cy + '" opacity=".5"/>');
+      posts.filter(function (p) { return p.tag === tg; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; }).forEach(function (p) {
+        var cx = X(t(p.date)), k = placed.filter(function (q) { return Math.abs(q - cx) < 9; }).length;
+        placed.push(cx);
+        var dy = k === 0 ? 0 : (k % 2 ? -1 : 1) * Math.ceil(k / 2) * 8;
+        out.push('<circle' + (p.source === 'note' ? ' class="nt"' : '') + ' r="4.5" cx="' + cx.toFixed(1) + '" cy="' + (cy + Math.max(-14, Math.min(14, dy))) + '" data-i="' + DATA.blog.indexOf(p) + '" tabindex="0"><title>' + esc(p.date + ' ' + p.title) + '</title></circle>');
+      });
+    });
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('width', W); svg.setAttribute('height', H);
+    if (posts.some(function (p) { return p.source === 'note'; })) document.getElementById('bkey').hidden = false;
+    svg.innerHTML = out.join('');
+    wrap.scrollLeft = wrap.scrollWidth;  // はじめは新しい側を見せる
+    var cur = null;
+    function show(c) {
+      var p = DATA.blog[Number(c.dataset.i)]; if (!p) return;
+      if (cur) cur.classList.remove('on'); cur = c; c.classList.add('on');
+      tip.innerHTML = '<b>' + esc(p.title) + '</b>' + esc(mdate(p.date)) + (p.team ? '・' + esc(p.team) : '') + '・' + esc(BTAG[p.tag] || '') +
+        (p.source === 'note' ? '・note' : '') + '<br><a href="' + esc(p.url) + '" target="_blank" rel="noopener">記事を開く</a>';
+      tip.hidden = false;
+      var box = document.getElementById('bviz').getBoundingClientRect(), cr = c.getBoundingClientRect();
+      var left = Math.min(Math.max(0, cr.left - box.left - 120), box.width - Math.min(270, box.width));
+      tip.style.left = Math.max(0, left) + 'px'; tip.style.top = (cr.bottom - box.top + 8) + 'px';
+    }
+    svg.addEventListener('mouseover', function (e) { if (e.target.tagName === 'circle') show(e.target); });
+    svg.addEventListener('click', function (e) { if (e.target.tagName === 'circle') show(e.target); });
+    svg.addEventListener('focusin', function (e) { if (e.target.tagName === 'circle') show(e.target); });
+    document.addEventListener('click', function (e) {
+      if (!tip.hidden && !tip.contains(e.target) && e.target.tagName !== 'circle') { tip.hidden = true; if (cur) cur.classList.remove('on'); }
+    });
+  })();
+  // 2本以上書いているチームだけ、絞り込みの候補にする
+  (function () {
+    var n = {};
+    (DATA.blog || []).forEach(function (p) { if (p.team) n[p.team] = (n[p.team] || 0) + 1; });
+    var teams = Object.keys(n).filter(function (t) { return n[t] >= 2; }).sort(function (a, b) { return n[b] - n[a]; });
+    if (!teams.length) return;
+    var ft = document.getElementById('f-team');
+    ft.insertAdjacentHTML('beforeend', '<button class="opt" data-v="all" aria-pressed="true">すべて</button>' +
+      teams.map(function (t) { return '<button class="opt" data-v="' + esc(t) + '" aria-pressed="false">' + esc(t) + '（' + n[t] + '）</button>'; }).join(''));
+    ft.hidden = false;
+    ft.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      ft.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      bteam = b.dataset.v; bshow = 15; brender();
+    });
+  })();
+  document.getElementById('bmore').addEventListener('click', function () { bshow += 30; brender(); });
   document.getElementById('updated').textContent = DATA.updated_at;
   render();
+  brender();
   mrender();
   if (location.hash) {
     var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));

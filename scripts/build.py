@@ -19,6 +19,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "models.json"
 EVENTS = ROOT / "data" / "events.json"
 PAPERS = ROOT / "data" / "papers.json"
+BLOG = ROOT / "data" / "blog.json"
+MAILBOX = ROOT / "data" / "mailbox.json"  # お便りの送り先（Apps Script のURL。空なら投稿欄を出さない）
+BLOG_TAGS = {"people", "model", "trust", "evaluation", "howto", "research", "event"}
 KOKUSAN = ROOT / "data" / "kokusan.json"
 HF_STATS = ROOT / "data" / "hf_stats.json"   # updater/hf_stats.py が作る。なければ数字は表示しない
 CHAT = ROOT / "data" / "chat.json"   # updater/chat.py が2時間ごとに追加する
@@ -109,7 +112,7 @@ def validate_papers(doc, model_ids):
 EVENT_KINDS = {"company", "release", "service", "milestone"}
 COMPANIES = {"openai", "anthropic", "google", "deepseek", "alibaba", "moonshot", "zhipu"}  # 後ろ4つは中国
 
-KINDS = {"base", "instruct", "thinking", "vision", "ocr", "tts",
+KINDS = {"base", "instruct", "thinking", "vision", "ocr", "tts", "asr",
          "embedding", "rerank", "guard", "translate"}
 AVAIL = {"open_weights", "api"}
 SPARK = {"ok", "quant", "no", "api"}
@@ -303,6 +306,21 @@ def validate_chat(doc):
     return errors
 
 
+def validate_blog(doc):
+    errors = []
+    for i, p in enumerate(doc.get("posts", [])):
+        where = f"blog:#{i}"
+        if not str(p.get("url", "")).startswith(("https://www.sbintuitions.co.jp/blog/entry/", "https://note.com/")):
+            errors.append(f"{where}: url が SB Intuitions のブログか note ではありません")
+        if not DATE_RE.match(str(p.get("date"))) or not str(p.get("title", "")).strip():
+            errors.append(f"{where}: date か title が不正です")
+        if p.get("tag") not in BLOG_TAGS:
+            errors.append(f"{where}: tag '{p.get('tag')}' は不正です")
+        if p.get("team") is not None and (not isinstance(p["team"], str) or len(p["team"]) > 40):
+            errors.append(f"{where}: team が不正です")
+    return errors
+
+
 def main():
     doc = json.loads(DATA.read_text(encoding="utf-8"))
     ev = json.loads(EVENTS.read_text(encoding="utf-8"))
@@ -323,6 +341,13 @@ def main():
         errors += validate_paper_stats(pstats, {p.get("id") for p in papers.get("papers", [])})
     media = json.loads(MEDIA.read_text(encoding="utf-8")) if MEDIA.exists() else {"items": []}
     errors += validate_media(media)
+    mailbox = json.loads(MAILBOX.read_text(encoding="utf-8")) if MAILBOX.exists() else {"post_url": ""}
+    if mailbox.get("post_url") and not str(mailbox["post_url"]).startswith("https://script.google.com/macros/s/"):
+        errors.append("mailbox.json: post_url は Apps Script のウェブアプリのURLにしてください")
+    blog = json.loads(BLOG.read_text(encoding="utf-8")) if BLOG.exists() else {"posts": []}
+    errors += validate_blog(blog)
+    for p in blog.get("posts", []):  # 目録にまだ無いモデルへのつながりは外す
+        p["models"] = [m for m in p.get("models", []) if m in model_ids]
     if errors:
         print("検証エラー（ページは生成していません）:")
         for e in errors:
@@ -339,6 +364,8 @@ def main():
         "paper_stats": pstats,
         "chat": chat,
         "media": media["items"],
+        "blog": blog.get("posts", []),
+        "mailbox": mailbox,
     }
     base_css = (TEMPLATES / "_base.css").read_text(encoding="utf-8")
     payload = json.dumps(site, ensure_ascii=False).replace("</", "<\\/")

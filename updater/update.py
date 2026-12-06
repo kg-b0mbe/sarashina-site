@@ -269,7 +269,7 @@ def collect_world(events_doc, state):
 
 # ---------------------------------------------------------------- 2. 下書き
 
-KIND_ENUM = ["base", "instruct", "thinking", "vision", "ocr", "tts", "embedding", "rerank", "guard", "translate"]
+KIND_ENUM = ["base", "instruct", "thinking", "vision", "ocr", "tts", "asr", "embedding", "rerank", "guard", "translate"]
 PIPE_MODALITY = {"image-to-text": ["text", "image"], "image-text-to-text": ["text", "image"],
                  "text-to-speech": ["text", "audio"], "automatic-speech-recognition": ["text", "audio"]}
 

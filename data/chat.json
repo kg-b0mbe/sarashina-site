@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0307",
+      "at": "2026-12-07 03:07",
+      "news": {
+        "title": "2027年12月 京福電気鉄道本社を移転します ～ 西院に新社屋を建設し拠点統合、新しい環境で組織力と働きやすさ向上",
+        "title_ja": "京福電鉄、西院へ本社移転へ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43WnZJaC04dkdGUHVLUXVwMTVWS0RxWTFsMlV5ei1lQ1p1aDNwNUI3RW5fRzIwbUNyMmN3eFVTeF9ZcFpXSnk5UWVCUDdsT2hubk10dGc4WU5peGFYQWk0TU1XaVFOQUN2?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "うん、さらが寝る前に誘ってきたよね。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、眠れなくて。へえ、ニュース見つけたよ。"
+        },
+        {
+          "who": "さら",
+          "text": "京福電気鉄道、本社を移転するらしいよ。"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、嵐電の会社だよね。"
+        },
+        {
+          "who": "さら",
+          "text": "そうそう、西院に新社屋だって。拠点統合らしいよ。"
+        },
+        {
+          "who": "しな",
+          "text": "拠点が一つになるのか、へえ。"
+        },
+        {
+          "who": "さら",
+          "text": "移るのは2027年12月らしい。ちょっと先だね。"
+        },
+        {
+          "who": "しな",
+          "text": "狙いは組織力と働きやすさの向上みたい。"
+        },
+        {
+          "who": "さら",
+          "text": "いいねえ、嵐電って身近で和む存在だよね。"
+        },
+        {
+          "who": "さら",
+          "text": "沿線じゃないけど、見かけるたび和むんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "わかる、乗ったことあるよ、昔。"
+        },
+        {
+          "who": "さら",
+          "text": "え、いいなあ。どうだった？"
+        },
+        {
+          "who": "しな",
+          "text": "いいねえ、嵐電。私も沿線じゃないけど、見かけるたび和むんだ。しなは乗ったことあるんだ、昔。うん、どうだった？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0207",
       "at": "2026-12-07 02:07",
       "news": {

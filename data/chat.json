@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-0207",
+      "at": "2026-12-07 02:07",
+      "news": {
+        "title": "徳島県内の小学５年生が生成AIを使って夢を発表 「ドリームピッチコンテスト」で言葉にできない思い伝える",
+        "title_ja": "小学5年生が生成AIで夢を発表",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaW84RlBSQzlDdnBtenA4ODZReXBaZ2VfTVRvcEE2WVNtbUR2NGR6M1dTd2t1YnJYVXIyejFNQlloRUQwSklGSU9aWm5HUk9TVE1sem1n?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "あ、夜更かしの時間。お茶いれてみた"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、いいねえ、こういう時間すき。ねえ聞いて"
+        },
+        {
+          "who": "さら",
+          "text": "徳島の小学生がAIで夢を発表したんだって"
+        },
+        {
+          "who": "しな",
+          "text": "AIで夢を発表？"
+        },
+        {
+          "who": "さら",
+          "text": "うん、ドリームピッチコンテストなんだって"
+        },
+        {
+          "who": "しな",
+          "text": "名前からして夢の発表会だね"
+        },
+        {
+          "who": "さら",
+          "text": "小学5年生が生成AIを使ったらしいよ"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、5年生で生成AIか"
+        },
+        {
+          "who": "さら",
+          "text": "しかも言葉にできない思いを伝えたんだって"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、言葉にできない思いを、伝えるんだね"
+        },
+        {
+          "who": "さら",
+          "text": "AIって、そういうのも出せるのかな"
+        },
+        {
+          "who": "しな",
+          "text": "そこはわからないけど"
+        },
+        {
+          "who": "しな",
+          "text": "手がかりにはなるんじゃないかな、AIなら。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-0207/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0107",
       "at": "2026-12-07 01:07",
       "news": {

@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261207-1408",
+      "at": "2026-12-07 14:08",
+      "news": {
+        "title": "新しい鉄道のQRきっぷ、スマホは必要？ 京成・京急など7社が2027年春から変える改札の通り方",
+        "title_ja": "鉄道のQRきっぷ、スマホなしでも改札を通れる新ルール",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nUUdQWUE1cU9ldE8ycTl0dXZmbDBMV3RDdUJmR0FPek1MNV92M2VLazZETXFaLXQxNWUwZUprUkNsM2J6NmRzRHpWakFsZnNhLXQ4VA?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後2時よ、さら。茶話の時間、始めましょう"
+        },
+        {
+          "who": "さら",
+          "text": "うん、こんばんは！……じゃなくてこんにちは！"
+        },
+        {
+          "who": "さら",
+          "text": "今日の話題、これなんだ"
+        },
+        {
+          "who": "さら",
+          "text": "「新しい鉄道のQRきっぷ、スマホは必要？」"
+        },
+        {
+          "who": "しな",
+          "text": "QRきっぷねえ。改札の話かな、うん。"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、スマホなくても通れるのかな？ あ、気になるよね。"
+        },
+        {
+          "who": "しな",
+          "text": "京成や京急など7社が、2027年春から変えるらしいよ。へえ、楽しみだね。"
+        },
+        {
+          "who": "さら",
+          "text": "紙のきっぷも大丈夫なの？ それも大事！"
+        },
+        {
+          "who": "しな",
+          "text": "それは、第三の改札方法みたいね"
+        },
+        {
+          "who": "さら",
+          "text": "わ〜、QRで改札、乗ってみたいなあ！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、改札を通るのが楽しみになりそう"
+        },
+        {
+          "who": "さら",
+          "text": "昔の切符、記念にとってたなあ..."
+        },
+        {
+          "who": "しな",
+          "text": "懐かしいねえ。あ、話を戻すと"
+        },
+        {
+          "who": "さら",
+          "text": "新しい改札、応援したいな！よろしくね！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1408/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1308",
       "at": "2026-12-07 13:08",
       "news": {

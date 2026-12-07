@@ -6,6 +6,61 @@
   },
   "episodes": [
     {
+      "id": "20261208-0407",
+      "at": "2026-12-08 04:07",
+      "news": {
+        "title": "ANAも発注「翼可変式の新・世界最長ボディの旅客機」翼端変化の様子が公開 なぜ可変式に？（1/2 ページ）",
+        "title_ja": "新・世界最長ボディの旅客機、翼可変式を公開",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xUUlkakV1Y1JPS0N1SGhHZTFxelZOazNBUnp3RXNIczFUMGhJTWhVZkozcmR5UVZmT0JmQnRUOXNLZTl4Q283djRB?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "新しい飛行機、翼が可変式なんだって！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、翼端が変わるの？どんなメリットがあるの？"
+        },
+        {
+          "who": "さら",
+          "text": "長距離飛行で効率アップらしいよ。翼の形が変わることで、空気抵抗が減るんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "ANAも発注したんだね。快適な旅が期待できそう。"
+        },
+        {
+          "who": "さら",
+          "text": "そうだね、ラッコグッズと一緒に癒されながら、未来の空の旅を妄想しよ！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、楽しみだね。次の話題は、どんな乗り物がいいな？）"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0407/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261208-0307",
       "at": "2026-12-08 03:07",
       "news": {

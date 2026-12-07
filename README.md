@@ -88,7 +88,7 @@ launchctl load ~/Library/LaunchAgents/jp.sarashina-site.update.plist
 ## さらとしなの茶話（遊びのページ）
 
 Mac miniが1時間ごとに、番組表（朝：天気・季節／昼前後：生成AI・ローカルLLM／午後：論文コーナー／夜・深夜：よもやま、9・12・15・18・21時：お便りコーナー）に沿って見出しかお便りを1つ拾い、「さら」と「しな」の雑談を作って `docs/chat.html` に追加する。
-台本は、DGX SparkのGLMがあらすじと下書きを書き、Sarashina2.2-3Bがさらとしなの口調に言い直し、最後にGLMが事実を確かめる。
+台本は、DGX SparkのGLM（GLM-5.3-Flash）があらすじと下書きを書き、Sarashina2.2-3Bがさらとしなの口調に言い直し、最後にGLMが事実を確かめる。
 GLMが使えないとき・確認が通らないときは、Sarashinaが台本から書く（各回の `made` に担当が残る）。遊びのページなので人の承認は挟まず、main に直接pushする。
 
 - 事件・事故・災害・政治などの見出しは話題にしない（`updater/chat.py` の `AVOID`）

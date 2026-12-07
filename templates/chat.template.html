@@ -148,7 +148,7 @@ details.group details.past:last-child { border-bottom: 0; }
     これはAI同士の雑談です。ニュースについては見出しだけを渡していますが、内容が正確とは限りません。事実は必ず元の記事でご確認ください。<br>
     事件・事故・災害・政治などの見出しは、雑談の話題にしないようにしています。<br>
     「声で聴く」は、音声の付いた回ではSarashina3.2 TTS（SB Intuitions）で作った声を流します。音声のない回は、お使いの端末に入っている日本語の音声で読み上げます（声は端末によって変わります）。<br>
-    話の流れ（あらすじ）はDGX Spark 2台で動かしているGLMが組み立て、セリフは話題で担当を分けています。論文とAIの回はSarashina3.2 mini thinking（APIの無償ベータ）が書き、季節と世間話の回はGLMの下書きを、Mac miniで動かしているSarashina2.2-3B-instructがさらとしなの口調に言い直します。各回の下に、その回の担当を書いています。名前は『更級日記』の「更」と「級」から。さらとしなのイラストは、このサイトのためにChatGPTで作ったオリジナルです。
+    話の流れ（あらすじ）はDGX Spark 2台で動かしているGLM-5.3-Flash（Z.ai）が組み立て、セリフは話題で担当を分けています。論文とAIの回はSarashina3.2 mini thinking（APIの無償ベータ）が書き、季節と世間話の回はGLMの下書きを、Mac miniで動かしているSarashina2.2-3B-instructがさらとしなの口調に言い直します。各回の下に、その回の担当を書いています。名前は『更級日記』の「更」と「級」から。さらとしなのイラストは、このサイトのためにChatGPTで作ったオリジナルです。
   </p>
 </main>
 <!--FOOTER-->
@@ -180,8 +180,9 @@ details.group details.past:last-child { border-bottom: 0; }
   function paperLink(ep) {
     return ep.news.paper_id ? '<a href="papers.html#p-' + esc(ep.news.paper_id) + '">論文手帖で読む</a>' : '';
   }
+  function glmName(id) { return /^GLM/i.test(id || '') ? id : 'GLM'; }
   function madeOf(ep) {
-    return '<span class="made">' + (ep.made && ep.made.writer ? 'あらすじ：GLM ／ セリフ：' + esc(ep.made.writer_label || 'Sarashina') : ep.made && ep.made.draft ? '下書き：GLM ／ 言い直し：Sarashina' : '下書きから：Sarashina') + (ep.audio ? ' ／ 声：' + esc(ep.audio.by || 'Sarashina3.2 TTS') : '') + '</span>';
+    return '<span class="made">' + (ep.made && ep.made.writer ? 'あらすじ：' + esc(glmName(ep.made.plan)) + ' ／ セリフ：' + esc(ep.made.writer_label || 'Sarashina') : ep.made && ep.made.draft ? '下書き：' + esc(glmName(ep.made.draft)) + ' ／ 言い直し：Sarashina' : '下書きから：Sarashina') + (ep.audio ? ' ／ 声：' + esc(ep.audio.by || 'Sarashina3.2 TTS') : '') + '</span>';
   }
   function srcLink(ep) {
     if (ep.news.kind === 'mail' || !ep.news.link) return '';

@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261207-1007",
+      "at": "2026-12-07 10:07",
+      "news": {
+        "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+        "title_ja": "サイバー攻撃受け、強力なAIモデル公開を制限か",
+        "paper_id": null,
+        "lang": "en",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前10時だね、茶話の時間だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "今日の見出し、DeepSeekが最強モデルの公開を制限するって。"
+        },
+        {
+          "who": "しな",
+          "text": "サイバー攻撃のリスクがあるから、公開を控えるらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "攻撃されるって、具体的にどんなことになるの？"
+        },
+        {
+          "who": "しな",
+          "text": "外部からの不正アクセスを防ぐために、セキュリティを強化するんだって。"
+        },
+        {
+          "who": "さら",
+          "text": "鍵をかけるみたいだね、なるほど納得。"
+        },
+        {
+          "who": "しな",
+          "text": "最近のAIは本当に強力だから、慎重に扱う必要があるんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "こたつに入ってAIに相談する未来、ちょっと温かそうだね。"
+        },
+        {
+          "who": "しな",
+          "text": "こたつの話、笑えるね。でも本題に戻ろう。"
+        },
+        {
+          "who": "さら",
+          "text": "公開が遅れるのは残念だけど、安心もできるのかな？"
+        },
+        {
+          "who": "しな",
+          "text": "安全と便利さのバランスを取ることが大事だよね。"
+        },
+        {
+          "who": "さら",
+          "text": "身近な話題もページで募集してるから、ぜひ送ってね。"
+        },
+        {
+          "who": "しな",
+          "text": "またあとでね、楽しみにしてるよ。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1007/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-0907",
       "at": "2026-12-07 09:07",
       "news": {

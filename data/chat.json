@@ -6,6 +6,93 @@
   },
   "episodes": [
     {
+      "id": "20261207-2307",
+      "at": "2026-12-07 23:07",
+      "news": {
+        "title": "長岡花火 名物打ち上げ前倒し方針",
+        "title_ja": "長岡花火の名物打ち上げ、前倒しへ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41a1JsUm4tYVlNZFhqOVh0X0drZ2lwcURuWkFWSzlDeUpMZXcwZXFaa0JSYUpMVUE3WkhuSHVkcktOTEVCTVRvSlVLa1hDUE9B?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "みなさん、こんばんは。今日は静かな始まりでお届けしますね。"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、長岡花火の名物打ち上げが前倒しになるってニュース見ました？"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、見出しで読んだよ。ちょっと驚きだね。"
+        },
+        {
+          "who": "さら",
+          "text": "どうして名物が早まるんだろう、気になるよね。"
+        },
+        {
+          "who": "しな",
+          "text": "正直、詳しい理由はまだわからないんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "でもやっぱり、打ち上げ花火は生で見てみたいなあ。"
+        },
+        {
+          "who": "しな",
+          "text": "光と音が同時に響く瞬間は、本当に胸が高鳴るよね。"
+        },
+        {
+          "who": "さら",
+          "text": "昔、川辺で見た花火が水面に映ってすごく綺麗で…"
+        },
+        {
+          "who": "しな",
+          "text": "なるほど、素敵な思い出だね。さて、今年の開催も楽しみだね。"
+        },
+        {
+          "who": "さら",
+          "text": "会場の賑わいや人出がどんな感じになるのか、ワクワクする。"
+        },
+        {
+          "who": "しな",
+          "text": "前倒しでもみんなで応援したいね。"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、そろそろ寝る時間かな。おやすみなさい。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-2307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-2207",
       "at": "2026-12-07 22:07",
       "news": {

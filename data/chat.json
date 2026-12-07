@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261208-0708",
+      "at": "2026-12-08 07:08",
+      "news": {
+        "title": "2026/27Ｊユースカップ 第33回Ｊリーグユース選手権 vs 鹿児島ユナイテッドFC（12/6）",
+        "title_ja": "Jユース選手権、6日に鹿児島ユナイテッド戦",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02a3VoY1ZyQWNkMmVpUjFTQWpZbktfZ1NpR1B5VUF3SGpGeW83UjBYMV9senlLZU5vcWhrSWFFeXo0T0NmVFcxTzZhTVA?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、朝のお茶がおいしいね。"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、今日のユース選手権の試合、見た？"
+        },
+        {
+          "who": "しな",
+          "text": "対戦相手は鹿児島ユナイテッドFCだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "それって12月6日だっけ？"
+        },
+        {
+          "who": "しな",
+          "text": "そうだよ、若手選手たちの挑戦が始まるんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "実はユースの試合、まだ見たことないんだよね。"
+        },
+        {
+          "who": "しな",
+          "text": "将来のスター選手の原点になる大事な舞台なんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "ぜひ応援に行きたいな、ワクワクする！"
+        },
+        {
+          "who": "しな",
+          "text": "みんなの声援が選手の力になるからね。"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば昔、スタジアムで声をからしたことがあってさ。"
+        },
+        {
+          "who": "しな",
+          "text": "はは、元気だね。さあ、試合に戻ろうか。"
+        },
+        {
+          "who": "さら",
+          "text": "若い力にエールを送りたいな。"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃあ、よい一日を過ごしてね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0708/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261208-0607",
       "at": "2026-12-08 06:07",
       "news": {

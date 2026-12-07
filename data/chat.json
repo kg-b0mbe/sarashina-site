@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-2207",
+      "at": "2026-12-07 22:07",
+      "news": {
+        "title": "551蓬莱の「新幹線新大阪店」移転へ 12月11日からスターバックスなどの並びに",
+        "title_ja": "551蓬莱の新幹線新大阪店が移転へ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tQjFIUVl1V0dqWVZ2U1B6dGlFZjdOeEJjZ0Z6UHJrMUt6R1lYUGRySkhSdmpCWnczZ0RiUW1POUVsZFI3R2dXalVseGJIQ2NsWEJnZlV6ckNuMGh1QUg1eFg4UE12ZEhrbm10WVF2ZVYwTkZWY0NCTEFOS1BReXc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜10時の茶話の時間だよ"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは〜、さらだよ。今日もゆるくいこう！"
+        },
+        {
+          "who": "さら",
+          "text": "ねえしな、551蓬莱の新幹線新大阪店、移転するんだってね"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、見出しで見たよ。12月11日からだね"
+        },
+        {
+          "who": "さら",
+          "text": "え、スターバックスとかと一緒なの？ あ、ちょっと驚き！"
+        },
+        {
+          "who": "しな",
+          "text": "駅ナカだから便利になるよね"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん。乗る前にお肉まん買うの楽しみなんだ〜"
+        },
+        {
+          "who": "しな",
+          "text": "わかるわかる。新幹線と食べ物の相性いいよね"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう。昔、車窓見ながらお弁当食べたなあ、懐かしい"
+        },
+        {
+          "who": "しな",
+          "text": "いい思い出だね。で、お店の話に戻ろっか"
+        },
+        {
+          "who": "さら",
+          "text": "移ったら、Suicaペンギンみたいに駅が賑わうかもね！"
+        },
+        {
+          "who": "しな",
+          "text": "移転後も応援したいね。そんなところかな"
+        },
+        {
+          "who": "さら",
+          "text": "またね！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-2207/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-2107",
       "at": "2026-12-07 21:07",
       "news": {

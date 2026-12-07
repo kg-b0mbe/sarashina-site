@@ -1,8 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449",
+      "date": "2026-12-08",
+      "title": "Sarashinaを用いた社会シミュレーション実験",
+      "tag": "model",
+      "models": [],
+      "categories": [
+        "Sarashina Cookbook"
+      ],
+      "team": null
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/04/110843",
       "date": "2026-12-04",

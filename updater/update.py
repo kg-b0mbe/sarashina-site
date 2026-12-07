@@ -759,17 +759,20 @@ def main():
 
     branch = "update/" + dt.datetime.now(JST).strftime("%Y%m%d-%H%M")
     git("checkout", "-b", branch)
-    git("add", "data", "docs")
+    # 提案に入れるのは data だけ。docs は茶話が毎時ビルドし直すので、入れるとすぐコンフリクトしてマージできなくなる。
+    # マージ後の最初の茶話（毎時7分）で、サイトに反映される。
+    git("add", "data/models.json", "data/events.json", "data/papers.json")
     git("commit", "-m", f"Sarashinaによる更新提案（{total}件）\n\n" + "\n".join(lines))
     git("push", "-u", "origin", branch)
     body = ("DGX Spark上の " + cfg["model"] + " が下書きした更新提案です。\n"
             "日付・サイズ・ライセンス・論文の著者はAPIから機械的に取得、名前・分類・要約・論文の解説はSarashinaが作成。\n"
             "論文は、SB Intuitions所属の著者がいるかを確かめてください（外部の論文なら、その行を消すかクローズ）。\n"
-            "内容と出典を確認して、問題なければマージしてください（マージすると公開されます）。\n\n"
+            "内容と出典を確認して、問題なければマージしてください（マージ後、次の茶話の時刻＝毎時7分にサイトへ反映されます）。\n\n"
             + "\n".join(lines) + ("\n\nスキップ:\n" + "\n".join(skipped) if skipped else ""))
     pr = subprocess.run(["gh", "pr", "create", "--base", cfg["branch"], "--head", branch,
                          "--title", f"Sarashinaによる更新提案（{today}・{total}件）", "--body", body],
                         cwd=ROOT, capture_output=True, text=True)
+    git("checkout", "--", "docs")  # ビルドで書き換わった docs は捨ててから main に戻る（茶話が未コミットの変更で止まらないように）
     git("checkout", cfg["branch"])
     save_state(cfg, state)
     url = pr.stdout.strip() if pr.returncode == 0 else "(プルリクエスト作成に失敗: " + pr.stderr.strip()[:200] + ")"

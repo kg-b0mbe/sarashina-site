@@ -143,6 +143,22 @@
         "https://docs.sarashina.ai/models",
         "https://sarashina.ai/"
       ]
+    },
+    {
+      "id": "sarashina2.2-open",
+      "date": "2025-03-06",
+      "kind": "release",
+      "title": "Sarashina2.2（0.5B・1B・3B）を公開",
+      "summary": "数学とコーディングの力を伸ばした小型の第2.2世代。翌日には対話向けのInstruct版も公開し、手元のパソコンでも動かしやすい大きさのモデルがそろった。",
+      "models": [
+        "sarashina2.2-0.5b-instruct",
+        "sarashina2.2-1b-instruct",
+        "sarashina2.2-3b-instruct"
+      ],
+      "sources": [
+        "https://www.sbintuitions.co.jp/blog/entry/2025/03/06/112144",
+        "https://www.sbintuitions.co.jp/blog/entry/2025/03/07/093143"
+      ]
     }
   ],
   "world": [
@@ -396,6 +412,17 @@
       "summary": "コンピューター操作やコーディングを大きく強化した新世代モデル。一部の組織から提供開始。",
       "sources": [
         "https://openai.com/ja-JP/index/gpt-6-astra/"
+      ]
+    },
+    {
+      "id": "claude-fable-5-1",
+      "date": "2026-09-01",
+      "company": "anthropic",
+      "title": "Claude Fable 5.1・Mythos 5.1 発表",
+      "summary": "Fable 5の後継。価格は据え置きでキャッシュの読み出しを大きく値下げし、長い作業での性能を高めた。",
+      "sources": [
+        "https://claude.com/de/changelog/claude-fable-5-1-and-mythos-5-1",
+        "https://gori.me/it/169523"
       ]
     }
   ]

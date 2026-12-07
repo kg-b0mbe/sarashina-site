@@ -183,6 +183,10 @@ details.group details.past:last-child { border-bottom: 0; }
   function madeOf(ep) {
     return '<span class="made">' + (ep.made && ep.made.writer ? 'あらすじ：GLM ／ セリフ：' + esc(ep.made.writer_label || 'Sarashina') : ep.made && ep.made.draft ? '下書き：GLM ／ 言い直し：Sarashina' : '下書きから：Sarashina') + (ep.audio ? ' ／ 声：' + esc(ep.audio.by || 'Sarashina3.2 TTS') : '') + '</span>';
   }
+  function srcLink(ep) {
+    if (ep.news.kind === 'mail' || !ep.news.link) return '';
+    return '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'advent' ? '記事を読む' : ep.news.kind === 'paper' ? '論文を読む' : '参考にした記事を読む') + '</a>';
+  }
   function titleOf(ep) { return ep.news.title_ja || ep.news.title; }
   function origOf(ep) { return ep.news.lang === 'en' ? '<span class="orig">原題：' + esc(ep.news.title) + '（日本語の見出しはSarashinaによる意訳）</span>' : ''; }
   function newsHtml(ep) {
@@ -196,7 +200,7 @@ details.group details.past:last-child { border-bottom: 0; }
     if (!ep) { el.innerHTML = '<p class="empty">まだ二人は話し始めていません。最初の茶話をお待ちください。</p>'; return; }
     el.innerHTML = '<div class="topic"><div class="when">' + esc(ep.at) + '</div><div class="news">' + newsHtml(ep) + '</div>' +
       '<div class="talk" id="now-talk">' + ep.lines.map(function (l) { return lineHtml(l, animate); }).join('') + '</div>' +
-      '<div class="links">' + paperLink(ep) + madeOf(ep) + '</div>' +
+      '<div class="links">' + srcLink(ep) + paperLink(ep) + madeOf(ep) + '</div>' +
       '<div class="typing" id="typing" hidden>・・・</div>' +
       '<div class="controls-row"><button id="replay">文字だけもう一度</button><button id="skip">全部表示</button></div></div>';
     document.getElementById('replay').onclick = function () { if (radioOn) radioStop(); play(); };
@@ -230,7 +234,7 @@ details.group details.past:last-child { border-bottom: 0; }
     return '<details class="past"><summary><span class="when">' + esc(ep.at) + '</span><span class="t"><span class="tag">' + tagOf(ep) + '</span>' + esc(titleOf(ep)) + '</span>' + origOf(ep) +
       (canVoice(ep) ? '<button class="listen-past" data-i="' + i + '">声で聴く</button>' : '') + '</summary>' +
       '<div class="talk">' + ep.lines.map(function (l) { return lineHtml(l, false); }).join('') + '</div>' +
-      '<div class="links">' + (ep.news.kind === 'mail' ? '' : '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : ep.news.kind === 'advent' ? '記事を読む' : '元の記事') + '</a>') + paperLink(ep) + madeOf(ep) + '</div></details>';
+      '<div class="links">' + (ep.news.kind === 'mail' ? '' : '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : ep.news.kind === 'advent' ? '記事を読む' : '参考にした記事') + '</a>') + paperLink(ep) + madeOf(ep) + '</div></details>';
   }
   // 今週の分はそのまま並べ、先週・先々週・それより前（月ごと）は、まとめカードにする
   function atOf(ep) {

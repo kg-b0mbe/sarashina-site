@@ -342,7 +342,7 @@ def write_episode(cfg, news, last_lines):
             f"さらが、さっき見つけた{where}の見出しを持ってきました。{topic}\n見出し：「{news['title']}」\n\n"
             "この見出しをきっかけに、二人の雑談を8行前後で書いてください。"
             "最初はさらが見出しを紹介し、最後は次の話題につながるような一言で終えます。"
-            "1行は60字以内。headline_ja には、見出しの中身がわかる自然な日本語を28字以内で書きます（長い見出しは短くまとめ、新聞社や番組の名前は入れない）。"
+            "1行は60字以内。headline_ja には、見出しの中身がわかる自然な日本語を28字以内で書きます（長い見出しは短くまとめ、新聞社や番組の名前は入れない。「イルミ」のように言葉を縮めず、かぎかっこは必ず閉じる）。"
             "JSONで {\"headline_ja\": \"...\", \"lines\": [{\"who\": \"さら\", \"text\": \"...\"}, ...]} の形にします。")
     return u.ask_sarashina(cfg, SYSTEM, user, schema, max_tokens=900)
 
@@ -393,10 +393,44 @@ def strip_media(title):
     return t
 
 
+PAIRS = {"「": "」", "『": "』", "（": "）", "(": ")", "【": "】"}
+SHORTEN = [(re.compile(r"イルミ(?!ネーション)"), "イルミネーション")]
+
+
+def unwrap(h):
+    """全体が「…」で囲まれているときだけ外す（末尾の 」 だけを削らない）。"""
+    h = h.strip()
+    if len(h) >= 2 and h[0] == "「" and h[-1] == "」" and "「" not in h[1:-1]:
+        return h[1:-1].strip()
+    return h
+
+
+def balance(h):
+    """閉じていないかっこを閉じる。余った閉じかっこは外す。"""
+    stack, out = [], []
+    for c in h:
+        if c in PAIRS:
+            stack.append(PAIRS[c]); out.append(c)
+        elif c in PAIRS.values():
+            if stack and stack[-1] == c:
+                stack.pop(); out.append(c)
+        else:
+            out.append(c)
+    return "".join(out) + "".join(reversed(stack))
+
+
 def short_head(head, fallback):
-    """番組で出す見出し。媒体名を外し、長すぎたら切る（GLMには28字以内で頼んでいる）。"""
-    h = strip_media(re.sub(r"\s+", " ", head or "").strip().strip("「」")) or strip_media(fallback)
-    return h if len(h) <= 32 else h[:31] + "…"
+    """番組で出す見出し。媒体名を外し、略しすぎを戻し、長すぎたら切る（GLMには28字以内で頼んでいる）。"""
+    h = strip_media(unwrap(re.sub(r"\s+", " ", head or ""))) or strip_media(fallback)
+    for pat, rep in SHORTEN:
+        h = pat.sub(rep, h)
+    if len(h) > 32:
+        cut = h[:31]
+        opened = max(cut.rfind(o) for o in PAIRS)
+        if opened >= 12 and PAIRS[cut[opened]] not in cut[opened:]:
+            cut = cut[:opened]  # かっこの途中で切れるなら、かっこの前で切る
+        h = cut.rstrip("、 　") + "…"
+    return balance(h)
 
 
 def prune(episodes, now):
@@ -416,7 +450,7 @@ def prune(episodes, now):
 
 
 def clean(d, hi=12):
-    head = re.sub(r"\s+", " ", str((d or {}).get("headline_ja", ""))).strip().strip("「」")
+    head = unwrap(re.sub(r"\s+", " ", str((d or {}).get("headline_ja", ""))))
     if not (4 <= len(head) <= 80) or re.search(r"https?://|www\.", head):
         return reject(f"見出しの形が不正: {head[:40]!r}")
     lines = []
@@ -584,7 +618,7 @@ def outline(gcfg, news, prev):
             "途中で一度は話が身近なことに脱線して戻ります。"
             + (f"今日これまでに話した話題（{news['today']}）に、自然につなげられるなら1回だけ触れてよい。" if news.get("today") else "")
             + f"最後は{news.get('closing') or '軽い一言'}で終えます（「〜な話へ進もう」のような説明っぽい締めは避ける）。"
-            "前の行を受けて返す掛け合いにし、相づちや「それで？」のような短い返しの行も入れます。headline_ja には、見出しの中身がわかる自然な日本語を28字以内で（長い見出しは要約して短くし、「（産経）」のような新聞社や番組の名前は入れない。論文の題名ならそのまま）、"
+            "前の行を受けて返す掛け合いにし、相づちや「それで？」のような短い返しの行も入れます。headline_ja には、見出しの中身がわかる自然な日本語を28字以内で（長い見出しは要約して短くし、「（産経）」のような新聞社や番組の名前は入れない。「イルミ」のように言葉を縮めず、かぎかっこは必ず閉じる。論文の題名ならそのまま）、"
             "flow には全体の流れを1〜2文で、beats の point には各行の要点を30字以内で書きます。")
     return ask_glm(gcfg, OUTLINE_SYSTEM, user, schema)
 

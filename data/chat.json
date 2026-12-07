@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261208-0507",
+      "at": "2026-12-08 05:07",
+      "news": {
+        "title": "11万球が点灯 貴志川イルミネーション開幕",
+        "title_ja": "11万球が点灯 貴志川イルミネーション開幕",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSmtQbXRFRnl2Q1lJa2RBc2J4OFdjV05NS2dzNmlnSnpUTnNsalZQVVVSMmc2RXlmY01DV2c2QVJTQlJUdU53UVRTbm1IVEluVzRqVzFKd0xfd0ljSmJadkhzazN6eXBj?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "茶話の時間、さらさん。朝5時だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、おはよう！今日もよろしくね。"
+        },
+        {
+          "who": "さら",
+          "text": "あのさ、貴志川でイルミ始まったって！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、もう開幕なんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、しかも11万球も点灯するんだって！"
+        },
+        {
+          "who": "しな",
+          "text": "11万球！？それはすごい規模だね。"
+        },
+        {
+          "who": "さら",
+          "text": "見てみたいなあ、きらきらで。"
+        },
+        {
+          "who": "しな",
+          "text": "電車で行けちゃうのがいいよね、貴志川。"
+        },
+        {
+          "who": "さら",
+          "text": "電車乗ると旅気分！"
+        },
+        {
+          "who": "さら",
+          "text": "昔、夜の電車で外見てたら..."
+        },
+        {
+          "who": "さら",
+          "text": "窓に自分の顔映って、あ、笑っちゃった。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、楽しそうだね。"
+        },
+        {
+          "who": "しな",
+          "text": "..あ、夜の景色って楽しいよね。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0507/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261208-0407",
       "at": "2026-12-08 04:07",
       "news": {

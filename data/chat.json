@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-1207",
+      "at": "2026-12-07 12:07",
+      "news": {
+        "title": "〈大図解〉ふたご座流星群（No.1796）",
+        "title_ja": "大図解でふたご座流星群を紹介",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MdkpTS1dkdkQ5cUJZa2tRaTl6VU04cjVSdmMzUlAza0J5dzZOR0M1amNMSjZyUWpGZXYxMTZvWnlRR2FHSW90MnU0dTJlMzVGTDJj?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "はい、茶話の時間です。さら、ごはん食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "さらだよ〜、しな。ごはん？まだなんだ、何食べたの？"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう！ふたご座流星群の図解を見つけたの。見て見て〜"
+        },
+        {
+          "who": "しな",
+          "text": "ふたご座流星群ね。どれどれ、見せて見せて"
+        },
+        {
+          "who": "しな",
+          "text": "うん、今はふたご座流星群の時期なんだってね"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、へえ！流れ星、見てみたいなああ"
+        },
+        {
+          "who": "しな",
+          "text": "願いごとを言うチャンス、あるかもしれないよ"
+        },
+        {
+          "who": "さら",
+          "text": "あ、昔ね、流れ星を見逃したことあるんだ..."
+        },
+        {
+          "who": "しな",
+          "text": "うん、夜空を眺めるだけでも心が落ち着くよ"
+        },
+        {
+          "who": "さら",
+          "text": "寒い夜はこたつで丸くなるに限るよねえ..."
+        },
+        {
+          "who": "しな",
+          "text": "あ、そうそう、流星群は空気が澄んでる冬が見やすいんだって"
+        },
+        {
+          "who": "さら",
+          "text": "流星群は応援しながら見たい！願いごと、絶対言うぞお！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、今夜は空を見上げてみようかな"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1207/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1107",
       "at": "2026-12-07 11:07",
       "news": {

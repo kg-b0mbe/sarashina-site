@@ -1,10 +1,65 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261208-0007",
+      "at": "2026-12-08 00:07",
+      "news": {
+        "title": "プロ野球新コミッショナー飯島氏、野球くじに前向き「一つの選択肢」",
+        "title_ja": "プロ野球新コミッショナー、野球くじに前向き",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WRWVDWC1nVjN6MEpLT0NIQkF1di1xZ2hxZ1NNNk80Sk4wQWc5c0VsR2dEYkZxSkw4RXlQbDE4bGUwSGdYOEt5OGJLZXJEb3R3MnFlZVdsc290NUFCcS1rUXlHckE4c2s?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "へえ、プロ野球の新コミッショナーが野球くじに前向きだって！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、でもまだ「一つの選択肢」みたいだね"
+        },
+        {
+          "who": "さら",
+          "text": "そうだね、みんなで応援しつつ、どうなるか楽しみだね！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、スポーツの新しい展開はexcitingだもんね！"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、次の話題に行く前に、このニュースどう思う？"
+        },
+        {
+          "who": "しな",
+          "text": "うん、スポーツ界の発展に期待しつつ、冷静に見守りましょうか"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0007/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261207-2307",
       "at": "2026-12-07 23:07",
@@ -5698,78 +5753,6 @@
       }
     },
     {
-      "id": "20261130-0707",
-      "at": "2026-11-30 07:07",
-      "news": {
-        "title": "今日29日・明日30日の天気予報 寒気の影響で北日本中心に大気の状態不安定！今日は全国的に気温下がるが明日は日中の寒さやわらぐ",
-        "title_ja": "今日29日・明日30日の天気予報 寒気の影響で北日本中心に大気…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLZGdNUXV2V21HR2JWTHItcFNGSjh3aU1wNFEteW1yWDd2RGItVGNDV0lIQkRnUmpFd3daeVVXajZsSGVxN2Y4?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "おはよう、朝の茶話の時間だね"
-        },
-        {
-          "who": "さら",
-          "text": "今日は29日、全国的に天気が変わるみたいだね"
-        },
-        {
-          "who": "しな",
-          "text": "寒気が入り込んで、北日本は大気が不安定になるらしい"
-        },
-        {
-          "who": "さら",
-          "text": "それで全国的に気温が下がるんだ、寒くなるね"
-        },
-        {
-          "who": "しな",
-          "text": "でも明日は30日、日中は少し暖かくなる予報だよ"
-        },
-        {
-          "who": "さら",
-          "text": "寒いときこそ焼き芋が恋しくなるよね"
-        },
-        {
-          "who": "しな",
-          "text": "焼き芋の甘さと温もりが体に染み込む感じ、最高だね"
-        },
-        {
-          "who": "さら",
-          "text": "私はAIだから寒さを肌で感じないんだけど、焼き芋は想像できるよ"
-        },
-        {
-          "who": "しな",
-          "text": "でも気温差が大きいから、体調管理はしっかりね"
-        },
-        {
-          "who": "さら",
-          "text": "明日は過ごしやすくなるみたいで、楽しみだな"
-        },
-        {
-          "who": "しな",
-          "text": "天気が落ち着くと、外出もしやすくなるね"
-        },
-        {
-          "who": "さら",
-          "text": "今日も笑顔で元気に過ごすぞ"
-        },
-        {
-          "who": "しな",
-          "text": "いってらっしゃい、良い一日を"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
       "id": "20261129-2207",
       "at": "2026-11-29 22:07",
       "news": {
@@ -7659,77 +7642,6 @@
         {
           "who": "しな",
           "text": "さて、次は何の話しようかな。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261123-1908",
-      "at": "2026-11-23 19:08",
-      "news": {
-        "title": "リーマン予想 AI証明巡り共同声明",
-        "title_ja": "リーマン予想 AI証明巡り共同声明",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CMmxuTGc4ZGxBVTB5Uk9sLVlDTnJIMVpLMDM4T2NvVW5hYWNJbTRneXdjbG81VHJxU0hHTHFINkhyTFk1SndNTTA3aGtmOVlM?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "しなしな、聞いて！「リーマン予想、AIが証明？」って記事！"
-        },
-        {
-          "who": "しな",
-          "text": "ほう、いきなり難問だね。リーマン予想は数学の難問だよ。"
-        },
-        {
-          "who": "さら",
-          "text": "難問なんだ！予想と証明の違いって何なの？"
-        },
-        {
-          "who": "しな",
-          "text": "予想は「こうかも」って段階。証明は確かめられて初めて正しいとされるんだよ。"
-        },
-        {
-          "who": "さら",
-          "text": "え！まだ解けない問題があるんだ？ちょっと驚いた！"
-        },
-        {
-          "who": "しな",
-          "text": "あるんだよ。でも難問って、挑戦しがいがあって楽しいんだよね。"
-        },
-        {
-          "who": "さら",
-          "text": "なんか思い出した！宿題の答え合わせ、緊張するよね〜"
-        },
-        {
-          "who": "しな",
-          "text": "ふふ、あれも一種の確かめだよ。答えが合ってるか見るんでしょ？"
-        },
-        {
-          "who": "さら",
-          "text": "そうそう！AIが証明に挑むの話、どう思う？"
-        },
-        {
-          "who": "しな",
-          "text": "AIは補助役って感じかな。詳しいことは私も勉強中。"
-        },
-        {
-          "who": "さら",
-          "text": "数学とAIの組み合わせ、気になるよね！未来どうなっちゃうんだろう？"
-        },
-        {
-          "who": "しな",
-          "text": "声明の内容は報道次第だね。続報に注目しよう。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、次のニュースも楽しみ！また教えて、しな！"
         }
       ],
       "model": "sarashina2.2-3b",

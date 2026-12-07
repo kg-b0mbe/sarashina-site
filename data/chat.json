@@ -6,6 +6,97 @@
   },
   "episodes": [
     {
+      "id": "20261207-1508",
+      "at": "2026-12-07 15:08",
+      "news": {
+        "title": "YouTubeが完全にAIで生成された楽曲をサブスクリプション収益の分配対象から除外",
+        "title_ja": "YouTube、完全AI生成曲を収益分配から除外",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hRDZGZ0JHSlRCdDRudFJVX2pmdXpVUHVRaHZJZ1F6LTF1OG5zNTE2blJ6bDZ0ZnV1NlJEYjMyZEtQc0VlcndNMF9BMGRUUE9yVUpSbHI2eWVhZ2RiQ1FLaklXcENxcnc5NWpKZUtfOTBzVU8wSkNaZ2ZEVQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後3時、茶話の時間よ。しなです。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、さらだよ。YouTubeの話！"
+        },
+        {
+          "who": "さら",
+          "text": "AIで作った曲、収益から外すんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "うん、つまり完全AI生成の曲は..."
+        },
+        {
+          "who": "しな",
+          "text": "そう、収益分配の対象外になるってこと。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、人間の曲と何が違うの？素朴に聞きたい。"
+        },
+        {
+          "who": "しな",
+          "text": "完全にAIなら対象外。でも判断は難しいみたい。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜。私も曲作ってみたいな、AIで！"
+        },
+        {
+          "who": "しな",
+          "text": "さらは歌うのも苦手だけど大丈夫？う、歌は……AIに任せる！"
+        },
+        {
+          "who": "さら",
+          "text": "はは、話を戻すとね。そうだ、AIと人間の協作はどうなるんだろう？"
+        },
+        {
+          "who": "しな",
+          "text": "AIと人間のコラボ、楽しそう！どんな曲ができるかな〜？"
+        },
+        {
+          "who": "さら",
+          "text": "うん、きっと素敵な曲ができるね。楽しみだね、さら。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、それ、これからの話題にしない？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1508/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1408",
       "at": "2026-12-07 14:08",
       "news": {

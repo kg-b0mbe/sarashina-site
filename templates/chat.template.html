@@ -174,6 +174,7 @@ details.group details.past:last-child { border-bottom: 0; }
     if (ep.news.kind === 'paper') return '論文のはなし';
     if (ep.news.kind === 'season') return '季節のはなし';
     if (ep.news.kind === 'mail') return 'お便りコーナー';
+    if (ep.news.kind === 'advent') return 'アドベントカレンダー';
     return ep.news.kind === 'ai' ? 'AIのはなし' : ep.news.lang === 'en' ? '海外のよもやま' : 'よもやま';
   }
   function paperLink(ep) {
@@ -229,7 +230,7 @@ details.group details.past:last-child { border-bottom: 0; }
     return '<details class="past"><summary><span class="when">' + esc(ep.at) + '</span><span class="t"><span class="tag">' + tagOf(ep) + '</span>' + esc(titleOf(ep)) + '</span>' + origOf(ep) +
       (canVoice(ep) ? '<button class="listen-past" data-i="' + i + '">声で聴く</button>' : '') + '</summary>' +
       '<div class="talk">' + ep.lines.map(function (l) { return lineHtml(l, false); }).join('') + '</div>' +
-      '<div class="links">' + (ep.news.kind === 'mail' ? '' : '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : '元の記事') + '</a>') + paperLink(ep) + madeOf(ep) + '</div></details>';
+      '<div class="links">' + (ep.news.kind === 'mail' ? '' : '<a href="' + esc(ep.news.link) + '" target="_blank" rel="noopener">' + (ep.news.kind === 'paper' ? '論文' : ep.news.kind === 'advent' ? '記事を読む' : '元の記事') + '</a>') + paperLink(ep) + madeOf(ep) + '</div></details>';
   }
   // 今週の分はそのまま並べ、先週・先々週・それより前（月ごと）は、まとめカードにする
   function atOf(ep) {

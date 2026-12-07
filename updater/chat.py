@@ -20,6 +20,7 @@ import difflib
 import random
 import unicodedata
 import hashlib
+import html
 import json
 import re
 import subprocess
@@ -116,10 +117,50 @@ PROGRAM = {
 CHAT_PAGE = "https://kg-b0mbe.github.io/sarashina-site/chat.html"
 
 
-def lineup(hour):
-    """いまの時刻にいちばん近い（その時刻以前の）枠の並びを返す。"""
+def lineup(hour, month=None):
+    """いまの時刻にいちばん近い（その時刻以前の）枠の並びを返す。12月の10時と20時は、アドベントカレンダーの記事を先に探す。"""
     slots = [h for h in sorted(PROGRAM) if h <= hour] or [max(PROGRAM)]
-    return PROGRAM[slots[-1]]
+    order = PROGRAM[slots[-1]]
+    if month == 12 and hour in ADVENT_HOURS:
+        order = ["advent"] + [k for k in order if k != "advent"]
+    return order
+
+
+# ---- アドベントカレンダー（Qiita）の記事を紹介する回 ----
+# 記事の本文は手元（Mac mini と Spark のGLM・手元のSarashina）だけで読む。APIには送らない（他の人の著作物のため）。
+ADVENT_FEED = os.environ.get("CHAT_ADVENT_FEED", "https://qiita.com/advent-calendar/2026/sarashina/feed")
+ADVENT_SKIP = [w for w in os.environ.get("CHAT_ADVENT_SKIP", "kg_b0mbe").split(",") if w]  # 自分の記事は紹介しない
+ADVENT_HOURS = (10, 20)
+
+
+def article_text(url):
+    """記事のページから本文らしいところを取り出す（手元のGLMに渡すだけ。公開はしない）。"""
+    try:
+        page = u.http_get(url, timeout=30)
+    except Exception as e:
+        print("記事を読めません:", url, e)
+        return ""
+    page = re.sub(r"(?is)<(script|style|nav|header|footer|aside)\b.*?</\1>", " ", page)
+    m = re.search(r"(?is)<article\b.*?</article>", page) or re.search(r"(?is)<main\b.*?</main>", page)
+    body = m.group(0) if m else page
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    return re.sub(r"\s+", " ", text).strip()[:4000]
+
+
+def pick_advent(seen):
+    items = sorted(u.rss_items(ADVENT_FEED), key=lambda it: it.get("date") or "", reverse=True)
+    for it in items:
+        link = it["link"]
+        key = hashlib.sha1(("advent:" + link).encode("utf-8")).hexdigest()[:12]
+        if key in seen or any(w in link for w in ADVENT_SKIP):
+            continue
+        body = article_text(link)
+        if len(body) < 300:
+            continue
+        day = int(it["date"][8:10]) if it.get("date") and it["date"][:7].endswith("-12") else None
+        return {"kind": "advent", "title": clean_title(it["title"]), "lang": "ja", "link": link, "key": key,
+                "date": it.get("date"), "day": day, "body": body}
+    return None
 
 
 AI_WORDS = re.compile(r"\b(AI|LLMs?|GPT|Claude|Gemini|Llama|Qwen|DeepSeek|Mistral|GLM|Gemma|open[- ]weights?|inference|transformer|model)\b", re.I)
@@ -264,7 +305,7 @@ def pick_light(state, seen, recent=()):
 def pick(state, seen, order, recent=()):
     for shelf in order:
         news = (pick_paper(state) if shelf == "paper" else pick_light(state, seen, recent) if shelf == "light"
-                else pick_headline(seen, shelf, recent))
+                else pick_advent(seen) if shelf == "advent" else pick_headline(seen, shelf, recent))
         if news:
             return news
     return None
@@ -455,6 +496,9 @@ def ask_glm(cfg, system, user, schema, max_tokens=6000):
 
 
 def material(news):
+    if news["kind"] == "advent":
+        return (f"Qiitaの「Sarashina Advent Calendar 2026」{str(news['day']) + '日目' if news.get('day') else ''}の記事"
+                f"「{news['title']}」の本文（抜粋）：\n{news['body']}")
     if news["kind"] == "mail":
         if news.get("letter"):
             l = news["letter"]
@@ -500,7 +544,12 @@ def outline(gcfg, news, prev):
         "beats": {"type": "array", "minItems": 10, "maxItems": 16, "items": {
             "type": "object", "additionalProperties": False, "required": ["who", "point"],
             "properties": {"who": {"type": "string", "enum": SPEAKERS}, "point": {"type": "string"}}}}}}
-    if news["kind"] == "mail" and news.get("letter"):
+    if news["kind"] == "advent":
+        corner = ("今日は「アドベントカレンダー紹介」。QiitaのSarashinaアドベントカレンダーに載った記事を1本紹介する。"
+                  "記事で何を試したのか、どこが面白いか・役に立ちそうかを、本文に書いてあることだけで話す（書いていないことは足さない）。"
+                  "書いた人の名前やアカウント名は出さず、「" + (f"{news['day']}日目" if news.get("day") else "今日") + "の記事」と呼ぶ。"
+                  "最後に「くわしくは記事を読んでね」と軽くすすめる。")
+    elif news["kind"] == "mail" and news.get("letter"):
         corner = ("今日は「お便りコーナー」。さらが「お便りが届きました」と言い、ラジオネーム（なければ「ラジオネームなしの方」）と"
                   "お便りの本文を、言葉を変えずにそのまま読む（長ければ2行に分けてよい）。そのあと二人で、質問ならきちんと答え、"
                   "感想ならお礼と共感を返す。わからないことは「わからない」と正直に言い、作り話で答えない。"
@@ -705,6 +754,8 @@ def write_with_glm(cfg, gcfg, ccfg, news, last_lines, local_ok=True):
     prev = "\n".join(f"{l['who']}：{l['text']}" for l in last_lines) or "（これが最初の会話です）"
     head_of = lambda plan: plan.get("headline_ja") or news["title"]  # noqa: E731
     order = ["cloud", "local"] if news["kind"] in CLOUD_FIRST else ["local", "cloud"]
+    if news["kind"] == "advent":
+        order = ["local"]  # 他の人の記事の本文を材料にするので、APIは使わず手元だけで書く
     order = [w for w in order if (w == "cloud" and ccfg) or (w == "local" and local_ok)]
 
     def by_cloud(plan):
@@ -767,7 +818,7 @@ def mail_news(state, gcfg, doc, now, recent):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--slot", choices=["paper", "ai", "local", "season", "light", "mail"],
+    ap.add_argument("--slot", choices=["paper", "ai", "local", "season", "light", "mail", "advent"],
                     help="番組表を無視して、この話題から探す（試すとき用）")
     args = ap.parse_args()
     cfg = u.load_env()
@@ -792,7 +843,7 @@ def main():
         state = u.load_state(cfg)
         seen = set(state.get("chat_keys", []))
         order = [args.slot] + [k for k in ("ai", "local", "light") if k != args.slot] if args.slot \
-            else lineup(dt.datetime.now(u.JST).hour)
+            else lineup(dt.datetime.now(u.JST).hour, dt.datetime.now(u.JST).month)
         now0 = dt.datetime.now(u.JST)
         recent_eps = [e for e in doc["episodes"]
                       if (now0 - dt.datetime.strptime(e["at"], "%Y-%m-%d %H:%M").replace(tzinfo=now0.tzinfo)).days < 3]

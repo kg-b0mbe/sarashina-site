@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261207-1908",
+      "at": "2026-12-07 19:08",
+      "news": {
+        "title": "Suicaペンギン、卒業前に14駅巡回 JR東日本が感謝イベント",
+        "title_ja": "Suicaペンギン、卒業前に14駅巡回へ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRT3FTLURTaGpFNVA5d1ZrU3p2YWZMYkNKZEgwblBYckY3ZEJzMkV1ZG9WVGwtRjRqRDJoTXo3cnpyazd2WFBBUmtaWkV3SnVEQkJfQXRyWktkUUhCMUl3Q3NrYjFBMmRtQzRLYw?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜7時の茶話の時間だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは〜! ねえしな、いいニュース見つけたよ!"
+        },
+        {
+          "who": "さら",
+          "text": "Suicaペンギンが卒業前に感謝イベントするんだって!"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、見出しで見たよ。卒業前に14駅を巡回するらしいね。"
+        },
+        {
+          "who": "さら",
+          "text": "14駅！ペンギンが駅を巡回する姿、想像しただけでわくわくする！"
+        },
+        {
+          "who": "さら",
+          "text": "ちょこちょこ歩くペンギン、絶対かわいいよね〜!"
+        },
+        {
+          "who": "しな",
+          "text": "うんうん、各地のファンも喜ぶねきっと"
+        },
+        {
+          "who": "さら",
+          "text": "うちにもペンギンのグッズがあるんだ〜、見る？"
+        },
+        {
+          "who": "さら",
+          "text": "キーホルダーとか、つい集めちゃって。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、それでそれで？"
+        },
+        {
+          "who": "さら",
+          "text": "うん、卒業前にお礼を伝えに回るんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、お礼を言う機会って大事だよね。"
+        },
+        {
+          "who": "さら",
+          "text": "そうそう、前に近所のお店の人にお礼言ったらさ、 すごく喜ばれて。私まで嬉しくなっちゃたんだ〜"
+        },
+        {
+          "who": "さら",
+          "text": "あ、それでね、また行きたくなったりして。 キーホルダー、集めちゃうの気持ちわかる？"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1908/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1807",
       "at": "2026-12-07 18:07",
       "news": {

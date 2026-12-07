@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261207-1707",
+      "at": "2026-12-07 17:07",
+      "news": {
+        "title": "代々木公園の“高額イルミネーション”がガラガラと波紋…無料イベント開催直前と運営が語った“誤算と対策”",
+        "title_ja": "代々木公園の高額イルミ、波紋に",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yVWpCV29CVDY2a3pHX2tQa2ItMlVYNkZ3TGtiUmpzeHBlb240Ml9DMG9UbXdXbVphOXhqSXoweGlwX2gtNFk2Zk1HcDlra1pRM3dqakc5OVZWWFdCTld3eUF4VUlsd1gyRDE3alg0OEpuTDI5T05NQ0JucGdpcnM?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午後5時、茶話の時間よ。しなです。"
+        },
+        {
+          "who": "さら",
+          "text": "さらだよ！あのさ、見出し見つけたんだけど、代々木公園のイルミ気になるよね！"
+        },
+        {
+          "who": "さら",
+          "text": "代々木公園の高額イルミネーションって、なんだか気になる！"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、代々木公園のイルミね。波紋呼んでるみたいだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "高額って、いったいいくらくらいするんだろう？あ、気になるよね！"
+        },
+        {
+          "who": "しな",
+          "text": "金額までは書いてなくて、わからいないや。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜。無料イベントの直前だったんだね、それが驚き！"
+        },
+        {
+          "who": "しな",
+          "text": "うん、運営が誤算と対策を語ったって見出しにあったよ。"
+        },
+        {
+          "who": "さら",
+          "text": "きらきらの光のイベントウワ、見てみたいなあ。もうわくわくする！"
+        },
+        {
+          "who": "しな",
+          "text": "夜の公園、雰囲気良さそうだよね。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、うちの近所の灯りもきれいだったなあ、昔。"
+        },
+        {
+          "who": "しな",
+          "text": "懐かしいねえ。えっと、イルミの話に戻すけど。"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、対策がんばってる運営さん、応援したいな！"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、今度、見に行こうよ。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1707/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1608",
       "at": "2026-12-07 16:08",
       "news": {

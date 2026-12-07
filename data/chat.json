@@ -6,6 +6,98 @@
   },
   "episodes": [
     {
+      "id": "20261208-0807",
+      "at": "2026-12-08 08:07",
+      "news": {
+        "title": "ハーバードAI研究発表でビットコイン急落",
+        "title_ja": "ハーバードAI研究発表でビットコイン急落",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sSU9jWmhTTlktcUJvdGFEYXhwNkUyS1RHV0tELU5fYTJqbTZfVHo5OGdRa1RBaHloVkljUThGZ1daSVVZX2V2SGs1dVBqbDFsQnZVOV9tUlZYWmZsQ3ZzLUxCQ2N3RXhpUTAteE1TUFdIOXVwTWFXS2RJOU80dw?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、朝の茶話へようこそ"
+        },
+        {
+          "who": "さら",
+          "text": "ハーバードのAI研究発表でビットコインが急落したらしいね"
+        },
+        {
+          "who": "しな",
+          "text": "AIの研究が市場にまで影響するなんて驚きだね"
+        },
+        {
+          "who": "さら",
+          "text": "AIの発言だけで価格が変わるの？"
+        },
+        {
+          "who": "しな",
+          "text": "発表の内容次第で投資家の反応は変わるんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "たとえば天気で気分が左右されるみたいなものかな"
+        },
+        {
+          "who": "しな",
+          "text": "それと同じ感覚だね、天気も市場も変わりやすい"
+        },
+        {
+          "who": "さら",
+          "text": "急落した後はどんな動きになるんだろう？"
+        },
+        {
+          "who": "しな",
+          "text": "正直、まだわからないことが多いんだ"
+        },
+        {
+          "who": "さら",
+          "text": "AIと人間の関わりがどんどん身近になってきたと感じるね"
+        },
+        {
+          "who": "しな",
+          "text": "技術と暮らしの距離が縮まっているのを実感するよ"
+        },
+        {
+          "who": "さら",
+          "text": "若い力が新しい未来を切り開くのが楽しみだね"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、よい一日を過ごしてね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0807/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261208-0708",
       "at": "2026-12-08 07:08",
       "news": {

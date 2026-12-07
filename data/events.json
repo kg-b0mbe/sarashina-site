@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-21",
+  "updated_at": "2026-12-08",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -424,6 +424,72 @@
         "https://claude.com/de/changelog/claude-fable-5-1-and-mythos-5-1",
         "https://gori.me/it/169523"
       ]
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "date": "2026-10-08",
+      "company": "anthropic",
+      "title": "Anthropic、「Claude Haiku 5.5」を発表",
+      "summary": "Anthropicが1年ぶりに小型AIモデル「Claude Haiku 5.5」を発表、最速・最安を更新したと窓の杜が伝えている。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82VEVlTzMzcVJ3ekFKcUkzTUZVakZsNE9oMndHeXJCd2tMc1pMOHVqclpyMTVXLThlOWRORmphY01uWXF6QVg5bGlyRUhrcnZ2ZEJadGNjZEFkZGJIQ0ZDUUxVNFpDSTNU?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gemini-4",
+      "date": "2026-12-05",
+      "company": "google",
+      "title": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表",
+      "summary": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表した記事。初回応答速度が平均0.39秒と高速であることが特徴。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "deepseek-v4-1",
+      "date": "2026-09-10",
+      "company": "deepseek",
+      "title": "DeepSeek-V4.1-Flash無償公開",
+      "summary": "DeepSeekシリーズの新モデル「DeepSeek-V4.1-Flash」が無償公開され、AIコミュニティでDeepSeekショック再びと話題になっている。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nVlZ2U05GWTY3bXRPVTZTMmxZUFFxVVJIcXFmOTRDUTQ2RERUenRhNlBDV3VvRXFCaFRQVVZxQS14QVBNbmpvc1NkcEhlUFVHNjUtdHVpOTI5aktyd0JzYUJUNA?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen4",
+      "date": "2026-12-04",
+      "company": "alibaba",
+      "title": "アリババQwen4-35B-A3Bオープンソース化",
+      "summary": "アリババがQwen4-35B-A3Bをオープンソース化、推論ごとに30億パラメータのみ活性化し、一部能力は1000億モデルに匹敵する能力を持つと発表",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydkpTNzVRbVpCd0ZJYXVfT3ZGbFZLVHRZMGxBNTVFelprempDQ182czRENGQ3SVdrTnAybVB5SGZtOElMdTR2cGdSWHRZc0dTeGVGWkxyWHNFa1F0VVhiN3VBSGctQWRTdVpfRHZpMkJqQzJ3?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "kimi-k3-1",
+      "date": "2026-10-23",
+      "company": "moonshot",
+      "title": "Moonshot AI「Kimi K3.1」リーク",
+      "summary": "Moonshot AIの新3Dコード生成AIモデル「Kimi K3.1」がリーク、その能力に注目が集まる",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VWjlkUXBESnFfbnN2Z0xYREI4TjVYMjFIZVNUWUl2aVM0TlZZMk1JZ0ROM3JvcEFVdlE0ME5nQlFnVXl1NE1VSHlQN1BlUnB0SHJZcjZpTUktbjF5NFAwNzI5SldpOTR5UFBzZFRvOFlCRGF6?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "glm-5-4",
+      "date": "2026-12-03",
+      "company": "zhipu",
+      "title": "OrcaRouter、Z.ai「GLM-5.4」API提供開始",
+      "summary": "OrcaRouterとZ.aiが最新フラッグシップモデル「GLM-5.4」のAPI提供を開始",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbWZtOU0tc3lFMzNsLV9ydVhkTDBwd0d4eVVObHRPcHBOODZjTHhZQmhNcXF1UHM0OVNwTnBQRHlPQnJTdlFqdEdQa1NtajVscGJ2RUZpSXBnbDJSdkhoM0ZWRXpxV1J4NkE?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ]
 }

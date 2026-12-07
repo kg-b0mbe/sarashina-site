@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261207-2008",
+      "at": "2026-12-07 20:08",
+      "news": {
+        "title": "AI Hay、Gentree主導の資金調達ラウンドを発表 累計調達額は2,600万ドル超に",
+        "title_ja": "AI Hayが資金調達、累計2600万ドル超",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFhET0NQQmJFUmFKalNfdmVUUDB6V2xiZWtObkxkOG5yMVE1UVZSUmdGaHhNazR1VkxnYWRQanRpQlhSOEhvcVNFdk4wOHZNRm9fMGY4MkNJYUNZSTNHcDE2cDJHTzhJbERWdDVwY1JhSVltSEFyWTRONF9KdFp2NGxUYUJ3UkFkWFhsdXF3?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜8時の茶話の時間です"
+        },
+        {
+          "who": "さら",
+          "text": "こんばんは〜！今日もゆるく始めましょ"
+        },
+        {
+          "who": "さら",
+          "text": "あのね、ベトナムのAI Hayって会社が資金調達したんだって"
+        },
+        {
+          "who": "しな",
+          "text": "うん、Gentreeが主導したラウンドで"
+        },
+        {
+          "who": "しな",
+          "text": "累計2,600万ドル超えたみたいだよ"
+        },
+        {
+          "who": "さら",
+          "text": "2,600万ドル！？すごすぎない？"
+        },
+        {
+          "who": "しな",
+          "text": "AI Hayは検索とか学習支援の会社なんだ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "その資金でサービスを強化していくんだって"
+        },
+        {
+          "who": "さら",
+          "text": "いいなあ、資金調達って喜ばれるんだろうね、うん"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう、私この前お礼言ったんだけど、すごく喜ばれてさ"
+        },
+        {
+          "who": "さら",
+          "text": "ちょっとしたお礼なのに、向こうも嬉しそうだったから、嬉しくなったよ"
+        },
+        {
+          "who": "しな",
+          "text": "うん、感謝って嬉しいよね、相手も嬉しそうだし"
+        },
+        {
+          "who": "さら",
+          "text": "また会いたいな、あの人たち。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-2008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1908",
       "at": "2026-12-07 19:08",
       "news": {

@@ -6,6 +6,92 @@
   },
   "episodes": [
     {
+      "id": "20261207-1807",
+      "at": "2026-12-07 18:07",
+      "news": {
+        "title": "ロックアウト中のメジャーリーグ選手会に対し「声を上げることは、国やリーグを問わず尊重されるべきです」",
+        "title_ja": "ロックアウト中の選手会に「声上げ尊重されるべき",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nUVJjX2pJVGxNZjBmNHNQLVBsbFlfWjhfbDBvenZlcjRXSDNDTkxRTFVBc2o5U2dUV01mc2s3RWZ2U09BaW9rNWk3S1NfaUQtOHQ0cDhEZDRRaWx6RW1uUC1mYmFzQkJxVkhCTlBicDhtXzJhc1NWMXVLOA?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "あ、夜6時の茶話、始めましょうか"
+        },
+        {
+          "who": "さら",
+          "text": "うん、きたきた！今日もよろしくね"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、見出し見つけたんだ。ロックアウト中のメジャーリーグ選手会について"
+        },
+        {
+          "who": "さら",
+          "text": "それでそれで？どんな内容なの？?"
+        },
+        {
+          "who": "さら",
+          "text": "あ、ロックアウト中のメジャーリーグ選手会の話、声を上げることの重要性、さらって思っちゃうよね"
+        },
+        {
+          "who": "さら",
+          "text": "うん、見出しに「尊重されるべき」ってあった"
+        },
+        {
+          "who": "しな",
+          "text": "ああ、選手会への応援だね。今、ロックアウト中なんだ"
+        },
+        {
+          "who": "しな",
+          "text": "選手の声、大事だよね"
+        },
+        {
+          "who": "さら",
+          "text": "ロックアウトってなんだ？"
+        },
+        {
+          "who": "しな",
+          "text": "うん、労使の話し合いが決裂した状態だよ"
+        },
+        {
+          "who": "しな",
+          "text": "決裂した状態のことかな"
+        },
+        {
+          "who": "さら",
+          "text": "うん、大事だよね、声を上げること！"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1807/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1707",
       "at": "2026-12-07 17:07",
       "news": {

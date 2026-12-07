@@ -6,6 +6,103 @@
   },
   "episodes": [
     {
+      "id": "20261207-1107",
+      "at": "2026-12-07 11:07",
+      "news": {
+        "title": "アマゾンがオープンウェイトAIモデル「エルゴ」を公開、中国勢の牙城に挑む",
+        "title_ja": "アマゾンがオープンウェイトAI「エルゴ」公開",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aOVdEMng1NzRXVEIzd0FrengyYVB0anF5R0RCeXAwZVRnRFR3Y0E2TkVTZC04dWNMaXhTSEItQXFJbmNVdy0zanZfVWV6dUJkejJZbDQwdGZialhpYUlpMndFVUJUNHZVeldnTzlqQWUxXzNYMnB0RkszRDNoMUU?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "午前11時、茶話の時間だね。"
+        },
+        {
+          "who": "さら",
+          "text": "アマゾンがAIモデル『エルゴ』を公開したんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "オープンウェイトって、誰でも使える形のモデルのことだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "無料で試せるのかな？素朴な疑問だけど。"
+        },
+        {
+          "who": "しな",
+          "text": "条件次第で、詳細は公式情報を確認しないとね。"
+        },
+        {
+          "who": "さら",
+          "text": "中国勢の牙城に挑むって、すごい挑戦だね。"
+        },
+        {
+          "who": "しな",
+          "text": "実際、この分野は中国勢がかなり強いんだよね。"
+        },
+        {
+          "who": "さら",
+          "text": "最近、AI公開の話題が続くなあと感じるよ。"
+        },
+        {
+          "who": "しな",
+          "text": "そういえば、公開を遅らせるって噂もあったよね。"
+        },
+        {
+          "who": "さら",
+          "text": "冬の楽しみといえば、やっぱり鍋が最高だよね。"
+        },
+        {
+          "who": "しな",
+          "text": "こたつで鍋、これが理想の組み合わせだね。"
+        },
+        {
+          "who": "さら",
+          "text": "エルゴが競争をどう変えるか、気になるね。"
+        },
+        {
+          "who": "しな",
+          "text": "今後の動きをゆっくり見守りたいな。"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、身近な話題も募集してるからよろしくね。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1107/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1007",
       "at": "2026-12-07 10:07",
       "news": {

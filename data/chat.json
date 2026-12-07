@@ -6,6 +6,102 @@
   },
   "episodes": [
     {
+      "id": "20261207-1308",
+      "at": "2026-12-07 13:08",
+      "news": {
+        "title": "アマゾンの新AIモデル「Ergo」が注目を集める3つの理由",
+        "title_ja": "アマゾンの新AIモデル「Ergo」が注目される理由",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHhScWd2NjloMmJwUTN4SWo0eDBub1BVOUZnVzJBbjJuMTZnZWxZWVFBcjU5TlpSazE1dklhZkI2TDV5Ry1nZFBQNGZKd2JQTDFBZF9mS3RRVm5iZExMeDVFVW5fSU1SSDRaLXdiUUZGNmt3TDNsQzBZRWRnTjVKY1k3ejlTTXdDTWswU3NSUGY1SUJyMlNkaUR1LVRCQnM2Qnc?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "1時の茶話の時間だよ〜、さら。お昼ごはん、ちゃんと食べた？"
+        },
+        {
+          "who": "さら",
+          "text": "うん、食べたよ！ へえ、お腹いっっぱいでちょっと眠いけど、がんばろっと！"
+        },
+        {
+          "who": "しな",
+          "text": "じゃあ、今日の話題いこか、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "ねえしな、アマゾンが新しいAIモデル出したらしいよ！ 「Ergo」って名前らしい！"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、Ergoか。なんか注目を集めてるらしいね、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "そうそう！ 注目の理由、3つあるんだって。気になる〜、しな。"
+        },
+        {
+          "who": "しな",
+          "text": "1つ目は性能の高さらしいよ、さら。"
+        },
+        {
+          "who": "さら",
+          "text": "性能が高いのか〜。それでそれで？ 2つ目は？ しな。"
+        },
+        {
+          "who": "しな",
+          "text": "2つ目は使いやすさ"
+        },
+        {
+          "who": "さら",
+          "text": "使いやすいんだ！ あ、なんか想像しちゃった。こたつでぬくぬくしながらAIとおしゃべりしてる私、みたいな。"
+        },
+        {
+          "who": "さら",
+          "text": "はは、それこたつでスマホ落としそう。さて、3つ目ね。"
+        },
+        {
+          "who": "しな",
+          "text": "3つ目はなんだろう？ 楽しみ〜、しな！"
+        },
+        {
+          "who": "さら",
+          "text": "あ、ごめんごめん。3つ目も気になる！ なに？"
+        },
+        {
+          "who": "しな",
+          "text": "3つ目は公開の形らしいよ。"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-1308/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-1207",
       "at": "2026-12-07 12:07",
       "news": {

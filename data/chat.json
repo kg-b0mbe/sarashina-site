@@ -6,6 +6,61 @@
   },
   "episodes": [
     {
+      "id": "20261208-0307",
+      "at": "2026-12-08 03:07",
+      "news": {
+        "title": "海遊館でラッコグッズ24種類を販売 9年ぶりの展示再開に合わせ",
+        "title_ja": "ラッコグッズ販売開始",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdzlFSE5wZExmeERhcF9YVnV0elV5b1lHRmJIblJpWVpFRWg5cHd0WkN3d0dtUkxJTXRIV01tMjBSTGk5M0UwcXBENWxzX2Ezck43MlVzMWhvQTJHQ0Y4ek1MUHM1VTQ?oc=5"
+      },
+      "lines": [
+        {
+          "who": "さら",
+          "text": "海遊館でラッコグッズ24種類販売開始って、聞いた？"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、ラッコの展示再開に合わせてるんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、私もそれ聞いてワクワク！ どんなグッズがあるか気になるね。"
+        },
+        {
+          "who": "しな",
+          "text": "ラッコ好きの友達も喜ぶかも。次はどんなグッズがあるか話そうよ。"
+        },
+        {
+          "who": "さら",
+          "text": "いいね、それ！ ラッコグッズで癒されながら、またAIアイデア出そう。"
+        },
+        {
+          "who": "さら",
+          "text": "（次の話題にスムーズにつながるように、ラッコグッズや展示再開の話題をもう少し広げてもいいね！）"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0307/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261208-0207",
       "at": "2026-12-08 02:07",
       "news": {

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-08",
   "note": "downloads は直近30日、downloads_all_time は累計（Hugging Face API）。",
   "repos": {
     "sbintuitions/DuplexCascade": {
@@ -8,33 +8,33 @@
       "likes": 4
     },
     "sbintuitions/diafill-llm-jp-3.1-13b-instruct4": {
-      "downloads": 95,
-      "downloads_all_time": 636,
+      "downloads": 102,
+      "downloads_all_time": 644,
       "likes": 6
     },
     "sbintuitions/diafill-sarashina2.2-3b-instruct": {
-      "downloads": 92,
-      "downloads_all_time": 5413,
+      "downloads": 97,
+      "downloads_all_time": 5419,
       "likes": 4
     },
     "sbintuitions/hikari-medium": {
-      "downloads": 183,
-      "downloads_all_time": 521,
+      "downloads": 184,
+      "downloads_all_time": 526,
       "likes": 2
     },
     "sbintuitions/ja-typo-detector-modernbert-ja-base-130m": {
-      "downloads": 52,
-      "downloads_all_time": 52,
+      "downloads": 53,
+      "downloads_all_time": 53,
       "likes": 0
     },
     "sbintuitions/ja-typo-detector-modernbert-ja-base-30m": {
-      "downloads": 54,
-      "downloads_all_time": 54,
+      "downloads": 55,
+      "downloads_all_time": 55,
       "likes": 0
     },
     "sbintuitions/ja-typo-detector-modernbert-ja-base-310m": {
-      "downloads": 78,
-      "downloads_all_time": 78,
+      "downloads": 81,
+      "downloads_all_time": 81,
       "likes": 2
     },
     "sbintuitions/ja-typo-detector-modernbert-ja-base-70m": {
@@ -43,153 +43,153 @@
       "likes": 0
     },
     "sbintuitions/kana-whisper": {
-      "downloads": 34727,
-      "downloads_all_time": 173458,
+      "downloads": 34816,
+      "downloads_all_time": 175373,
       "likes": 22
     },
     "sbintuitions/modernbert-ja-130m": {
-      "downloads": 17099,
-      "downloads_all_time": 509249,
+      "downloads": 17571,
+      "downloads_all_time": 509876,
       "likes": 51
     },
     "sbintuitions/modernbert-ja-30m": {
-      "downloads": 2970,
-      "downloads_all_time": 251951,
+      "downloads": 2962,
+      "downloads_all_time": 252080,
       "likes": 9
     },
     "sbintuitions/modernbert-ja-310m": {
-      "downloads": 35047,
-      "downloads_all_time": 378319,
+      "downloads": 35036,
+      "downloads_all_time": 378903,
       "likes": 33
     },
     "sbintuitions/modernbert-ja-70m": {
-      "downloads": 2194,
-      "downloads_all_time": 449531,
+      "downloads": 2228,
+      "downloads_all_time": 449574,
       "likes": 9
     },
     "sbintuitions/nest-ja-0.1b": {
-      "downloads": 163,
-      "downloads_all_time": 2349,
+      "downloads": 167,
+      "downloads_all_time": 2354,
       "likes": 7
     },
     "sbintuitions/nest-ja-0.6b": {
-      "downloads": 315,
-      "downloads_all_time": 1742,
+      "downloads": 333,
+      "downloads_all_time": 1765,
       "likes": 11
     },
     "sbintuitions/sarashina-embedding-v1-1b": {
-      "downloads": 715,
-      "downloads_all_time": 550419,
+      "downloads": 741,
+      "downloads_all_time": 550449,
       "likes": 38
     },
     "sbintuitions/sarashina-embedding-v2-1b": {
-      "downloads": 1631,
-      "downloads_all_time": 83962,
+      "downloads": 1827,
+      "downloads_all_time": 84171,
       "likes": 28
     },
     "sbintuitions/sarashina1-13b": {
-      "downloads": 481,
-      "downloads_all_time": 15069,
+      "downloads": 488,
+      "downloads_all_time": 15090,
       "likes": 1
     },
     "sbintuitions/sarashina1-65b": {
-      "downloads": 105,
-      "downloads_all_time": 15052,
+      "downloads": 110,
+      "downloads_all_time": 15058,
       "likes": 6
     },
     "sbintuitions/sarashina1-7b": {
-      "downloads": 118,
-      "downloads_all_time": 15025,
+      "downloads": 123,
+      "downloads_all_time": 15032,
       "likes": 1
     },
     "sbintuitions/sarashina2-13b": {
-      "downloads": 1579,
-      "downloads_all_time": 31292,
+      "downloads": 1599,
+      "downloads_all_time": 31328,
       "likes": 19
     },
     "sbintuitions/sarashina2-70b": {
-      "downloads": 140,
-      "downloads_all_time": 23185,
+      "downloads": 143,
+      "downloads_all_time": 23189,
       "likes": 17
     },
     "sbintuitions/sarashina2-7b": {
-      "downloads": 1831,
-      "downloads_all_time": 58376,
+      "downloads": 1853,
+      "downloads_all_time": 58421,
       "likes": 29
     },
     "sbintuitions/sarashina2-8x70b": {
-      "downloads": 120,
-      "downloads_all_time": 1223,
+      "downloads": 125,
+      "downloads_all_time": 1228,
       "likes": 34
     },
     "sbintuitions/sarashina2-vision-14b": {
-      "downloads": 124,
-      "downloads_all_time": 8521,
+      "downloads": 129,
+      "downloads_all_time": 8528,
       "likes": 13
     },
     "sbintuitions/sarashina2-vision-8b": {
-      "downloads": 172,
-      "downloads_all_time": 19137,
+      "downloads": 179,
+      "downloads_all_time": 19145,
       "likes": 13
     },
     "sbintuitions/sarashina2.1-1b": {
-      "downloads": 100,
-      "downloads_all_time": 5662,
+      "downloads": 99,
+      "downloads_all_time": 5666,
       "likes": 21
     },
     "sbintuitions/sarashina2.2-0.5b": {
-      "downloads": 1462,
-      "downloads_all_time": 83984,
+      "downloads": 1470,
+      "downloads_all_time": 84018,
       "likes": 17
     },
     "sbintuitions/sarashina2.2-0.5b-instruct-v0.1": {
-      "downloads": 2318,
-      "downloads_all_time": 337704,
+      "downloads": 2176,
+      "downloads_all_time": 337758,
       "likes": 16
     },
     "sbintuitions/sarashina2.2-1b": {
-      "downloads": 1004,
-      "downloads_all_time": 22672,
+      "downloads": 1006,
+      "downloads_all_time": 22715,
       "likes": 14
     },
     "sbintuitions/sarashina2.2-1b-instruct-v0.1": {
-      "downloads": 2610,
-      "downloads_all_time": 44010,
+      "downloads": 2659,
+      "downloads_all_time": 44126,
       "likes": 17
     },
     "sbintuitions/sarashina2.2-3b": {
-      "downloads": 1867,
-      "downloads_all_time": 28130,
+      "downloads": 1897,
+      "downloads_all_time": 28182,
       "likes": 22
     },
     "sbintuitions/sarashina2.2-3b-instruct-v0.1": {
-      "downloads": 11959,
-      "downloads_all_time": 189001,
-      "likes": 39
+      "downloads": 12568,
+      "downloads_all_time": 189735,
+      "likes": 40
     },
     "sbintuitions/sarashina2.2-ocr": {
-      "downloads": 1614,
-      "downloads_all_time": 11841,
+      "downloads": 1635,
+      "downloads_all_time": 11892,
       "likes": 34
     },
     "sbintuitions/sarashina2.2-tts": {
-      "downloads": 1051,
-      "downloads_all_time": 85406,
+      "downloads": 1012,
+      "downloads_all_time": 85444,
       "likes": 76
     },
     "sbintuitions/sarashina2.2-vision-3b": {
       "downloads": 1452,
       "downloads_all_time": 23118,
-      "likes": 20
+      "likes": 21
     },
     "sbintuitions/tiny-lm": {
-      "downloads": 8122,
-      "downloads_all_time": 196072,
+      "downloads": 8199,
+      "downloads_all_time": 196396,
       "likes": 2
     },
     "sbintuitions/tiny-lm-chat": {
-      "downloads": 1762,
-      "downloads_all_time": 63251,
+      "downloads": 1841,
+      "downloads_all_time": 63374,
       "likes": 2
     }
   },
@@ -197,36 +197,36 @@
     "sbintuitions": {
       "label": "SB Intuitions（Sarashina）",
       "models": 38,
-      "downloads": 135443,
-      "downloads_all_time": 3685502,
-      "likes": 639,
+      "downloads": 137053,
+      "downloads_all_time": 3690803,
+      "likes": 641,
       "top": {
         "downloads": [
           {
             "id": "sbintuitions/modernbert-ja-310m",
-            "value": 35047
+            "value": 35036
           },
           {
             "id": "sbintuitions/kana-whisper",
-            "value": 34727
+            "value": 34816
           },
           {
             "id": "sbintuitions/modernbert-ja-130m",
-            "value": 17099
+            "value": 17571
           }
         ],
         "downloads_all_time": [
           {
             "id": "sbintuitions/sarashina-embedding-v1-1b",
-            "value": 550419
+            "value": 550449
           },
           {
             "id": "sbintuitions/modernbert-ja-130m",
-            "value": 509249
+            "value": 509876
           },
           {
             "id": "sbintuitions/modernbert-ja-70m",
-            "value": 449531
+            "value": 449574
           }
         ],
         "likes": [
@@ -240,7 +240,7 @@
           },
           {
             "id": "sbintuitions/sarashina2.2-3b-instruct-v0.1",
-            "value": 39
+            "value": 40
           }
         ]
       }
@@ -248,36 +248,36 @@
     "llm-jp": {
       "label": "LLM-jp（国立情報学研究所）",
       "models": 280,
-      "downloads": 760844,
-      "downloads_all_time": 7096228,
+      "downloads": 769228,
+      "downloads_all_time": 7124109,
       "likes": 888,
       "top": {
         "downloads": [
           {
             "id": "llm-jp/llm-jp-4-33b-thinking-gguf",
-            "value": 296074
+            "value": 298112
           },
           {
             "id": "llm-jp/llm-jp-4.1-8b-thinking",
-            "value": 140292
+            "value": 134486
           },
           {
             "id": "llm-jp/llm-jp-4-8b-instruct",
-            "value": 92591
+            "value": 92492
           }
         ],
         "downloads_all_time": [
           {
             "id": "llm-jp/llm-jp-3-3.7b-instruct",
-            "value": 2363519
+            "value": 2363571
           },
           {
             "id": "llm-jp/llm-jp-4-33b-thinking-gguf",
-            "value": 948097
+            "value": 958884
           },
           {
             "id": "llm-jp/llm-jp-3-150m",
-            "value": 644645
+            "value": 647909
           }
         ],
         "likes": [
@@ -299,36 +299,36 @@
     "pfnet": {
       "label": "Preferred Networks（PLaMo）",
       "models": 59,
-      "downloads": 928456,
-      "downloads_all_time": 3776672,
-      "likes": 824,
+      "downloads": 936216,
+      "downloads_all_time": 3809115,
+      "likes": 825,
       "top": {
         "downloads": [
           {
             "id": "pfnet/plamo-embedding-1b",
-            "value": 569299
+            "value": 592337
           },
           {
             "id": "pfnet/plamo-3-translate-0.8b-GGUF",
-            "value": 113511
+            "value": 109665
           },
           {
             "id": "pfnet/plamo-3-translate-2b-GGUF",
-            "value": 91645
+            "value": 90011
           }
         ],
         "downloads_all_time": [
           {
             "id": "pfnet/plamo-embedding-1b",
-            "value": 1940086
+            "value": 1968578
           },
           {
             "id": "pfnet/plamo-2-1b",
-            "value": 647965
+            "value": 648034
           },
           {
             "id": "pfnet/plamo-2-translate",
-            "value": 216498
+            "value": 216521
           }
         ],
         "likes": [
@@ -350,36 +350,36 @@
     "tokyotech-llm": {
       "label": "Swallow（東京科学大学など）",
       "models": 148,
-      "downloads": 55711,
-      "downloads_all_time": 3167789,
+      "downloads": 57271,
+      "downloads_all_time": 3170316,
       "likes": 552,
       "top": {
         "downloads": [
           {
             "id": "tokyotech-llm/Llama-3-Swallow-8B-Instruct-v0.1",
-            "value": 9568
+            "value": 9629
           },
           {
             "id": "tokyotech-llm/Llama-3.1-Swallow-8B-Instruct-v0.5",
-            "value": 6762
+            "value": 6836
           },
           {
             "id": "tokyotech-llm/Gemma-2-Llama-Swallow-9b-pt-v0.1",
-            "value": 6279
+            "value": 6313
           }
         ],
         "downloads_all_time": [
           {
             "id": "tokyotech-llm/Llama-3-Swallow-8B-Instruct-v0.1",
-            "value": 376511
+            "value": 376875
           },
           {
             "id": "tokyotech-llm/Llama-3.1-Swallow-8B-Instruct-v0.5",
-            "value": 295149
+            "value": 295319
           },
           {
             "id": "tokyotech-llm/Swallow-7b-instruct-hf",
-            "value": 235103
+            "value": 235136
           }
         ],
         "likes": [
@@ -401,36 +401,36 @@
     "elyza": {
       "label": "ELYZA",
       "models": 20,
-      "downloads": 27780,
-      "downloads_all_time": 3129514,
+      "downloads": 31335,
+      "downloads_all_time": 3133413,
       "likes": 696,
       "top": {
         "downloads": [
           {
             "id": "elyza/Llama-3-ELYZA-JP-8B",
-            "value": 12436
+            "value": 15637
           },
           {
             "id": "elyza/ELYZA-Shortcut-1.0-Qwen-7B",
-            "value": 2829
+            "value": 2823
           },
           {
             "id": "elyza/ELYZA-japanese-Llama-2-7b-instruct",
-            "value": 2330
+            "value": 2382
           }
         ],
         "downloads_all_time": [
           {
             "id": "elyza/Llama-3-ELYZA-JP-8B",
-            "value": 1091417
+            "value": 1094650
           },
           {
             "id": "elyza/ELYZA-japanese-Llama-2-7b-instruct",
-            "value": 898113
+            "value": 898187
           },
           {
             "id": "elyza/ELYZA-japanese-Llama-2-7b-fast-instruct",
-            "value": 203840
+            "value": 203892
           }
         ],
         "likes": [
@@ -452,36 +452,36 @@
     "stockmark": {
       "label": "ストックマーク",
       "models": 14,
-      "downloads": 3179,
-      "downloads_all_time": 177430,
+      "downloads": 3315,
+      "downloads_all_time": 177634,
       "likes": 189,
       "top": {
         "downloads": [
           {
             "id": "stockmark/gpt-neox-japanese-1.4b",
-            "value": 970
+            "value": 1018
           },
           {
             "id": "stockmark/stockmark-13b",
-            "value": 631
+            "value": 642
           },
           {
             "id": "stockmark/bart-base-japanese-news",
-            "value": 393
+            "value": 424
           }
         ],
         "downloads_all_time": [
           {
             "id": "stockmark/stockmark-13b",
-            "value": 63313
+            "value": 63341
           },
           {
             "id": "stockmark/gpt-neox-japanese-1.4b",
-            "value": 27904
+            "value": 27973
           },
           {
             "id": "stockmark/stockmark-100b",
-            "value": 27647
+            "value": 27659
           }
         ],
         "likes": [

@@ -6,6 +6,103 @@
   },
   "episodes": [
     {
+      "id": "20261207-2107",
+      "at": "2026-12-07 21:07",
+      "news": {
+        "title": "H3ロケット、米Planetの衛星を2027年末に打ち上げへ - space-connect.jp",
+        "title_ja": "H3ロケット、2027年末に米企業の衛星打ち上げへ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rWGk1ZjdwbzcyMHR6MUpzS041dVVrUVR4SkNlMUljSEhQTWkyaTVfNG5KdnhROW94Y2V0TWdzaGZCUWRZeGFlUHkzY1R2NktHckE?oc=5"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、夜9時のお茶タイムだね"
+        },
+        {
+          "who": "さら",
+          "text": "見つけたよ、H3ロケットが衛星を打ち上げるってニュース"
+        },
+        {
+          "who": "しな",
+          "text": "日本のロケットが米企業の衛星を運ぶんだね"
+        },
+        {
+          "who": "さら",
+          "text": "打ち上げの瞬間、ぜひ見てみたいな"
+        },
+        {
+          "who": "しな",
+          "text": "ロケットは大きくて、光と音がすごいんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "乗ってみたい？"
+        },
+        {
+          "who": "しな",
+          "text": "少し怖いけど、あの迫力は魅力的だね"
+        },
+        {
+          "who": "さら",
+          "text": "子どもの頃、夜空を見上げて星を数えたんだ"
+        },
+        {
+          "who": "しな",
+          "text": "私も流れ星を見たことがあるよ、願い事したっけ"
+        },
+        {
+          "who": "さら",
+          "text": "2027年末の打ち上げ、みんなで応援しよう"
+        },
+        {
+          "who": "しな",
+          "text": "そうだね、楽しみに待ち遠しいね"
+        },
+        {
+          "who": "さら",
+          "text": "今からもうワクワクが止まらない"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃあ、またあとでね"
+        },
+        {
+          "who": "さら",
+          "text": "ゆっくり休んでね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261207-2107/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
+    {
       "id": "20261207-2008",
       "at": "2026-12-07 20:08",
       "news": {

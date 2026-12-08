@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -488,6 +488,72 @@
       "summary": "OrcaRouterとZ.aiが最新フラッグシップモデル「GLM-5.4」のAPI提供を開始",
       "sources": [
         "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbWZtOU0tc3lFMzNsLV9ydVhkTDBwd0d4eVVObHRPcHBOODZjTHhZQmhNcXF1UHM0OVNwTnBQRHlPQnJTdlFqdEdQa1NtajVscGJ2RUZpSXBnbDJSdkhoM0ZWRXpxV1J4NkE?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gpt-6-cyber",
+      "date": "2026-11-09",
+      "company": "openai",
+      "title": "OpenAIが新モデル「GPT-6 Cyber」発表",
+      "summary": "OpenAIがFirefoxの未知の脆弱性検知に特化した新モデル「GPT-6 Cyber」を発表した。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vYWE3aEtYYm9YTW9VQUVnTHczSk9oRzFJS0FLNEJ5TGFaUDBJaEExZE9nUUJZOXlibjIxTGM5ZnJWejZxWnJYeWR2RjVrSjhwbC1YN1hoSkppUmNCR2dfblVCTGNHTmJBc2c?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "date": "2026-11-10",
+      "company": "anthropic",
+      "title": "Anthropic、新AIモデル「Claude Fable 5.2」「Mytho",
+      "summary": "Anthropic社が新しいフラッグシップAIモデル「Claude Fable 5.2」と「Mythos 5.2」を発表。フェルマーの最終定理の形式化を30時間で達成したと報告。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54TkJqd04wSU1qVUVQVU94Q01fYTdPTlFtZ0txYWI5OV81bEl3a0RuQklZTWhjazlkejZwcGZRLVRnWVRUMG9pa2hwc0I0ZTFzQ19kM3YyUnhFejFNZlhxNdIBZkFVX3lxTFBiNlloUDhsQ1VHYUdQYk5xcldBYnhRandOUVUzZmZSQnZnbVFjNER0eDJPUW1NNi1NZm1XUncxX1JJOU90clUwMTBCRXpxZzRESzhyZEl1VFA4WEFlV1A5cnZRVFJMZw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "date": "2026-09-07",
+      "company": "google",
+      "title": "GoogleとMetaのAI新モデル相次ぎリリース",
+      "summary": "GoogleがGemini 3.8 Flash、MetaがMuse Spark 1.3というAI新モデルを発表。GoogleはAI画像生成・編集ツール「Google Pics」も提供開始。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHBGanhvWkRhejFvcDVSeEhQY2VnY2o3TVYxRm4xR0FJeXB1NndIOGdYUnU4MDk1bTFkWkl1NGw5d3BxbFRtWEcyLTVLdW13aUE3ZU1OaXM0cGFJS2pxWndkRk9ocmxvdFZzZUxjZm9WbDl1aE1PWHhFb0dfRl9sWjk1ZDBEcjA3?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen3-8",
+      "date": "2026-08-18",
+      "company": "alibaba",
+      "title": "Alibaba「Qwen」シリーズ新モデル発表",
+      "summary": "AlibabaのAI「Qwen」シリーズが半年で30億ダウンロードを達成し、新モデル「Qwen3.8-27B」のウェイトが公開された。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BZHJVZURnYnBvTEdfVVFyYkg1eGswQThDeUlZanNzUkVVeUZzNFlPcnE5ZHlmLUkxUmdETUxnODlmSDI4TWZxN3dvczBWbEJ1NGpadmRhajlCckhWd0pGV3lvQzZscXNaZnBuXzdKbkRYZWFPTTVlcDB3?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "kimi-k2-6",
+      "date": "2026-04-23",
+      "company": "moonshot",
+      "title": "中国Moonshot、「Kimi K2.6」公開",
+      "summary": "中国MoonshotがオープンソースのAIモデル「Kimi K2.6」を公開。視覚情報対応、長時間コーディングとAgent性能を強化",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BdkxqaE1HWkxmNWdmbExwMnJxaUFKc2pLZFNWN1QzcVUzdXlBNXRZZjloZlpkS3hFZ3RKOF9aQ1dxaGZGT29US1lXTFJrbTRuam9nSHVGN1d6ZmZzc3o0bzlqb3hVRXBKUFpXTEJBYnNsa2p1?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "glm-5-3",
+      "date": "2026-08-14",
+      "company": "zhipu",
+      "title": "中国Zhipu、オープンソース「GLM-5.3」発表 - 脆弱性検出でAnthr",
+      "summary": "中国企業ZhipuがオープンソースのAIモデル「GLM-5.3」を発表。このモデルは、Anthropicの制限付きモデルを脆弱性検出において上回ったとBigGoファイナンスが伝えている。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVmxwZXpVc21OSUx4aVl0STNnS254cW80b1hTVHhhNjlEblYySUlzZ3FpZnVzeEpPeE9oTThadTZ1ZlZGUnFKRVFOODdsNEMxbnBMV3dVOGZnOVVrZlJXd2ZOQmZveDJENUQzREpHMGQ2bnF0?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

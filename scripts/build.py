@@ -293,7 +293,7 @@ def validate_chat(doc):
         if not str((ep.get("news") or {}).get("link", "")).startswith("https://"):
             errors.append(f"{where}: 元の記事のURL（https://）がありません")
         lines = ep.get("lines") or []
-        if not (2 <= len(lines) <= 16):
+        if not (2 <= len(lines) <= 30):
             errors.append(f"{where}: 会話の行数が不正です")
         for ln in lines:
             if ln.get("who") not in ("さら", "しな") or not str(ln.get("text", "")).strip():

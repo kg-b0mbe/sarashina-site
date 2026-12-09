@@ -932,7 +932,8 @@ def main():
             else:
                 print("GLMとの台本が通らなかったので、" + ("手元のSarashinaだけで書きます。" if local_ok else "今回はお休みします。")
                       + "理由:", " / ".join(WHY))
-        for _ in range(0 if lines or not local_ok or news["kind"] == "mail" else 3):  # Sarashinaだけで書く。形が崩れたら2回まで書き直させる
+        # お便り・アドベントは材料（本文）を読まないと話せないので、見出しだけで書く予備の作り方は使わない
+        for _ in range(0 if lines or not local_ok or news["kind"] in ("mail", "advent") else 3):  # Sarashinaだけで書く。形が崩れたら2回まで書き直させる
             try:
                 head, lines = clean(write_episode(cfg, news, last))
             except Exception as e:
@@ -950,8 +951,9 @@ def main():
             else:
                 state.setdefault("chat_questions", []).append(news["question"])
                 state["chat_questions"] = state["chat_questions"][-60:]
-        state.setdefault("chat_keys", []).append(news["key"])
-        state["chat_keys"] = state["chat_keys"][-2000:]
+        if lines or news["kind"] != "advent":  # アドベントの記事は、うまく書けなければ次の回にもう一度
+            state.setdefault("chat_keys", []).append(news["key"])
+            state["chat_keys"] = state["chat_keys"][-2000:]
         if not lines:
             if not args.dry_run:
                 u.save_state(cfg, state)

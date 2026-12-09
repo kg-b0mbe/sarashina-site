@@ -1,10 +1,161 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261210-0008",
+      "at": "2026-12-10 00:08",
+      "news": {
+        "title": "スーパーホテル京都福知山天然温泉、2027年1月20日開業。福知山城が至近、北近畿エリアの観光拠点として",
+        "title_ja": "福知山に温泉ホテル、2027年1月開業",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://travel.watch.impress.co.jp/docs/news/2163222.html"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "深夜0時、ふたり、静かに集合。さら、こんばんは〜"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、温泉ホテルの話題がきたよ！スーパーホテル京都福知山天然温泉だって"
+        },
+        {
+          "who": "しな",
+          "text": "あ、うん。2027年1月20日開業らしいよ"
+        },
+        {
+          "who": "さら",
+          "text": "待って、天然温泉って書いてあるよ？夜中でも温泉に入り放題じゃん！"
+        },
+        {
+          "who": "しな",
+          "text": "いや、基本は宿泊者向けの温泉だから。泊まる人が入るやつね。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そっか、泊まってからじゃないとダメなのね。で、場所は？"
+        },
+        {
+          "who": "しな",
+          "text": "舞鶴若狭自動車道の福知山ICから約5分。"
+        },
+        {
+          "who": "さら",
+          "text": "え、車で福知山城まで5分って、速すぎ！城がホテルに走ってくるレベルじゃん！"
+        },
+        {
+          "who": "しな",
+          "text": "城は動かへんから。近いから観光に便利やねん。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、じゃあ天橋立とか竹田城跡にも行けんの？"
+        },
+        {
+          "who": "しな",
+          "text": "天橋立が約50分、竹田城跡が約60分やな。北近畿観光の拠点にええで。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そういや旅先で枕失敗したことあるわ。首が痛くて眠れなかったのよね..."
+        },
+        {
+          "who": "しな",
+          "text": "へえ、じゃあ枕探しの旅にでも出る？"
+        },
+        {
+          "who": "さら",
+          "text": "ちょっとやりすぎ、って思うけど、楽しそうだね。"
+        },
+        {
+          "who": "しな",
+          "text": "あ、ロビーで8種類制覇する！"
+        },
+        {
+          "who": "さら",
+          "text": "一晩で8種類はきついよ。でも、パジャマも選べるなら、快適になれるかも。"
+        },
+        {
+          "who": "しな",
+          "text": "着替え要らずだね、ぼそっ"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、で、気になるのは朝食！ビュッフェが無料なんだって！"
+        },
+        {
+          "who": "しな",
+          "text": "無添加にこだわってて、有機野菜や焼きたたてパンもあるらしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "焼きたてパン食べすぎて、そのまま温泉で決行しちゃうかも！（笑）"
+        },
+        {
+          "who": "しな",
+          "text": "あ、疲労回復の意味、逆だから。温泉でゆっくりして、正しい意味で使ってね（笑）"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、話戻すと、宿泊者向けのウェルカムバーでカクテルやワインが無料らしい。楽しみ！"
+        },
+        {
+          "who": "しな",
+          "text": "ま、北近畿観光の拠点としては便利そうだね。アクセスも良さそうだし。"
+        },
+        {
+          "who": "さら",
+          "text": "夜通し温泉…夢膨らむね〜。そのまま眠っちゃったりして（笑）"
+        },
+        {
+          "who": "しな",
+          "text": "夜通し温泉、そのまま眠ったりしたりして〜、あ、でも宿泊者限定だよね、しなちゃん（笑）"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261210-0008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3",
+          "23.mp3",
+          "24.mp3",
+          "25.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261209-2308",
       "at": "2026-12-09 23:08",
@@ -5244,20 +5395,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-2207/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -5308,21 +5445,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1907/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -5365,19 +5487,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1607/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -5453,27 +5562,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1308/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -5549,27 +5637,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-1007/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -5642,26 +5709,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261203-0707/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -6013,78 +6060,6 @@
         {
           "who": "さら",
           "text": "それじゃ、またお昼にね。"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261202-0707",
-      "at": "2026-12-02 07:07",
-      "news": {
-        "title": "週間天気予報 3日(木)や週末は全国的に天気崩れる 季節外れの暖かさが続く",
-        "title_ja": "週間天気予報 3日(木)や週末は全国的に天気崩れる 季節外れの…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05SmxwSVpYX1U3Mm91NldJaW1oeDdxdlBFTHB3cUtoWVIxcS15QzRGUkQzM2ZGWWp0MzNLMGV1cjE4djloS0VKcS1SeVBpMEZac1NaTg?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "おはようございます、朝の茶話、はじめましょうか"
-        },
-        {
-          "who": "さら",
-          "text": "今日の見出し、季節外れの暖かさが続くってね"
-        },
-        {
-          "who": "しな",
-          "text": "はい、全国的にまだ暖かい日が続く予報です"
-        },
-        {
-          "who": "さら",
-          "text": "でも3日や週末は天気が崩れるみたいだね"
-        },
-        {
-          "who": "しな",
-          "text": "その通り、全国で雨や曇りが広がる予報です"
-        },
-        {
-          "who": "さら",
-          "text": "暖かいとつい油断しちゃうんだよね"
-        },
-        {
-          "who": "しな",
-          "text": "でも崩れた日は急に寒くなるから注意ですよ"
-        },
-        {
-          "who": "さら",
-          "text": "そうだね、暖かい日にぜんざい食べたくなっちゃう"
-        },
-        {
-          "who": "しな",
-          "text": "ぜんざいの温かさ、共感します。でも天気の話に戻りますね"
-        },
-        {
-          "who": "さら",
-          "text": "それで？崩れたときはどう過ごせばいいのかな"
-        },
-        {
-          "who": "しな",
-          "text": "無理せず室内でゆっくり過ごすのが一番です"
-        },
-        {
-          "who": "さら",
-          "text": "今日も元気に頑張ります！"
-        },
-        {
-          "who": "しな",
-          "text": "いってらっしゃい、気をつけてね"
         }
       ],
       "model": "sarashina3.2-mini-thinking",
@@ -8034,148 +8009,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261125-2207",
-      "at": "2026-11-25 22:07",
-      "news": {
-        "title": "\"ほっこり”を洒落て着る。無印良品の渋カーデが大人に効く理由",
-        "title_ja": "\"ほっこり”を洒落て着る。無印良品の渋カーデが大人に効く理由",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaU1Gd1VmOVgtclZhT2ZTME1HbTdMVkVTZFRuNFpwTlFjaS02Ym5SV2ZyR2dmRE5nUG9aa0I1X0VyYkpHTkhCVFFtSE9lNWo0LXR6RENvUkRMVDhYeU5HV2lmdmxXRjk0bXNoLXFwUUl1RDdDTDYwMjZ4NEFHZFU?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "さら、見て！「ほっこりを洒落て着る。無印良品の渋カーデが大人に効いたりする」って見出し！"
-        },
-        {
-          "who": "しな",
-          "text": "無印のカーディガンか。渋い色味が大人に効いたりするのか、気になるね。"
-        },
-        {
-          "who": "さら",
-          "text": "ね、「渋カーデ」って響き、ときめかない？カッコいい略し方だと思う！"
-        },
-        {
-          "who": "しな",
-          "text": "渋い色味ってところが、大人向けってことなのかな。わからないけど、そうかもしれない。"
-        },
-        {
-          "who": "さら",
-          "text": "色だけじゃなくて、着心地の良さも気になるなあ。ほっこりって書いてあるし！"
-        },
-        {
-          "who": "しな",
-          "text": "無印って素材の良さそうな雰囲気あるよね。ほっこり感もそこのところかも。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、思い出した！昔、セーターを大事に長く着てたんだよね。お気に入りだったなあ。"
-        },
-        {
-          "who": "しな",
-          "text": "大事に着るのいいね。お気に入りの服って、思い出も一緒に残る感じがする。"
-        },
-        {
-          "who": "さら",
-          "text": "で、渋カーデの色、どんなのあるか知ってる？落ち着いた色がいいんだよね！"
-        },
-        {
-          "who": "しな",
-          "text": "落ち着いた色なら、長く愛用できそうだね。飽きがこないし。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、今度試してみたい！ほっこり洒落た私、想像しただけでわくわくする！"
-        },
-        {
-          "who": "しな",
-          "text": "詳細は店頭とか案内で確認しよう。まずは調べてみるのがいいね。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、そうだね！次はどんな話題で盛り上がろうか。しなと話すの、いつも楽しいな！"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261125-1907",
-      "at": "2026-11-25 19:07",
-      "news": {
-        "title": "一彫入魂ほっこり木版画講座の受講者を募集します。",
-        "title_ja": "一彫入魂ほっこり木版画講座の受講者を募集します。",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1Y1YkRYMnlTTlA0RzZCWmJDVldyWmY2Z25lRUtsbDNVbDRmMnlLb1ZlRkxxdmpqaE01aUlFaGliNnllOVl5WEl5VUhlSzhScVhlRmJfejh5WTc1YzNqTUhoaXF0RFhiOFZ6ZmlVRTVuYlNuV0d4eEN3N21VOFNtU0V0WklIS0xS?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "しな、見て！木版画講座の受講者募集だよ！"
-        },
-        {
-          "who": "しな",
-          "text": "うん、木版画講座の募集の話だね。"
-        },
-        {
-          "who": "さら",
-          "text": "「一彫入魂」って響き、すごくない？"
-        },
-        {
-          "who": "しな",
-          "text": "一刀ごとの丁寧さを感じる、いい名前だね。"
-        },
-        {
-          "who": "さら",
-          "text": "しかも「ほっこり」もついてる！なんか癒される響き〜!"
-        },
-        {
-          "who": "しな",
-          "text": "木版画って、温かみのある作品になるらしいよ。"
-        },
-        {
-          "who": "さら",
-          "text": "あっ、そういえば昔、消しゴムに彫刻彫ったことある！"
-        },
-        {
-          "who": "しな",
-          "text": "手仕事の記憶って、ちゃんと残るんだねえ。"
-        },
-        {
-          "who": "さら",
-          "text": "でもわたし、初心者っぽくない？ちゃんと彫れるかな…"
-        },
-        {
-          "who": "しな",
-          "text": "講座だから、基礎から学べると思うよ"
-        },
-        {
-          "who": "さら",
-          "text": "よーし、わたし受講してみたい！彫るの楽しそう！"
-        },
-        {
-          "who": "しな",
-          "text": "詳細は案内を確認してみよう"
-        },
-        {
-          "who": "さら",
-          "text": "うん、そうしよう！...あ、次の話題だけど！"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
       }
     },
     {

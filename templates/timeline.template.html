@@ -30,6 +30,13 @@
 .ev.k-china h3 { font-family: var(--mincho); font-weight: 600; font-size: 14px; color: var(--sub); }
 .ev.k-china p { color: var(--sub); font-size: 13px; }
 .ev.k-china .type { color: var(--c-china); }
+.ev.hl { border-left-width: 6px; background: linear-gradient(90deg, rgba(180,134,46,.12), rgba(180,134,46,0) 85%); padding: 12px 14px 18px 18px; margin: 6px 0 18px; }
+.ev.hl h3 { font-size: 22px; }
+.ev.hl .lead { font-size: 15px; margin: 2px 0 10px; }
+.ev .svc { font-size: 11px; color: var(--c-service); border: 1px solid currentColor; border-radius: 2px; padding: 0 5px; line-height: 1.7; }
+.svc-list { list-style: none; margin: 6px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15em, 1fr)); gap: 2px 18px; font-size: 14px; }
+.svc-list li { border-bottom: 1px dotted var(--rule); padding: 3px 0; }
+.svc-list .d { font-size: 12px; color: var(--sub); margin-right: 8px; font-variant-numeric: tabular-nums; }
 .chips { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 13px; margin: 4px 0; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 12px; color: var(--sub); margin-top: 10px; }
 .legend span::before { content: ""; display: inline-block; width: 3px; height: 12px; background: var(--c); margin-right: 6px; vertical-align: -1px; }
@@ -73,8 +80,7 @@
   <div id="timeline"></div>
   <p class="note">
     海外の動きの日付は、各社の現地時間での発表日です。中国の動きは、DeepSeek・アリババ（Qwen）・Moonshot AI（Kimi）・Z.ai（GLM）の主な公開を載せています。<br>
-    モデル名を押すと、モデル目録の該当箇所に移ります。<br>
-    「Sarashina下書き」の印がある項目は、DGX Spark上のSarashina2.2-3Bが下書きし、人が確認して載せたものです。
+    モデル名を押すと、モデル目録の該当箇所に移ります。
   </p>
 </main>
 <!--FOOTER-->
@@ -98,13 +104,28 @@
   var covered = {};
   DATA.events.forEach(function (e) { e.models.forEach(function (id) { covered[id] = true; }); });
   var items = DATA.events.map(function (e) {
-    return { date: e.date, kind: e.kind, title: e.title, summary: e.summary, models: e.models,
+    return { id: e.id, date: e.date, kind: e.kind, title: e.title, summary: e.summary, models: e.models,
       sources: e.sources, drafted_by: e.drafted_by };
   });
   (DATA.world || []).forEach(function (w) {
     items.push({ date: w.date, kind: CHINA[w.company] ? 'china' : 'world', company: w.company, title: w.title, summary: w.summary,
       models: [], sources: w.sources, drafted_by: w.drafted_by });
   });
+  // 「Sarashinaサービス」無償ベータ版：その後このサービスに加わったモデルを、この出来事の中にまとめて見せる
+  var SVC = DATA.events.filter(function (e) { return e.id === 'sarashina-service-beta'; })[0];
+  var onSvc = {}, svcModels = [];
+  if (SVC) {
+    svcModels = DATA.models.filter(function (m) { return m.availability === 'api' && m.released && m.released >= SVC.date; })
+      .sort(function (a, b) { return a.released < b.released ? -1 : a.released > b.released ? 1 : 0; });
+    svcModels.forEach(function (m) { onSvc[m.id] = true; });
+  }
+  function svcBox() {
+    return '<p class="lead">ここから、SarashinaをAPIで無料で試せるようになりました。その後も、このサービスに新しいモデルが次々と加わっています。</p>' +
+      '<ul class="svc-list">' + svcModels.map(function (m) {
+        return '<li><span class="d">' + fmtDate(m.released) + '</span><a href="models.html#m-' + esc(m.id) + '">' + esc(m.name) + '</a></li>';
+      }).join('') + '</ul>' +
+      '<div class="links"><a href="https://docs.sarashina.ai/" target="_blank" rel="noopener">Sarashinaサービスの案内（公式）</a></div>';
+  }
   var loose = {};
   DATA.models.forEach(function (m) {
     if (covered[m.id] || !m.released) return;
@@ -136,12 +157,13 @@
     document.getElementById('timeline').innerHTML = years.map(function (g) {
       return '<section class="year"><div class="year-num">' + g.y + '</div><div>' + g.items.map(function (it) {
         var type = (it.kind === 'world' || it.kind === 'china') ? COMPANY[it.company] : TYPE[it.kind];
-        return '<div class="ev k-' + it.kind + '">' +
-          '<div class="meta"><span>' + fmtDate(it.date) + '</span><span class="type">' + esc(type) + '</span>' +
-          (it.drafted_by ? '<span class="mark" title="' + esc(it.drafted_by) + '">Sarashina下書き</span>' : '') + '</div>' +
+        var hl = SVC && it.id === SVC.id, svc = !hl && it.date > (SVC ? SVC.date : '9') && it.models.some(function (id) { return onSvc[id]; });
+        return '<div class="ev k-' + it.kind + (hl ? ' hl' : '') + '"' + (hl ? ' id="sarashina-service"' : '') + '>' +
+          '<div class="meta"><span>' + fmtDate(it.date) + '</span><span class="type">' + esc(hl ? '節目・サービス' : type) + '</span>' + (svc ? '<span class="svc">Sarashinaサービスで公開</span>' : '') +
+          '</div>' +
           '<h3>' + esc(it.title) + '</h3>' +
-          (it.summary ? '<p>' + esc(it.summary) + '</p>' : '') +
-          (it.kind !== 'hf' && it.models.length ? '<div class="chips">' + it.models.map(function (id) {
+          (it.summary ? '<p>' + esc(it.summary) + '</p>' : '') + (hl ? svcBox() : '') +
+          (!hl && it.kind !== 'hf' && it.models.length ? '<div class="chips">' + it.models.map(function (id) {
             return '<a href="models.html#m-' + esc(id) + '">' + esc(byId[id] ? byId[id].name : id) + '</a>';
           }).join('') + '</div>' : '') +
           (it.kind === 'hf' ? '<div class="chips">' + it.models.map(function (id) {
@@ -170,6 +192,7 @@
   cb.addEventListener('click', function () { state.china = !state.china; cb.setAttribute('aria-pressed', String(state.china)); render(); });
   document.getElementById('updated').textContent = DATA.updated_at;
   render();
+  if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 })();
 </script>
 </body>

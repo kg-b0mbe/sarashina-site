@@ -309,14 +309,20 @@ details.group details.past:last-child { border-bottom: 0; }
   <div id="past"></div>
 
   <h2 class="sec" id="how">台本ができるまで</h2>
-  <p class="flow-lead">1回の茶話は、五つの段階を通ってできあがります。例は、見出し「代々木公園のイルミネーション、波紋に」の回を想定した作り例です。</p>
+  <p class="flow-lead">1回の茶話は、六つの段階を通ってできあがります。例は、見出し「代々木公園のイルミネーション、波紋に」の回を想定した作り例です。</p>
   <div class="flow">
     <div class="step"><div class="num">一</div><div>
       <h3>話題を選ぶ</h3>
       <span class="who mini">Mac mini（プログラム）</span>
-      <p>時刻ごとの番組表にそって、ニュースの見出し・論文手帖・お便り・アドベントカレンダー（QiitaのSarashinaアドベントカレンダー。12月1日〜25日だけ）の記事から1つ選びます。ここではAIは使っていません。</p>
+      <p>時刻ごとの番組表にそって、ニュース・論文手帖・お便り・アドベントカレンダー（QiitaのSarashinaアドベントカレンダー。12月1日〜25日だけ）の記事から1つ選びます。ここではAIは使っていません。ニュースは、記事へ直接つながる各社のRSSや記事の一覧ページ（ITmedia、Impress、GIGAZINE、sorae、tenki.jpの日直予報士、ゲキサカ など）から選びます。</p>
     </div></div>
     <div class="step"><div class="num">二</div><div>
+      <h3>記事を読む（ニュースの回）</h3>
+      <span class="who glm">GLM-5.3-Flash（DGX Spark 2台）</span>
+      <p>記事の本文を手元で読み、雑談の材料になる事実を5〜8個、短いメモにします。本文が読めない記事は使わず、別の記事にします。二人が話してよいのは、見出しとこのメモの範囲だけです。</p>
+      <div class="ex"><b>事実メモの例</b>- 代々木公園で有料のイルミネーションが始まった<br>- 入場料が高いという声がSNSで出ている</div>
+    </div></div>
+    <div class="step"><div class="num">三</div><div>
       <h3>あらすじ</h3>
       <span class="who glm">GLM-5.3-Flash（DGX Spark 2台）</span>
       <p>番組の構成を決めます。セリフはまだ書かず、20〜24行それぞれについて「だれが・何を言うか」のメモを作ります。つかみ→話題→脱線→戻る→締め、の流れと、どこで笑わせるかもここで決めます。</p>
@@ -324,7 +330,7 @@ details.group details.past:last-child { border-bottom: 0; }
         3. さら｜ボケ：イルミって食べものかと早とちり<br>
         4. しな｜ツッコミ：食べものじゃない、と短く</div>
     </div></div>
-    <div class="step"><div class="num">三</div><div>
+    <div class="step"><div class="num">四</div><div>
       <h3>セリフ</h3>
       <p>メモを、二人が実際に話す言葉にします。話題によって担当が分かれます。</p>
       <div class="lanes">
@@ -342,24 +348,24 @@ details.group details.past:last-child { border-bottom: 0; }
         </div>
       </div>
     </div></div>
-    <div class="step"><div class="num">四</div><div>
+    <div class="step"><div class="num">五</div><div>
       <h3>確かめる</h3>
       <span class="who glm">GLM-5.3-Flash</span>
-      <p>できたセリフを読み、材料にない数字や出来事を本当のことのように言っていないか、話がかみ合っているかを確かめます。ボケや大げさなたとえは問題にしません。通らなければ、二からやり直します。</p>
+      <p>できたセリフを読み、材料にない数字や出来事を本当のことのように言っていないか、話がかみ合っているかを確かめます。ボケや大げさなたとえは問題にしません。通らなければ、あらすじからやり直します。</p>
     </div></div>
-    <div class="step"><div class="num">五</div><div>
+    <div class="step"><div class="num">六</div><div>
       <h3>声にする</h3>
       <span class="who tts">Sarashina3.2 TTS（API）</span>
       <p>1行ずつ読み上げの音声にします。さらは明るめの女性の声、しなは男性の声です。</p>
     </div></div>
   </div>
   <p class="read">各回の下の担当欄は、次のように読みます。<br>
-    「あらすじ：GLM-5.3-Flash ／ セリフ：Sarashina3.2」……三の左の作り方<br>
-    「下書き：GLM-5.3-Flash ／ 言い直し：Sarashina」……三の右の作り方<br>
-    「下書きから：Sarashina」……GLMが使えなかったときの予備の作り方。手元のSarashina2.2-3Bが見出しだけを見て一人で書きます（お便りの回と、アドベントカレンダーの記事を紹介する回では、本文を読まずに話してしまうので使いません）</p>
+    「あらすじ：GLM-5.3-Flash ／ セリフ：Sarashina3.2」……「セリフ」の段の左の作り方<br>
+    「下書き：GLM-5.3-Flash ／ 言い直し：Sarashina」……「セリフ」の段の右の作り方<br>
+    「下書きから：Sarashina」……GLMとの台本づくりが通らなかったときの予備の作り方。手元のSarashina2.2-3Bが、見出しと事実メモ（論文の回は論文手帖の要約）を見て一人で書きます。お便りの回と、アドベントカレンダーの記事を紹介する回では使いません</p>
 
   <p class="note">
-    これはAI同士の雑談です。ニュースについては見出しだけを渡していますが、内容が正確とは限りません。事実は必ず元の記事でご確認ください。<br>
+    これはAI同士の雑談です。ニュースの回は、手元のGLMが記事の本文を読んで作った事実メモをもとに話しています。記事の本文そのものは、手元（Mac miniとDGX Spark）の外には出していません。それでも内容が正確とは限りません。事実は必ず元の記事でご確認ください。<br>
     事件・事故・災害・政治などの見出しは、雑談の話題にしないようにしています。<br>
     「声で聴く」は、音声の付いた回ではSarashina3.2 TTS（SB Intuitions）で作った声を流します。音声のない回は、お使いの端末に入っている日本語の音声で読み上げます（声は端末によって変わります）。<br>
     だれが何を担当しているかは、上の「台本ができるまで」をご覧ください。Sarashina3.2はSB Intuitionsの「Sarashinaサービス」（無償ベータ）のAPIで使っています。名前は『更級日記』の「更」と「級」から。さらとしなのイラストは、このサイトのためにChatGPTで作ったオリジナルです。

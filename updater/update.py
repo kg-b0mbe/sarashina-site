@@ -70,7 +70,16 @@ def load_env():
 def http_get(url, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", errors="replace")
+        raw = r.read()
+        cs = r.headers.get_content_charset()
+    if not cs:  # ページの中の <meta charset> / XMLの encoding を見る（ITmediaの記事は Shift_JIS）
+        m = re.search(rb"""(?i)(?:charset|encoding)\s*=\s*["']?([A-Za-z0-9_\-]+)""", raw[:2048])
+        cs = m.group(1).decode("ascii") if m else "utf-8"
+    cs = {"shift_jis": "cp932", "sjis": "cp932", "x-sjis": "cp932", "euc-jp": "euc_jp"}.get(cs.lower(), cs)
+    try:
+        return raw.decode(cs, errors="replace")
+    except LookupError:
+        return raw.decode("utf-8", errors="replace")
 
 
 def http_json(url, timeout=30):
@@ -188,17 +197,26 @@ def rss_items(url):
         print("RSSを取得できません:", url, e)
         return []
     out = []
-    for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
-        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
-        pub = it.findtext("pubDate")
+    local = lambda el: el.tag.rsplit("}", 1)[-1]  # noqa: E731  名前空間を外したタグ名（RSS 1.0 / RDF のため）
+
+    def text_of(el, name):
+        for c in el:
+            if local(c) == name:
+                return (c.text or "").strip()
+        return ""
+    for it in (e for e in root.iter() if local(e) == "item"):  # RSS 2.0 と RSS 1.0（RDF）
+        title = text_of(it, "title")
+        link = text_of(it, "link")
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(text_of(it, "description")))
+        pub, iso = text_of(it, "pubDate"), text_of(it, "date")  # date は dc:date（ISO形式）
         date = None
         if pub:
             try:
                 date = email.utils.parsedate_to_datetime(pub).astimezone(JST).date().isoformat()
             except Exception:
                 pass
+        elif iso:
+            date = iso[:10]
         if title and link.startswith("https://"):
             out.append({"title": title, "link": link, "text": re.sub(r"\s+", " ", desc)[:600], "date": date})
     # Atom（はてなブログ）

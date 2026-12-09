@@ -21,6 +21,7 @@ import random
 import unicodedata
 import hashlib
 import html
+import html.parser
 import json
 import re
 import subprocess
@@ -52,50 +53,76 @@ def gnews(q=None, topic=None, lang="ja"):
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&{loc}"
 
 
-# 話題の棚。(フィード, AIの話題だけ拾うか) の並び
+# 話題の棚。(フィード, 見出しのしぼり込み) の並び。
+# 記事の本文を手元で読んでから話すので、記事へ直接リンクしている各社のRSSを使う（Googleニュースは中継のリンクで本文が取れない）。
+# しぼり込みが None ならその棚の話題として全部使い、True なら英語のAIの見出しだけ、正規表現ならそれに合う見出しだけ使う。
+ITMEDIA_AI = "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+IMPRESS = "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf"
+MADO = "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf"
+GIGAZINE = "https://gigazine.net/news/rss_2.0/"
+TECHCRUNCH_AI = "https://techcrunch.com/category/artificial-intelligence/feed/"
+HF_BLOG = "https://huggingface.co/blog/feed.xml"
+HN = "https://hnrss.org/frontpage"
+SORAE = "https://sorae.info/feed"
+CAR = "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf"
+TRAVEL = "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf"
+GEKISAKA_J = "https://web.gekisaka.jp/feed?category=domestic"      # ゲキサカ（Jリーグ・国内）
+GEKISAKA_JP = "https://web.gekisaka.jp/feed?category=nationalteam"  # ゲキサカ（日本代表）
+# RSSのないページは、一覧ページから記事へのリンクを拾う。（一覧ページのURL, 記事URLの形）
+TENKI = "https://tenki.jp/forecaster/deskpart/"  # tenki.jp「日直予報士」（日本気象協会の気象予報士が全国の天気を解説）
+PAGES = {TENKI: r"https://tenki\.jp/forecaster/deskpart/(\d{4})/(\d{2})/(\d{2})/\d+\.html"}
+
+
+def page_items(url, pattern):
+    """RSSのない一覧ページから、記事へのリンクと見出しを拾う（日付はURLから）。"""
+    try:
+        page = u.http_get(url, timeout=30)
+    except Exception as e:
+        print("一覧ページを取得できません:", url, e)
+        return []
+    out, seen_links = [], set()
+    for href, inner in re.findall(r'(?is)<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', page):
+        link = urllib.parse.urljoin(url, href)
+        m = re.fullmatch(pattern, link)
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inner))).strip()
+        if not m or link in seen_links or len(title) < 8:
+            continue
+        seen_links.add(link)
+        out.append({"title": title, "link": link, "text": "", "date": "-".join(m.groups()[:3])})
+    return out
+
+
+def items_of(feed):
+    return page_items(feed, PAGES[feed]) if feed in PAGES else u.rss_items(feed)
+JA_AI = re.compile(r"AI|ＡＩ|人工知能|LLM|生成AI|GPT|Claude|Gemini|Llama|Qwen|DeepSeek|Gemma|GLM|Sarashina|言語モデル|チャットボット")
+JA_LOCAL = re.compile(r"ローカルLLM|オープンウェイト|オープンモデル|オープンソースのAI|llama\.cpp|Ollama|vLLM|LM Studio|Gemma|Qwen|Llama|gpt-oss|手元で動|量子化", re.I)
+EN_LOCAL = re.compile(r"\b(local LLM|open[- ]weights?|llama\.cpp|Ollama|vLLM|GGUF|quantiz\w*|Gemma|Qwen|Llama|gpt-oss|on-device)\b", re.I)
 FEEDS = {
     # 生成AIの新しいモデルやサービス
-    "ai": [
-        (gnews("生成AI 新モデル"), False),
-        (gnews("生成AI 発表"), False),
-        (gnews("AI model release", lang="en"), False),
-        ("https://hnrss.org/frontpage", True),
-    ],
+    "ai": [(ITMEDIA_AI, None), (IMPRESS, JA_AI), (MADO, JA_AI), (GIGAZINE, JA_AI), (TECHCRUNCH_AI, None), (HN, True)],
     # ローカルLLM・オープンウェイト
-    "local": [
-        (gnews("ローカルLLM"), False),
-        (gnews("オープンウェイト モデル"), False),
-        (gnews('"local LLM" OR "open-weight model"', lang="en"), False),
-        (gnews("llama.cpp OR Ollama OR vLLM", lang="en"), False),
-    ],
-    # 天気・季節（全国の話。特定の地域の天気は LOCAL_WEATHER ではじく。災害の見出しは AVOID ではじく）
-    "season": [
-        (gnews("全国 天気 寒さ"), False),
-        (gnews("全国的に 冷え込み OR 気温"), False),
-        (gnews("週末の天気 全国"), False),
-        (gnews("紅葉 見頃 OR 初雪 OR 初霜 OR 桜 開花"), False),
-        (gnews("季節の話題 暮らし"), False),
-    ],
-    # 世間話は LIGHT_THEMES（スポーツ・乗り物・生きもの・宇宙と空・旅と行事）から、テーマを回して選ぶ
+    "local": [(ITMEDIA_AI, JA_LOCAL), (GIGAZINE, JA_LOCAL), (MADO, JA_LOCAL), (HF_BLOG, EN_LOCAL), (HN, EN_LOCAL)],
+    # 天気・季節：tenki.jpの「日直予報士」（地域だけの天気は LOCAL_WEATHER ではじく。災害の見出しは AVOID ではじく）
+    "season": [(TENKI, None)],
+    # 世間話は LIGHT_THEMES から、テーマを回して選ぶ
     "light": [],
 }
 # 世間話のテーマ。直近に使ったテーマを避けて、順に回す（同じテーマが続かないように）
 LIGHT_THEMES = {
-    "スポーツ": [gnews("プロ野球 OR Jリーグ OR 大相撲 OR フィギュアスケート"), gnews(topic="SPORTS"),
-              gnews("駅伝 OR マラソン OR バレーボール OR バスケットボール")],
-    "乗り物": [gnews("新型車両 OR 新幹線 OR 鉄道 新しい"), gnews("新型 飛行機 OR 就航 OR 旅客機"),
-             gnews("新型車 発表 OR 自転車 話題 OR フェリー")],
-    "生きもの": [gnews("水族館 OR 動物園 赤ちゃん"), gnews("パンダ OR ペンギン OR ラッコ"), gnews("珍しい 生きもの 発見")],
-    "宇宙と空": [gnews("流星群 OR 月食 OR 天体ショー"), gnews("ロケット 打ち上げ OR 宇宙"), gnews("オーロラ OR 虹 OR 星空")],
-    "旅と行事": [gnews("祭り OR イルミネーション OR 花火"), gnews("紅葉 OR 桜 名所"), gnews("世界遺産 OR 観光地 話題")],
+    "スポーツ": [(GEKISAKA_J, None), (GEKISAKA_JP, None)],  # いまはサッカーだけ（ゲキサカ）
+    "乗り物": [(CAR, re.compile(r"新型|発表|公開|鉄道|新幹線|列車|車両|飛行機|旅客機|空港|就航|フェリー|自転車|バス")),
+             (TRAVEL, re.compile(r"鉄道|新幹線|列車|車両|飛行機|旅客機|空港|就航|フェリー|クルーズ"))],
+    "生きもの": [(GIGAZINE, re.compile(r"動物|生き物|生物|猫|ネコ|犬|イヌ|鳥|魚|クジラ|イルカ|昆虫|恐竜|水族館|動物園|パンダ|ペンギン|ラッコ|深海|化石"))],
+    "宇宙と空": [(SORAE, None)],
+    "旅と行事": [(TRAVEL, re.compile(r"祭り|イルミネーション|花火|紅葉|桜|世界遺産|観光|名所|絶景|温泉|イベント|開業|オープン"))],
 }
 # 宣伝・募集・買いもの・ファッションの見出しは、世間話には使わない（一部の人にしか関係しないので）
 PROMO = re.compile(r"募集|受講|講座|キャンペーン|セール|クーポン|割引|ポイント|プレゼント|応募|申し?込|予約受付|"
                    r"発売|販売開始|新商品|限定|お得|PR|広告|コーデ|着こなし|ファッション|理由$|ランキング|まとめ|"
-                   r"生協|コープ|株価|決算|求人|署名|"
+                   r"生協|コープ|株価|決算|求人|署名|半額|OFF|オフ|最大\\d+%|ポイント還元|"
                    # 告知・番組案内・試合の予定は、話のふくらむニュースではないので外す
                    r"お知らせ|日程|生中継|中継|ライブ配信|配信決定|放送決定|放送予定|見逃し配信|チケット|"
-                   r"第\d+節|試合前|プレビュー|スタメン|出場選手|開催決定")
+                   r"第\d+節|試合前|プレビュー|スタメン|出場選手|開催決定|試合記録|スコア速報")
 FRESH_DAYS = {"ai": 2, "local": 3, "season": 2, "light": 3}
 
 # 1日の番組表（時:話題）。毎時7分に launchd（jp.sarashina-site.chat.plist）が起こす。
@@ -136,17 +163,95 @@ ADVENT_HOURS = (10, 20)
 ADVENT_LAST_DAY = 25  # カレンダーは25日で終わる
 
 
+BOILER = re.compile(r"親愛なる読者|サーバー運営|ご支援|メンバーシップ|会員登録|ログイン|この記事をシェア|関連記事|"
+                    r"Cookie|cookie|JavaScript|Subscribe|Sign up|newsletter", re.I)
+HINT = re.compile(r"(?i)article|entry|content|body|text|main|detail|post|story|diary|honbun|news")
+BLOCK = {"div", "section", "article", "main", "td"}
+
+
+class _Tree(html.parser.HTMLParser):
+    """ページを読み、かたまり（div など）ごとに、ふつうの文字数とリンクの文字数を数える。"""
+    SKIP = {"script", "style", "nav", "header", "footer", "aside", "form", "noscript", "button", "select"}
+    VOID = {"br", "img", "hr", "meta", "link", "input", "source", "wbr", "area", "col", "embed", "param", "track"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack, self.blocks, self.skip, self.in_a = [], [], 0, 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.VOID:
+            if tag == "br" and self.stack and not self.skip:
+                self.stack[-1]["parts"].append("\n")
+            return
+        a = dict(attrs)
+        if tag in self.SKIP:
+            self.skip += 1
+        if tag == "a":
+            self.in_a += 1
+        self.stack.append({"tag": tag, "hint": bool(HINT.search((a.get("class") or "") + " " + (a.get("id") or ""))),
+                           "text": 0, "link": 0, "parts": [], "skip": tag in self.SKIP})
+
+    def handle_endtag(self, tag):
+        if tag in self.VOID or not any(el["tag"] == tag for el in self.stack):
+            return  # 開いていないタグの閉じ（壊れたHTML）は無視する
+        while self.stack:
+            el = self.stack.pop()
+            if el["skip"]:
+                self.skip -= 1
+            if el["tag"] == "a":
+                self.in_a -= 1
+            if self.stack:  # 親に数を足す
+                par = self.stack[-1]
+                par["text"] += el["text"]; par["link"] += el["link"]
+                par["parts"] += el["parts"] + (["\n"] if el["tag"] in BLOCK | {"p", "li", "h1", "h2", "h3", "h4"} else [])
+            if el["tag"] in BLOCK:
+                self.blocks.append(el)
+            if el["tag"] == tag:
+                break
+
+    def handle_data(self, data):
+        if self.skip or not self.stack:
+            return
+        n = len(data.strip())
+        el = self.stack[-1]
+        el["text"] += n
+        if self.in_a:
+            el["link"] += n
+        else:
+            el["parts"].append(data)
+
+
 def article_text(url):
-    """記事のページから本文らしいところを取り出す（手元のGLMに渡すだけ。公開はしない）。"""
+    """記事のページから本文を取り出す（手元のGLMに渡すだけ。公開はしない）。
+    リンクの少ない、文字の多いかたまりを本文とみなす（class名に article や body を含むものを少し優先）。"""
     try:
         page = u.http_get(url, timeout=30)
     except Exception as e:
         print("記事を読めません:", url, e)
         return ""
-    page = re.sub(r"(?is)<(script|style|nav|header|footer|aside)\b.*?</\1>", " ", page)
-    m = re.search(r"(?is)<article\b.*?</article>", page) or re.search(r"(?is)<main\b.*?</main>", page)
-    body = m.group(0) if m else page
-    text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    t = _Tree()
+    try:
+        t.feed(page)
+        t.close()
+    except Exception:
+        pass
+
+    def score(b):
+        plain = b["text"] - b["link"]
+        return (plain - 3 * b["link"]) * (1.3 if b["hint"] else 1.0)
+    best = max(t.blocks, key=score, default=None)
+    text = ""
+    if best and best["text"] - best["link"] >= 200:
+        lines = [re.sub(r"\s+", " ", x).strip() for x in "".join(best["parts"]).split("\n")]
+        lines = [x for x in lines if len(x) >= 2 and not BOILER.search(x)]
+        text = " ".join(lines)
+    if len(text) < 200:  # かたまりで見つからなければ、段落（<p>）を集める
+        cleaned = re.sub(r"(?is)<(script|style|nav|header|footer|aside)\b.*?</\1>", " ", page)
+        paras = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+                 for x in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", cleaned)]
+        alt = " ".join(x for x in paras if len(x) >= 30 and not BOILER.search(x))
+        if len(alt) > len(text):
+            text = alt
     return re.sub(r"\s+", " ", text).strip()[:4000]
 
 
@@ -217,7 +322,7 @@ SYSTEM = (
     "ラジオの掛け合いらしく話します。1行は短め（20〜40字くらい）で、毎行きれいに言い切らない。"
     "「うんうん」「へえ〜」「それでそれで？」のような相づちや短い返しをはさみ、前の行を受けて返す。"
     "「えっと」「あ、そうそう」のようなフィラーは、1回の会話で2〜3回まで。\n"
-    "守ること：ニュースについては見出しに書いてあることだけを事実として扱い、"
+    "守ること：ニュースについては、材料（見出しと、記事の本文から拾った事実メモ）に書いてあることだけを事実として扱い、"
     "数字や人名、出来事を付け足さない。感想、連想、身近な話への脱線は自由。"
     "誰かを悪く言わない。URLは書かない。\n"
     "笑いのつけ方：冗談は二人の早とちり・勘違い・大げさなたとえ・自分たちの失敗で作る。実在の人や団体、ニュースの当事者を笑いものにしない。"
@@ -244,7 +349,9 @@ def _candidate(it, state_seen, days, need_ai, recent=(), shelf=""):
         return None
     if similar(title, recent):  # 最近話したのと同じ話題（リーマン予想が続く、など）は避ける
         return None
-    if need_ai and not AI_WORDS.search(title):
+    if need_ai is True and not AI_WORDS.search(title):
+        return None
+    if hasattr(need_ai, "search") and not need_ai.search(title):
         return None
     return {"title": title, "link": it["link"], "key": key, "lang": "ja" if JA.search(title) else "en"}
 
@@ -285,7 +392,7 @@ def pick_paper(state):
 
 def pick_headline(state_seen, shelf, recent=()):
     for feed, need_ai in FEEDS[shelf]:
-        for it in u.rss_items(feed):
+        for it in items_of(feed):
             cand = _candidate(it, state_seen, FRESH_DAYS[shelf], need_ai, recent, shelf)
             if cand:
                 # 「local」もページ上は「AIのはなし」として出す
@@ -298,9 +405,9 @@ def pick_light(state, seen, recent=()):
     used = state.get("light_themes", [])
     themes = sorted(LIGHT_THEMES, key=lambda t: (used[::-1].index(t) * -1 if t in used else -99, random.random()))
     for theme in themes:
-        for feed in LIGHT_THEMES[theme]:
-            for it in u.rss_items(feed):
-                cand = _candidate(it, seen, FRESH_DAYS["light"], False, recent, "light")
+        for feed, want in LIGHT_THEMES[theme]:
+            for it in items_of(feed):
+                cand = _candidate(it, seen, FRESH_DAYS["light"], want, recent, "light")
                 if cand:
                     state["light_themes"] = (used + [theme])[-10:]
                     return dict(cand, kind="light", theme=theme)
@@ -344,7 +451,7 @@ def write_episode(cfg, news, last_lines):
              "天気や季節の話題です。寒さや暮らしの話に脱線してかまいません。" if news["kind"] == "season" else
              f"肩の力を抜いた世間話です（テーマ：{news.get('theme', 'よもやま')}）。誰でも楽しめる明るい話にしてください。")
     user = (f"前回の会話の終わり：\n{prev}\n\n"
-            f"さらが、さっき見つけた{where}の見出しを持ってきました。{topic}\n見出し：「{news['title']}」\n\n"
+            f"さらが、さっき見つけた{where}の記事を持ってきました。{topic}\n{material(news)}\n\n"
             "この見出しをきっかけに、二人の雑談を12行前後で書いてください。さらのボケとしなのツッコミで、一度は笑えるところを作ります。"
             "最初はさらが見出しを紹介し、最後は次の話題につながるような一言で終えます。"
             "1行は60字以内。headline_ja には、見出しの中身がわかる自然な日本語を28字以内で書きます（長い見出しは短くまとめ、新聞社や番組の名前は入れない。「イルミ」のように言葉を縮めず、かぎかっこは必ず閉じる）。"
@@ -535,6 +642,36 @@ def ask_glm(cfg, system, user, schema, max_tokens=6000):
     return json.loads(m.group(0))
 
 
+NEWS_KINDS = ("ai", "season", "light")  # 記事の本文を読んでから話す話題
+
+
+def news_facts(gcfg, news):
+    """記事の本文を手元で読み、GLMが雑談の材料になる事実を短いメモにする。
+    本文そのものは手元（Mac mini と Spark のGLM）から外に出さない。Sarashina3.2のAPIに渡るのは、このメモだけ。
+    本文が読めない・見出しと関係ないページだったときは None（その話題は使わない）。"""
+    body = article_text(news["link"])
+    if len(body) < 200:
+        WHY.append(f"本文を読めない: {news['link'][:60]}")
+        return None
+    schema = {"type": "object", "additionalProperties": False, "required": ["ok", "facts"], "properties": {
+        "ok": {"type": "boolean"}, "facts": {"type": "array", "maxItems": 8, "items": {"type": "string"}}}}
+    user = (f"見出し：「{news['title']}」\n\n--- 記事の本文（ページから取り出したもの） ---\n{body}\n\n"
+            "この記事から、ラジオの雑談の材料になる事実を5〜8個、日本語で書き出してください。"
+            "1つ40字以内。本文の文をそのまま写さず、自分の言葉で短くまとめます。本文に書いていないことは書きません。"
+            "数字・固有名詞は本文どおりに。本文が見出しの記事ではない（一覧ページ、ログインや有料会員の案内、エラーなど）ときは ok を false にします。"
+            "JSONで {\"ok\": true, \"facts\": [\"...\", ...]} の形にします。")
+    try:
+        r = ask_glm(gcfg, "あなたは正確な記者です。", user, schema, max_tokens=3000)
+    except Exception as e:
+        WHY.append(f"事実メモに失敗: {e}")
+        return None
+    facts = [re.sub(r"\s+", " ", str(f)).strip() for f in (r.get("facts") or []) if str(f).strip()]
+    if not r.get("ok") or len(facts) < 3:
+        WHY.append(f"記事の本文から事実を拾えない: {news['link'][:60]}")
+        return None
+    return facts[:8]
+
+
 def material(news):
     if news["kind"] == "advent":
         return (f"Qiitaの「Sarashina Advent Calendar 2026」{str(news['day']) + '日目' if news.get('day') else ''}の記事"
@@ -550,7 +687,10 @@ def material(news):
         return (f"題名：{p['title_ja']}（原題：{p['title']}）\n発表：{p['venue']}（{p['date']}）\n"
                 f"ひとことで：{p['summary']}\nポイント：" + " / ".join(p["points"]) +
                 f"\nSarashinaとのつながり：{p['sarashina']}")
-    return f"見出し：「{news['title']}」（{'英語' if news['lang'] == 'en' else '日本語'}のニュース）"
+    head = f"見出し：「{news['title']}」（{'英語' if news['lang'] == 'en' else '日本語'}のニュース）"
+    if news.get("facts"):
+        head += "\n記事の本文から拾った事実（話してよいのはこの範囲）：\n" + "\n".join("- " + f for f in news["facts"])
+    return head
 
 
 OUTLINE_SYSTEM = (
@@ -908,7 +1048,22 @@ def main():
             news = mail_news(state, gcfg, doc, now0, recent)
             if not news:
                 print("お便りもお題もないので、ほかの話題にします。")
-        news = news or pick(state, seen, [k for k in order if k != "mail"], recent)
+        shelves = [k for k in order if k != "mail"]
+        news = news or pick(state, seen, shelves, recent)
+        # ニュースの回は、記事の本文を手元で読んで事実メモにしてから話す。読めない記事は飛ばして次の候補へ
+        for _ in range(8):
+            if not news or news["kind"] not in NEWS_KINDS:
+                break
+            facts = news_facts(gcfg, news) if gcfg else None
+            if facts:
+                news["facts"] = facts
+                break
+            print("本文を読めなかったので、別の話題にします:", news["title"])
+            seen.add(news["key"])
+            state.setdefault("chat_keys", []).append(news["key"])
+            news = pick(state, seen, shelves, recent)
+        if news and news["kind"] in NEWS_KINDS and not news.get("facts"):
+            news = None
         if not news:
             print("話題になる見出しが見つかりませんでした。")
             return

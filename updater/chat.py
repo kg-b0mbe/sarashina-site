@@ -117,20 +117,23 @@ PROGRAM = {
 CHAT_PAGE = "https://kg-b0mbe.github.io/sarashina-site/chat.html"
 
 
-def lineup(hour, month=None):
-    """いまの時刻にいちばん近い（その時刻以前の）枠の並びを返す。12月の10時と20時は、アドベントカレンダーの記事を先に探す。"""
+def lineup(hour, month=None, day=None):
+    """いまの時刻にいちばん近い（その時刻以前の）枠の並びを返す。
+    アドベントカレンダーの期間（12月1日〜25日）だけ、10時と20時はその記事を先に探す。26日からは探さない。"""
     slots = [h for h in sorted(PROGRAM) if h <= hour] or [max(PROGRAM)]
     order = PROGRAM[slots[-1]]
-    if month == 12 and hour in ADVENT_HOURS:
+    if month == 12 and (day or 1) <= ADVENT_LAST_DAY and hour in ADVENT_HOURS:
         order = ["advent"] + [k for k in order if k != "advent"]
     return order
 
 
 # ---- アドベントカレンダー（Qiita）の記事を紹介する回 ----
 # 記事の本文は手元（Mac mini と Spark のGLM・手元のSarashina）だけで読む。APIには送らない（他の人の著作物のため）。
-ADVENT_FEED = os.environ.get("CHAT_ADVENT_FEED", "https://qiita.com/advent-calendar/2026/sarashina/feed")
+ADVENT_FEED = os.environ.get("CHAT_ADVENT_FEED",  # 年は今年（来年12月にカレンダーがあれば、そのまま拾う。なければ何もしない）
+                             f"https://qiita.com/advent-calendar/{dt.datetime.now().year}/sarashina/feed")
 ADVENT_SKIP = [w for w in os.environ.get("CHAT_ADVENT_SKIP", "kg_b0mbe").split(",") if w]  # 自分の記事は紹介しない
 ADVENT_HOURS = (10, 20)
+ADVENT_LAST_DAY = 25  # カレンダーは25日で終わる
 
 
 def article_text(url):
@@ -890,9 +893,9 @@ def main():
         doc = json.loads(CHAT.read_text(encoding="utf-8"))
         state = u.load_state(cfg)
         seen = set(state.get("chat_keys", []))
-        order = [args.slot] + [k for k in ("ai", "local", "light") if k != args.slot] if args.slot \
-            else lineup(dt.datetime.now(u.JST).hour, dt.datetime.now(u.JST).month)
         now0 = dt.datetime.now(u.JST)
+        order = [args.slot] + [k for k in ("ai", "local", "light") if k != args.slot] if args.slot \
+            else lineup(now0.hour, now0.month, now0.day)
         recent_eps = [e for e in doc["episodes"]
                       if (now0 - dt.datetime.strptime(e["at"], "%Y-%m-%d %H:%M").replace(tzinfo=now0.tzinfo)).days < 3]
         recent = [e["news"]["title"] for e in recent_eps]  # かぶり判定は、短くする前の元の見出しで

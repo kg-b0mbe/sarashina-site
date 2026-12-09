@@ -98,6 +98,29 @@ details.group > summary .g-open { font-size: 12px; color: var(--accent); margin-
 details.group[open] > summary .g-open { display: none; }
 details.group > summary .g-pick span::before { content: "・"; color: var(--sub); }
 details.group details.past:last-child { border-bottom: 0; }
+/* 台本ができるまで（担当の図） */
+.flow-lead { font-size: 14px; color: var(--sub); margin: 0 0 12px; }
+.flow { margin: 8px 0 28px; font-size: 14px; }
+.flow .step { display: grid; grid-template-columns: 2.2em 1fr; gap: 0 12px; position: relative; padding-bottom: 18px; }
+.flow .step::before { content: ""; position: absolute; left: 1.1em; top: 2.2em; bottom: 0; border-left: 2px dotted var(--rule); }
+.flow .step:last-child::before { display: none; }
+.flow .num { width: 2.2em; height: 2.2em; border-radius: 50%; background: var(--ink); color: var(--paper); display: flex; align-items: center; justify-content: center; font-family: var(--fude); font-size: 15px; }
+.flow h3 { font-size: 16px; margin: 3px 0 2px; }
+.flow .who { display: inline-block; font-size: 12px; padding: 0 8px; border-radius: 999px; margin: 0 6px 4px 0; border: 1px solid currentColor; line-height: 1.8; }
+.flow .who.glm { color: var(--futaai); }
+.flow .who.api { color: var(--accent); }
+.flow .who.mini { color: var(--hanada); }
+.flow .who.tts { color: var(--aokuchiba); }
+.flow p { margin: 2px 0 6px; }
+.flow .ex { background: rgba(255,255,255,.55); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 12px; font-size: 13px; line-height: 1.8; margin: 4px 0; }
+.flow .ex b { font-weight: 600; color: var(--sub); font-size: 12px; display: block; }
+.flow .ex .s { color: var(--suou); } .flow .ex .n { color: var(--hanada); }
+.flow .lanes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+@media (max-width: 640px) { .flow .lanes { grid-template-columns: 1fr; } }
+.flow .lane { border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; }
+.flow .lane .for { font-size: 12px; color: var(--sub); margin-bottom: 4px; }
+.flow .arrow { color: var(--sub); text-align: center; font-size: 12px; margin: 2px 0; }
+.flow .read { font-size: 13px; color: var(--sub); }
 @media (prefers-reduced-motion: reduce) { .typing { display: none; } }
 </style>
 </head>
@@ -144,11 +167,61 @@ details.group details.past:last-child { border-bottom: 0; }
   <h2 class="sec">これまでの茶話</h2>
   <div id="past"></div>
 
+  <h2 class="sec" id="how">台本ができるまで</h2>
+  <p class="flow-lead">1回の茶話は、五つの段階を通ってできあがります。例は、見出し「代々木公園のイルミネーション、波紋に」の回を想定した作り例です。</p>
+  <div class="flow">
+    <div class="step"><div class="num">一</div><div>
+      <h3>話題を選ぶ</h3>
+      <span class="who mini">Mac mini（プログラム）</span>
+      <p>時刻ごとの番組表にそって、ニュースの見出し・論文手帖・お便り・アドベントカレンダーの記事から1つ選びます。ここではAIは使っていません。</p>
+    </div></div>
+    <div class="step"><div class="num">二</div><div>
+      <h3>あらすじ</h3>
+      <span class="who glm">GLM-5.3-Flash（DGX Spark 2台）</span>
+      <p>番組の構成を決めます。セリフはまだ書かず、20〜24行それぞれについて「だれが・何を言うか」のメモを作ります。つかみ→話題→脱線→戻る→締め、の流れと、どこで笑わせるかもここで決めます。</p>
+      <div class="ex"><b>あらすじの例（メモ）</b>
+        3. さら｜ボケ：イルミって食べものかと早とちり<br>
+        4. しな｜ツッコミ：食べものじゃない、と短く</div>
+    </div></div>
+    <div class="step"><div class="num">三</div><div>
+      <h3>セリフ</h3>
+      <p>メモを、二人が実際に話す言葉にします。話題によって担当が分かれます。</p>
+      <div class="lanes">
+        <div class="lane"><div class="for">論文・AI・お便りの回（正確さが大事）</div>
+          <span class="who api">Sarashina3.2 mini thinking（API）</span>
+          <p>メモから、直接セリフを書きます。</p>
+          <div class="ex"><span class="s">さら：</span>イルミネーションって、かじったら甘いのかな？<br><span class="n">しな：</span>食べものじゃないから！</div>
+        </div>
+        <div class="lane"><div class="for">季節・よもやま・アドベントの回（くだけた楽しさが大事）</div>
+          <span class="who glm">GLM-5.3-Flash</span><span class="who mini">Sarashina2.2-3B（Mac mini）</span>
+          <p>GLMがふつうの文で下書きし、手元のSarashinaが二人の口調に言い直します。</p>
+          <div class="ex"><b>GLMの下書き</b>しな：イルミネーションは食べものではないよ。</div>
+          <div class="arrow">↓ 言い直し</div>
+          <div class="ex"><span class="n">しな：</span>いやいや、食べものじゃないってば〜</div>
+        </div>
+      </div>
+    </div></div>
+    <div class="step"><div class="num">四</div><div>
+      <h3>確かめる</h3>
+      <span class="who glm">GLM-5.3-Flash</span>
+      <p>できたセリフを読み、材料にない数字や出来事を本当のことのように言っていないか、話がかみ合っているかを確かめます。ボケや大げさなたとえは問題にしません。通らなければ、二からやり直します。</p>
+    </div></div>
+    <div class="step"><div class="num">五</div><div>
+      <h3>声にする</h3>
+      <span class="who tts">Sarashina3.2 TTS（API）</span>
+      <p>1行ずつ読み上げの音声にします。さらは明るめの女性の声、しなは男性の声です。</p>
+    </div></div>
+  </div>
+  <p class="read">各回の下の担当欄は、次のように読みます。<br>
+    「あらすじ：GLM-5.3-Flash ／ セリフ：Sarashina3.2」……三の左の作り方<br>
+    「下書き：GLM-5.3-Flash ／ 言い直し：Sarashina」……三の右の作り方<br>
+    「下書きから：Sarashina」……GLMが使えなかったときの予備の作り方。手元のSarashina2.2-3Bが見出しだけを見て一人で書きます（お便りとアドベントの回では使いません）</p>
+
   <p class="note">
     これはAI同士の雑談です。ニュースについては見出しだけを渡していますが、内容が正確とは限りません。事実は必ず元の記事でご確認ください。<br>
     事件・事故・災害・政治などの見出しは、雑談の話題にしないようにしています。<br>
     「声で聴く」は、音声の付いた回ではSarashina3.2 TTS（SB Intuitions）で作った声を流します。音声のない回は、お使いの端末に入っている日本語の音声で読み上げます（声は端末によって変わります）。<br>
-    話の流れ（あらすじ）はDGX Spark 2台で動かしているGLM-5.3-Flash（Z.ai）が組み立て、セリフは話題で担当を分けています。論文とAIの回はSarashina3.2 mini thinking（APIの無償ベータ）が書き、季節と世間話の回はGLMの下書きを、Mac miniで動かしているSarashina2.2-3B-instructがさらとしなの口調に言い直します。各回の下に、その回の担当を書いています。名前は『更級日記』の「更」と「級」から。さらとしなのイラストは、このサイトのためにChatGPTで作ったオリジナルです。
+    だれが何を担当しているかは、上の「台本ができるまで」をご覧ください。Sarashina3.2はSB Intuitionsの「Sarashinaサービス」（無償ベータ）のAPIで使っています。名前は『更級日記』の「更」と「級」から。さらとしなのイラストは、このサイトのためにChatGPTで作ったオリジナルです。
   </p>
 </main>
 <!--FOOTER-->
@@ -242,26 +315,31 @@ details.group details.past:last-child { border-bottom: 0; }
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(ep.at || '');
     return m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : new Date(0);
   }
-  function groupOf(d, weekStart) {
+  var WD = ['日', '月', '火', '水', '木', '金', '土'];
+  function groupOf(d, weekStart, today) {
     var day = 86400000;
-    if (d >= weekStart) return { key: 'w0', label: '今週' };
+    if (d >= today) return { key: 'd0', label: 'きょう' };
+    if (d >= weekStart) {
+      var y = new Date(today - day);
+      return { key: 'd' + d.getTime(), label: (d.getTime() === y.getTime() ? 'きのう' : (d.getMonth() + 1) + '月' + d.getDate() + '日') + '（' + WD[d.getDay()] + '）', day: true };
+    }
     if (d >= new Date(weekStart - 7 * day)) return { key: 'w1', label: '先週' };
     if (d >= new Date(weekStart - 14 * day)) return { key: 'w2', label: '先々週' };
     return { key: 'm' + d.getFullYear() + '-' + (d.getMonth() + 1), label: d.getFullYear() + '年' + (d.getMonth() + 1) + '月' };
   }
   function md(d) { return (d.getMonth() + 1) + '/' + d.getDate(); }
   function groupCard(g, items) {
-    var counts = {}, order = ['論文のはなし', 'AIのはなし', '季節のはなし', 'よもやま', '海外のよもやま'];
+    var counts = {}, order = ['論文のはなし', 'AIのはなし', 'お便りコーナー', 'アドベントカレンダー', '季節のはなし', 'よもやま', '海外のよもやま'];
     items.forEach(function (x) { var t = tagOf(x.ep); counts[t] = (counts[t] || 0) + 1; });
     var meta = order.filter(function (t) { return counts[t]; }).map(function (t) { return t.replace('のはなし', '') + ' ' + counts[t]; }).join('　');
     // 見どころ：論文とAIの回を優先して3つ
     var picks = items.slice().sort(function (a, b) {
-      var r = function (x) { return x.ep.news.kind === 'paper' ? 0 : x.ep.news.kind === 'ai' ? 1 : 2; };
+      var r = function (x) { var k = x.ep.news.kind; return k === 'paper' ? 0 : k === 'ai' ? 1 : k === 'advent' ? 2 : k === 'mail' ? 3 : 4; };
       return r(a) - r(b);
     }).slice(0, 3);
     var first = atOf(items[items.length - 1].ep), last = atOf(items[0].ep);
     return '<details class="group"><summary><span class="g-label">' + esc(g.label) + '</span>' +
-      '<span class="g-range">' + md(first) + '〜' + md(last) + '</span>' +
+      (g.day ? '' : '<span class="g-range">' + md(first) + '〜' + md(last) + '</span>') +
       '<span class="g-meta">' + items.length + '回　' + esc(meta) + '</span>' +
       '<span class="g-pick">' + picks.map(function (x) { return '<span>' + esc(titleOf(x.ep)) + '</span>'; }).join('<br>') + '</span>' +
       '<span class="g-open">ぜんぶ見る</span></summary>' +
@@ -271,14 +349,15 @@ details.group details.past:last-child { border-bottom: 0; }
     pastEps = eps;
     var now = new Date(), wd = (now.getDay() + 6) % 7;  // 月曜はじまり
     var weekStart = new Date(now.getFullYear(), now.getMonth(), now.getDate() - wd);
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     var groups = [], byKey = {};
     eps.forEach(function (ep, i) {
-      var g = groupOf(atOf(ep), weekStart);
+      var g = groupOf(atOf(ep), weekStart, today);
       if (!byKey[g.key]) { byKey[g.key] = { g: g, items: [] }; groups.push(byKey[g.key]); }
       byKey[g.key].items.push({ ep: ep, i: i });
     });
     document.getElementById('past').innerHTML = groups.map(function (x) {
-      return x.g.key === 'w0' ? x.items.map(function (y) { return pastHtml(y.ep, y.i); }).join('') : groupCard(x.g, x.items);
+      return x.g.key === 'd0' ? x.items.map(function (y) { return pastHtml(y.ep, y.i); }).join('') : groupCard(x.g, x.items);
     }).join('') || '<p class="empty">まだありません。</p>';
   }
   function render(eps, animate) {

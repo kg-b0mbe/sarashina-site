@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "field_notes": {
     "released": "HFで公開されたモデルはHugging Faceのリポジトリ作成日（UTC）。API提供モデルは公式発表の提供開始日。",
     "spark": "DGX Spark（128GBユニファイドメモリ）で動かせるかの目安。ok=そのまま動く / quant=量子化すれば動く見込み / no=現実的でない / api=APIのみ。実測ではなく目安。",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -554,6 +554,72 @@
       "summary": "中国企業ZhipuがオープンソースのAIモデル「GLM-5.3」を発表。このモデルは、Anthropicの制限付きモデルを脆弱性検出において上回ったとBigGoファイナンスが伝えている。",
       "sources": [
         "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVmxwZXpVc21OSUx4aVl0STNnS254cW80b1hTVHhhNjlEblYySUlzZ3FpZnVzeEpPeE9oTThadTZ1ZlZGUnFKRVFOODdsNEMxbnBMV3dVOGZnOVVrZlJXd2ZOQmZveDJENUQzREpHMGQ2bnF0?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "date": "2026-10-01",
+      "company": "openai",
+      "title": "OpenAI、新AIモデル「GPT-6.1 Sol」発表",
+      "summary": "OpenAIが高コスト効率の新AIモデル「GPT-6.1 Sol」を発表。Astraに迫る性能を5分の1の価格で提供し、注目を集めている。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRSnVMNXZiSERZVE5oYno1aW9SOTY0eFdJUTB5bW1Lck5wY3RMX3FqUkttOXdQNVVRQkxnVXpocHY0M2NubnV3ckIxLVFXN3M1c0k3YWNXUXlWUTRpOXF1eEtmR0Q?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gemini-3-5-pro",
+      "date": "2026-07-06",
+      "company": "google",
+      "title": "Gemini 3.5 Pro発表延期",
+      "summary": "グーグルがGemini 3.5 Proの発表を7月17日に延期し、アーキテクチャを完全再構築すると発表",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yZWZ4bmVMRE9IMWxFblVZOEQ5S09FWGplUkpaaVVuSjdCYzJzTlVKaHUxT3FlTUlhYmtyWUE4WFh2ejRoZ1R0R19Ld2hRbk5FMEJUREExTXFTVTlLaEVFZUpxeXc3TWZUVG9EUkYyQTJvY3Fj?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "deepseek-v3-2",
+      "date": "2025-12-04",
+      "company": "deepseek",
+      "title": "DeepSeek-V3.2 発表",
+      "summary": "中国DeepSeekがエージェント向け推論ファーストモデルとしてGPT-5級と評価される「DeepSeek-V3.2」をオープンウェイト公開。また、Gemini 3.0 Pro並みの性能を持つ「Speciale」も同時発表。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FZbmNvblN5YUpzUDRiWkdpWGlKbnhVNlJPdEZocHh0M0JfUGF3U2FOd1Nsa3lxNENpZlVsajdNOTJYY0pjR2hGcWl6c09UM09rZGwtYUtqdlhPU3VndmtWSjVYMzBxTENRY05JcXBKMk1MZGwyX1BzV1QtU2JSYUtRWkdZRllFc3c?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen-3-8",
+      "date": "2026-08-03",
+      "company": "alibaba",
+      "title": "アリババ、最新モデル「Qwen 3.8-Max」公開",
+      "summary": "アリババが中国AIの躍進を象徴する最新モデル「Qwen 3.8-Max」を公開したことを伝える記事",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE43MmJSNVFaUmNkZ2p5Q2pENTZkU3NEeVJBZmZSU3Fqc2VfMHlKS05fQ1QyYWlDNjhpbUp3d2ZEUWM1cU92M0pFM2JEUTBEOVpVWFRzUGNFTUtQU1AtMjM0bWU3YTNVS3BJN0NyLWV1alYwMkxrRGZF?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "kimi-k2-5",
+      "date": "2026-01-29",
+      "company": "moonshot",
+      "title": "Moonshot AI「Kimi K2.5」発表",
+      "summary": "Moonshot AIがオープンソース推論モデル「Kimi K2.5」を公開された。中国AIテックによるオープンソースモデルの相次ぎ発表の一つ。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUWUzOVAtdllSYnFWeEt6TWMxMnA5cGhKakppT0lLaVNwdHNpa2tvOERmVmJIODZjM2JkOWxlSVRFY0ZlTjY2VmNGaUJMWEdudF9ZdUE2NEVMUDJxYVI4OENyNTdoYWRQYWFFR3hfeTA1UDhzYU81SzRybng0ODRLREdjM1pjY191UXhtVEJ4d0NQdjVRcFJB?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "glm-5-5",
+      "date": "2026-10-06",
+      "company": "zhipu",
+      "title": "GLM-5.5の発表",
+      "summary": "GLM-5.5というAIモデルがPasquale Pillitteriによってリークされ、Mythos 5.1とGPT-6 Astraを上回る性能が主張されている",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1obGg3RkNKOGJuUDJVSWlOX2pOT1M0UEZCdzRlc3lhbXdDRG45Q3BBSEFqeV9FZ01MVHdXOGUwbGlEUjYwVlVPVWVIdkx2VzBYdDQ4MXpsUUhERV9DVGtpcG1INEM3ZVlfcy1Sa3NyM09qSWNjRzA5TzZ3?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

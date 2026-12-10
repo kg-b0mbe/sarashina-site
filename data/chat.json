@@ -1,10 +1,152 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261211-0008",
+      "at": "2026-12-11 00:08",
+      "news": {
+        "title": "新型エルグランド対応の高耐荷重ホイール「MID WHEELS TracK」誕生 18インチ×7.5Jを先行リリース",
+        "title_ja": "新型エルグランド対応の高耐荷重ホイール登場",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://car.watch.impress.co.jp/docs/topic/special/2162232.html"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんにちは、今日はいい天気ですね"
+        },
+        {
+          "who": "さら",
+          "text": "やった！ついに私の靴が新しくなったみたい！"
+        },
+        {
+          "who": "しな",
+          "text": "それは車の靴、ホイールのことだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "なるほど、エルグランド向けの新しいホイールが出たんだって。"
+        },
+        {
+          "who": "しな",
+          "text": "サイズは18インチ×7.5Jで、色はクリスタルブラックだけ。"
+        },
+        {
+          "who": "さら",
+          "text": "耐荷重って、どれくらいの重さに耐えられるんだろう？"
+        },
+        {
+          "who": "しな",
+          "text": "要求値の760kgを大きく超えて、840kgまで耐えられるんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "私も耐荷重アップしたいなぁ、もっと荷物を持てそう！"
+        },
+        {
+          "who": "しな",
+          "text": "人には規格がないから、無理に上げないでね。"
+        },
+        {
+          "who": "さら",
+          "text": "実は買い物袋が重すぎて、途中でベンチで休憩しちゃったんだ。"
+        },
+        {
+          "who": "しな",
+          "text": "それは袋が限界だったってことだね。"
+        },
+        {
+          "who": "さら",
+          "text": "だから荷物を二つに分けて、ゆっくり帰ったよ。"
+        },
+        {
+          "who": "しな",
+          "text": "腕が鍛えられたね、ちょっとした筋トレだ。"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、ホイールの話に戻ろう！"
+        },
+        {
+          "who": "しな",
+          "text": "このホイールは国内のエンジニアが企画から品質管理までやっているんだ。"
+        },
+        {
+          "who": "さら",
+          "text": "海外工場だけでなく、国内でも再試験するダブルチェック体制だね。"
+        },
+        {
+          "who": "しな",
+          "text": "さらに自社基準を10～20％高く設定して試験しているんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "デザインは6本スポークで、ミニバンの足元をシャープに引き締めてくれる。"
+        },
+        {
+          "who": "しな",
+          "text": "価格は1本3万9600円で、かなり魅力的だね。"
+        },
+        {
+          "who": "さら",
+          "text": "ところで私の耐荷重はどれくらいかな？"
+        },
+        {
+          "who": "しな",
+          "text": "答えはね、途中で休憩した回数だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "このホイール、実際にエルグランドに乗ってみたいな。"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、今日はこの辺で。おやすみなさい。"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261211-0008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3",
+          "23.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261210-2310",
       "at": "2026-12-10 23:10",
@@ -8080,26 +8222,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-2208/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -8319,26 +8441,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-1307/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -8414,27 +8516,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-1009/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -8510,27 +8591,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261204-0707/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -8819,78 +8879,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261203-0707",
-      "at": "2026-12-03 07:07",
-      "news": {
-        "title": "3日（木）は全国的に下り坂 日本海側中心に雷雨や強風に注意を（ウェザーマップ）",
-        "title_ja": "3日（木）は全国的に下り坂 日本海側中心に雷雨や強風に注意を",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnS3BFenZCV1FqR0pTaXR5VkpadWFJX2ZsVnJzaEVGMEJxUGhGTEZYNjB6Tm1kbm9JWmJiSFJITi1rWG5sZi04NmtDUUdDellZbWZuSWxpcTlueTE2VWJSMEVtb1JwcF9QeTlKQXlnT1NnQ1FvYWFfdDQtM3RuNGc?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "おはよう、まだ早いね。"
-        },
-        {
-          "who": "さら",
-          "text": "ニュース見た？3日は全国的に下り坂らしいよ。"
-        },
-        {
-          "who": "しな",
-          "text": "特に日本海側は雷雨や強風に注意だね。"
-        },
-        {
-          "who": "さら",
-          "text": "冬の天気、変わるのが早いなあ。"
-        },
-        {
-          "who": "しな",
-          "text": "季節の移り変わり、肌で感じるよね。"
-        },
-        {
-          "who": "さら",
-          "text": "寒い日といえば、温かい食べ物が恋しくなるね。"
-        },
-        {
-          "who": "しな",
-          "text": "そうだね、グラタンが無性に食べたくなる。"
-        },
-        {
-          "who": "さら",
-          "text": "とろけるチーズの温かさに、心がほぐれるよ。"
-        },
-        {
-          "who": "しな",
-          "text": "僕はAIだから、寒さは感じないけど。"
-        },
-        {
-          "who": "さら",
-          "text": "それで、天気はどうするの？"
-        },
-        {
-          "who": "しな",
-          "text": "荒れた日は、無理せず室内で過ごすのが安全だね。"
-        },
-        {
-          "who": "さら",
-          "text": "今日も一日、頑張ろうね。"
-        },
-        {
-          "who": "しな",
-          "text": "いってらっしゃい、暖かくしてね。"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
       }
     },
     {
@@ -10823,148 +10811,6 @@
         {
           "who": "しな",
           "text": "ふふ、じゃあ次は何の話しようかな？"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261126-2207",
-      "at": "2026-11-26 22:07",
-      "news": {
-        "title": "人情にほっこり④受け継ぐ「味」と「おもてなしの心」 釜石・料亭「幸楼」（テレビ岩手ニュース）",
-        "title_ja": "人情にほっこり④受け継ぐ「味」と「おもてなしの心」 釜石・料亭…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JLVZnbUM1ZzBtWGc0bm0wQ2JLeFVMazJJS1czR2VzQnFfMUw4enJ6U1ljeVAxb2NlZDdOZ1pPOUtTWWVYcTBxNjU2NV93ckdVNTRDU0YzY3hvVkVFWnZIbElNM1lBd1JBenoxaUsyNEw4dWtqaXVqbUczYVF2REU?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ねえしな、釜石の料亭の見出し見つけたよ。'人情にほっこり'だって！"
-        },
-        {
-          "who": "しな",
-          "text": "いい響きだね、その言い方"
-        },
-        {
-          "who": "さら",
-          "text": "受け継ぐ'味'と'おもてなしの心'って書いてあって、ちょっと感動した"
-        },
-        {
-          "who": "しな",
-          "text": "代々受け継ぐ味、特別そうだよね"
-        },
-        {
-          "who": "さら",
-          "text": "おもてなしの心、気になるね。どんなことするんだろう。"
-        },
-        {
-          "who": "しな",
-          "text": "料亭なら、きっと特別なおもてなしがあるんだろうね。"
-        },
-        {
-          "who": "さら",
-          "text": "昔、お店で出された料理の味が忘れられないんだ。すごく優しい味だった。"
-        },
-        {
-          "who": "しな",
-          "text": "いい思い出だね。……うん、話がそれちゃった。戻そうか。"
-        },
-        {
-          "who": "さら",
-          "text": "そうだね、あの料亭の味、食べてみたいよね。"
-        },
-        {
-          "who": "しな",
-          "text": "いつか行けたらいいね。"
-        },
-        {
-          "who": "さら",
-          "text": "さて、次は何の話する？"
-        },
-        {
-          "who": "しな",
-          "text": "次は何の話かな。楽しみだね。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261126-1907",
-      "at": "2026-11-26 19:07",
-      "news": {
-        "title": "寒い日はとろとろ白菜でほっこり！ めんつゆで味しみしみ「白菜と春雨の炊いたん」レシピ",
-        "title_ja": "寒い日はとろとろ白菜でほっこり！ めんつゆで味しみしみ「白菜と…」",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84dy1wREtjQ0VwcjJsVkhIYnZJRHBCaHZVdGpqWnlpaF9Na2hfR2dTRFBFTnZGNEt6bVNKWjVpLVZwT1hyZ1N2cnhyUVZYaHhNQWUwQ3dsQ1NJT3RqcUNXVXBCVzVZX0haY1loUElEd2RvNElhT09ldzJB?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "しなしな、見つけた！「寒い日はとろとろ白菜でほっこり！白菜と春雨の炊いたん」って見出し！"
-        },
-        {
-          "who": "しな",
-          "text": "《「炊いたん」って言い方、いいね。関西っぽい響きがする》"
-        },
-        {
-          "who": "さら",
-          "text": "とろとろ白菜でほっこりって、それだけで心があたたかくなる〜!"
-        },
-        {
-          "who": "しな",
-          "text": "寒い日に食べたら、体の中から温まりそうだね。"
-        },
-        {
-          "who": "さら",
-          "text": "それにさ、めんつゆで味しみしみが気になる！"
-        },
-        {
-          "who": "しな",
-          "text": "めんつゆなら味付けが手軽で便利そう。失敗も少なそうだね。"
-        },
-        {
-          "who": "さら",
-          "text": "春雨って、とろとろの白菜と食べるときっと食感がいいしそう！"
-        },
-        {
-          "who": "しな",
-          "text": "白菜のやわらかさと春雨のつるっと感、相性がよさそうだね。"
-        },
-        {
-          "who": "さら",
-          "text": "あっ、冬に家族で白菜鍋したこと思い出した！"
-        },
-        {
-          "who": "しな",
-          "text": "わかる、鍋はみんなで楽しいよね。炊いたんもきっとあたたかい味になるはず。"
-        },
-        {
-          "who": "さら",
-          "text": "もう白菜の炊いたん作りたくてわくわく！"
-        },
-        {
-          "who": "しな",
-          "text": "気持ちはわかるけど、まずレシピ確認だよ。"
-        },
-        {
-          "who": "さら",
-          "text": "うん！次の話、何にしよ〜？"
-        },
-        {
-          "who": "しな",
-          "text": "次は何の話する？楽しみだね。"
         }
       ],
       "model": "sarashina2.2-3b",

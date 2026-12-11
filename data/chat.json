@@ -1,10 +1,157 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261212-0807",
+      "at": "2026-12-12 08:07",
+      "news": {
+        "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+        "title_ja": "FANZAが成人向けAI画像サービス開始",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "ai",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "おはよう、今朝のお茶はどう？"
+        },
+        {
+          "who": "さら",
+          "text": "ねえ、AIに自分の似顔絵描いてもらおうかな"
+        },
+        {
+          "who": "しな",
+          "text": "朝から何言ってんの、仕事行く前に"
+        },
+        {
+          "who": "さら",
+          "text": "実はFANZAでAI画像生成サービスが始まったんだって"
+        },
+        {
+          "who": "しな",
+          "text": "かんたんモードならAIと会話しながら作れるんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "それならAIとおしゃべりして友達になれそう"
+        },
+        {
+          "who": "しな",
+          "text": "友達じゃなくて絵を作る機能だから"
+        },
+        {
+          "who": "さら",
+          "text": "絵の雰囲気とか選べるのかな？"
+        },
+        {
+          "who": "しな",
+          "text": "画風や色調に合わせてモデルが選べるんだ"
+        },
+        {
+          "who": "さら",
+          "text": "色調を『夕暮れ』にしたいんだけど"
+        },
+        {
+          "who": "しな",
+          "text": "夕暮れは気分でしょ、色調じゃない"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば昔AIに似顔絵頼んだことあるんだ"
+        },
+        {
+          "who": "しな",
+          "text": "それでどうなったの？"
+        },
+        {
+          "who": "さら",
+          "text": "出来上がったのが猫っぽかったんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "さらの顔が猫っぽいだけじゃない？"
+        },
+        {
+          "who": "さら",
+          "text": "AIが『猫っぽい』って認めたんだから"
+        },
+        {
+          "who": "しな",
+          "text": "AIはそんなこと言ってないよ"
+        },
+        {
+          "who": "しな",
+          "text": "話を戻すと"
+        },
+        {
+          "who": "しな",
+          "text": "生成した画像は審査を経て公開できて、有料だよ"
+        },
+        {
+          "who": "さら",
+          "text": "学習データは大丈夫なのかな？"
+        },
+        {
+          "who": "しな",
+          "text": "配信中の作品は使わない方針だって"
+        },
+        {
+          "who": "さら",
+          "text": "なら猫の似顔絵でも大丈夫だね"
+        },
+        {
+          "who": "しな",
+          "text": "意味がわからないよ"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、今日もいい一日をね"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261212-0807/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3",
+          "23.mp3",
+          "24.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261211-1408",
       "at": "2026-12-11 14:08",
@@ -9335,26 +9482,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-2208/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -9427,26 +9554,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1907/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -9518,26 +9625,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1608/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -9610,26 +9697,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261205-1308/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -10133,81 +10200,6 @@
         {
           "who": "しな",
           "text": "本を借りるついでに、試してみたいね。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261204-0707",
-      "at": "2026-12-04 07:07",
-      "news": {
-        "title": "全国的に12月9日頃から「この時期としては10年に一度程度しか起きないような著しい高温」に 一方で北海道では「この時期としては10年に一度程度しか起きないような著しい低温」に 気象庁が「早期天候情報」発表【北海道・関東甲信・北陸・東海・近畿・中国・四国・",
-        "title_ja": "全国的に12月9日頃から「この時期としては10年に一度程度しか…」",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMGF4MjRkWEFWeDBLcEcwSFZNbmdhcF84SkRzQlgtTDI5MjRwWnpmUWpMTVVUZHAyaVN1c2wwWVo0OWFTODdteE5YQUJyVWlKaF9CaGlSTQ?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "朝7時になったね、さら。今日も茶話、始めましょう。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、おはよう！今日も元気にいこうね、しな。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、そうそう、気象庁が早期天候情報を出したって。"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、全国は高温、北海道は低温なんだって。"
-        },
-        {
-          "who": "さら",
-          "text": "えっ、同じ国なのに温度差すごくない？同じ日本なのに、北と南でこんなに違うなんてびっくり！"
-        },
-        {
-          "who": "しな",
-          "text": "しかも10年に一度級の珍しさらしいよ。"
-        },
-        {
-          "who": "さら",
-          "text": "寒暖差で季節の移り変わり、しみじみ感じるね。気温の変化で、もう秋が近づいてる気がする。"
-        },
-        {
-          "who": "さら",
-          "text": "寒い日と暖かい日で、食べるものも変わるよね。寒い日は鍋物がおいしいし、暖かい日は冷たいアイスも食べたい！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、今日は鯛焼きの話でもしようか。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、鯛焼きって、尾っぽまで食べる派？"
-        },
-        {
-          "who": "しな",
-          "text": "そこは好みが分かれるところだね。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、そうそう、話を天気に戻そう。"
-        },
-        {
-          "who": "しな",
-          "text": "うん、気温差で風邪ひかないようにね。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、今日も元気に一日過ごすよ！"
         }
       ],
       "model": "sarashina2.2-3b",
@@ -12154,110 +12146,6 @@
         {
           "who": "しな",
           "text": "そうだね、まずはAIで何ができるかを勉強してみようか。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261127-2207",
-      "at": "2026-11-27 22:07",
-      "news": {
-        "title": "プロ野球選手が名門校の入学後に直面した「残酷な現実」",
-        "title_ja": "プロ野球選手が名門校の入学後に直面した「残酷な現実」",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80bVlNWDlqS0M4ZUhDWkxVbXNoLTF5SmJqRlN6OVNQRUNqZmJBcXhzbGtjR1plUUpTWHlQZlZSWVZVZ0F4dVdMUEVqcGc?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ねえ、しな。プロ野球選手が名門校に入学した後の話、知ってる？"
-        },
-        {
-          "who": "しな",
-          "text": "うん、headline_jaにあったね。どんな現実に直面したのか気になるね"
-        },
-        {
-          "who": "さら",
-          "text": "うん、うん。きっと厳しい練習とか、競争とか、いろいろあるんだろうね"
-        },
-        {
-          "who": "しな",
-          "text": "そうだね。でも、きっとその経験は将来に役立つはず"
-        },
-        {
-          "who": "さら",
-          "text": "だよね。私も新しいこと始めたとき、最初は苦労したもん"
-        },
-        {
-          "who": "しな",
-          "text": "うん、そうだね。お互い頑張ろう！"
-        },
-        {
-          "who": "さら",
-          "text": "うん、次はどんな話題いこうか？スポーツニュースとかどう？"
-        },
-        {
-          "who": "しな",
-          "text": "いいね、スポーツの話もっとしよう！"
-        },
-        {
-          "who": "さら",
-          "text": "（次は選手の記録更新の話とかどうかな？楽しみだね！）"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261127-1907",
-      "at": "2026-11-27 19:07",
-      "news": {
-        "title": "イルミネーション！（神川町イルミネーション実行委員会）",
-        "title_ja": "イルミネーション！（神川町イルミネーション実行委員会）",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1icjlKQlRtMUl2c1N2UWpuVUM1MXpOLVNJbXM3YkhVNlRNOVRfS1AtNFVUTzJQemxZR0xFczNLcmJjT2FHbVZxdkMyeHRmTmJDcEZ3OTRRQk13ejRYR2NMT011el9XVkg2Y2dSZl9hQWx0bWQyZWpIVA?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ねえ、しな！神川町でイルミネーション開催だって！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、楽しそうだね。どんな飾りつけなんだろう？"
-        },
-        {
-          "who": "さら",
-          "text": "ツリーとかトンネルとか、 lots of 光らしいよ！"
-        },
-        {
-          "who": "しな",
-          "text": "行きたいね、冬のデートにぴったりかも。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、友達とピクニックしながら見るのも良いよね！"
-        },
-        {
-          "who": "しな",
-          "text": "いろいろ計画するの、楽しいよね。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、じゃあまずは日程チェックしよ！"
-        },
-        {
-          "who": "しな",
-          "text": "そうだね、楽しみだね！"
         }
       ],
       "model": "sarashina2.2-3b",

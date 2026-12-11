@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -620,6 +620,61 @@
       "summary": "GLM-5.5というAIモデルがPasquale Pillitteriによってリークされ、Mythos 5.1とGPT-6 Astraを上回る性能が主張されている",
       "sources": [
         "https://news.google.com/rss/articles/CBMiekFVX3lxTE1obGg3RkNKOGJuUDJVSWlOX2pOT1M0UEZCdzRlc3lhbXdDRG45Q3BBSEFqeV9FZ01MVHdXOGUwbGlEUjYwVlVPVWVIdkx2VzBYdDQ4MXpsUUhERV9DVGtpcG1INEM3ZVlfcy1Sa3NyM09qSWNjRzA5TzZ3?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "date": "2026-12-12",
+      "company": "openai",
+      "title": "OpenAIが「GPT-6.3 Astra」発表",
+      "summary": "OpenAIがAIモデル「GPT-6.3 Astra」を発表したことを伝える記事。アルトマンCEOが「我々は復活した」と宣言したことがポイント。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycm0wU1BNQjE2UEhDTFhCT29JR3RIUU1nOUV2S2hYWmdQRnlTTi1iRTVyMWYwWHlRbTh4clNvRWxwWVZKQmFrYk92aThUUHh1Z0ZvMXRqQkVpWklsSzVPQ0hFRFA3dmwwSWdCRnFBSFhpUlJjNVhlRHZLYk50YUE?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "date": "2026-09-23",
+      "company": "anthropic",
+      "title": "Anthropicが「Claude Opus 5.5」を発表",
+      "summary": "AnthropicがAIモデル「Claude Opus 5.5」を発表。Opus 5と比較してコスト40％減、30％以上高速化し、コーディング性能も向上",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NOWt3UWhiX01xSFBXWFFxWEM3LVhGTVVNaTFOZEtOVnZZejBYTkY3c1BHT1ZPc3ljc1VIV09GQjdzaTZVajEzbm1BUFdJZmFKdlJOcXlXQmFwOXkyWTFYOA?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gemini-3-7-flash",
+      "date": "2026-08-14",
+      "company": "google",
+      "title": "Google、「Gemini 3.7 Flash」を発表",
+      "summary": "GoogleがAIモデル「Gemini 3.7 Flash」をわずか3週間で発表、性能アップと年末までの半額提供を告知",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ydUVLQVJtcjJkX2xmY0ppOFZQVl9FRFhSTWEyS242ZG1vYmlaREVkLW55OGJTTzVNV1R2UTFFLWVmU21KUVNKeEkxZXNBM1JmSENLYW81QzdWSmJZaDhJd0hwNXFrdUlF?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "deepseek-v3-1",
+      "date": "2025-08-28",
+      "company": "deepseek",
+      "title": "新AIモデル「DeepSeek-V3.1」登場",
+      "summary": "8400億トークンで強化された思考と即答を両搭載する新しいAIモデル。より長い文章に対応。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE8tT1MxUUhDVURFUlZhdXFJNTM3Mm5STFpia2tSZFgteXJFTFpPSGRzVDdNV25oMGFudXZ1VUtCWHNCTC15UmtHaU1QUmdvZGpHWGpueTFKWHVFdG9QTEUzcElIckxlV2hWQzJrWjhrbWF0Zw?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen3-7",
+      "date": "2026-05-21",
+      "company": "alibaba",
+      "title": "Alibabaが「Qwen3.7-Max」を発表",
+      "summary": "AlibabaがAIエージェント向け新モデル「Qwen3.7-Max」を発表、35時間の自律作業と1000回超のツール呼び出しに対応",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93R1lrUDhGY1k0czE0ZXJSazR3MnRlOW16Njk4cnZ2S1JIcmlFQkduVkh5bHJpSDlwaXRBS3JYT1lvdjNpLU5uanowNlVGRU1lSWoxLUd6UQ?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

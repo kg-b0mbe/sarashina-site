@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-12",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/11/110009",
+      "date": "2026-12-11",
+      "title": "情シスがSarashinaで問い合わせ対応の満足度を測ってみた",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": null
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/08/000449",
       "date": "2026-12-08",

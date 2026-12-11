@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-12",
   "field_notes": {
     "topic": "pretraining=事前学習・モデル設計 / evaluation=評価・ベンチマーク / speech=音声 / dialogue=対話 / trust=安全・信頼",
     "authors_note": "SB Intuitions所属（発表時）の著者を含む論文だけを載せる。",
@@ -325,6 +325,32 @@
       "sources": [
         "https://aclanthology.org/2025.coling-main.369.pdf"
       ]
+    },
+    {
+      "id": "arxiv-2304.13913",
+      "title": "Anabelian properties of infinite algebraic extensions of finite fields",
+      "title_ja": "有限体上の無限代数拡大体における楕円曲線のアナービアン性質",
+      "authors": [
+        "Takahiro Murotani"
+      ],
+      "venue": "arXiv",
+      "date": "2023-04",
+      "topic": "evaluation",
+      "summary": "有限体上の楕円曲線に対するGrothendieck予想を肯定的に解決したTamagawaとMochizukiの研究を基礎に、無限代数拡大体上の楕円曲線に関するアナービアン幾何学の一般化と条件を提示した研究。",
+      "points": [
+        "TamagawaとSarashinaによる有限体上の代数拡大体における楕円曲線のGrothendieck予想の弱版を一般化。",
+        "無限代数拡大体上の楕円曲線におけるアナービアン幾何学の条件を提示。",
+        "有限体上の代数拡大体の絶対ガロア群に関する条件から、それらの代数拡大体がKummer-faithfulであることの十分条件を証明。"
+      ],
+      "sarashina": "要旨からは読み取れない",
+      "models": [],
+      "links": {
+        "paper": "https://arxiv.org/abs/2304.13913"
+      },
+      "sources": [
+        "https://arxiv.org/abs/2304.13913"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ]
 }

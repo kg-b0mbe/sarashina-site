@@ -1,10 +1,147 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261213-0008",
+      "at": "2026-12-13 00:08",
+      "news": {
+        "title": "中国が「長征4号乙」を2日連続で打ち上げ　「遥感56号」6機と「高分7号02星」を軌道投入",
+        "title_ja": "中国が2日連続で衛星打ち上げ",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://sorae.info/ssn/20261212-yaogan-56-gaofen-7-02.html"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんばんは、今は夜の静けさが心地よいね"
+        },
+        {
+          "who": "さら",
+          "text": "連続打ち上げって、もしかして連続ドラマのこと？"
+        },
+        {
+          "who": "しな",
+          "text": "いや、ロケットの話だよ、連続打ち上げは連続発射のこと"
+        },
+        {
+          "who": "さら",
+          "text": "なるほど、中国が12月に2日連続でロケットを飛ばしたんだね"
+        },
+        {
+          "who": "しな",
+          "text": "そう、10日と11日に別々の基地から打ち上げたんだ"
+        },
+        {
+          "who": "さら",
+          "text": "え、一回のロケットで6機も乗せられるの？"
+        },
+        {
+          "who": "しな",
+          "text": "10日は遥感56号の6機を一度に投入したんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "そういえば、私も二日連続で同じ夢を見たんだ"
+        },
+        {
+          "who": "しな",
+          "text": "夢の連続はちょっと意味が違うけど、面白いね"
+        },
+        {
+          "who": "さら",
+          "text": "続きが見たくて、昨日は早めに寝ちゃったんだ"
+        },
+        {
+          "who": "しな",
+          "text": "それはただの早寝だね、でも夢は楽しいよね"
+        },
+        {
+          "who": "さら",
+          "text": "うんうん、話を戻すと、次の日はどうなったの？"
+        },
+        {
+          "who": "しな",
+          "text": "11日は太原から高分7号02星を軌道に乗せたんだ"
+        },
+        {
+          "who": "さら",
+          "text": "立体測図って、立体視の本みたいなもの？"
+        },
+        {
+          "who": "しな",
+          "text": "違うよ、立体地図を作るための衛星なんだ"
+        },
+        {
+          "who": "しな",
+          "text": "2019年に初号機が上がり、今回で2機体制になったんだ"
+        },
+        {
+          "who": "さら",
+          "text": "二人で協力して地図を作るんだね、すごい"
+        },
+        {
+          "who": "しな",
+          "text": "でも地図があっても、私はまだ迷子になるかも"
+        },
+        {
+          "who": "さら",
+          "text": "じゃあ打ち上げは続編ってことかな？"
+        },
+        {
+          "who": "しな",
+          "text": "続編じゃなくて、普通の打ち上げだよ"
+        },
+        {
+          "who": "さら",
+          "text": "頑張れ、宇宙へ！"
+        },
+        {
+          "who": "しな",
+          "text": "それじゃ、おやすみなさい"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261212-2310",
       "at": "2026-12-12 23:10",
@@ -10944,25 +11081,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-2307/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11034,26 +11152,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-2207/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11132,27 +11230,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-2107/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11300,27 +11377,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1607/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11397,27 +11453,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1307/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11493,27 +11528,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-1008/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -11589,27 +11603,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261206-0707/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -14125,94 +14118,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261128-2207",
-      "at": "2026-11-28 22:07",
-      "news": {
-        "title": "今夜の星空：今週見られる天文現象",
-        "title_ja": "今夜の星空：今週見られる天文現象",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySV9tdzRkSG5TRTZZMFd6a3dQLUlSeDZJdE4tMGhzcmlQd1lwaE1pQXFDMW9paGUyM01RdGFBaXVEQUx5ZkJMd3dMZ2d4aWtRblVnVWtleGhkVFE2?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "ね、しな。今夜の星空、どんなfascinatingな現象が見られるか知ってる？"
-        },
-        {
-          "who": "しな",
-          "text": "うん、月と木星が接近するらしいよ。観察しやすいね"
-        },
-        {
-          "who": "さら",
-          "text": "へえ、木星ってあの大きい星？どんな風見えるの？"
-        },
-        {
-          "who": "しな",
-          "text": "木星は明るく輝くから、すぐにわかるよ。月と一緒に観察すれば、楽しさ倍増！"
-        },
-        {
-          "who": "さら",
-          "text": "じゃあ、ちょっと外に出て見てみようっと。どんな世界が広がるかな？"
-        },
-        {
-          "who": "しな",
-          "text": "楽しみだね。他にも何か発見があるかも..."
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261128-1907",
-      "at": "2026-11-28 19:07",
-      "news": {
-        "title": "レッサーパンダの赤ちゃん2頭 一般公開スタート 群馬・桐生が岡動物園",
-        "title_ja": "レッサーパンダの赤ちゃん2頭 一般公開スタート 群馬・桐生が岡…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iV1I3MGtybmhqRWJDenhfRm5ubHNxVkVzaTE1SktpS2RTZjVCMm9YQkxqQWJsS2xWZ2Y5bkJhampNX2lTS3VScklIN0ZyWFRC?oc=5"
-      },
-      "lines": [
-        {
-          "who": "さら",
-          "text": "レッサーパンダの赤ちゃん、一般公開始まったんだって！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、かわいいだろうね。群馬の桐生が岡動物園か。"
-        },
-        {
-          "who": "さら",
-          "text": "うん、写真見たんだけど、ふわふわでadorable！"
-        },
-        {
-          "who": "しな",
-          "text": "一般公開スタート、どんな反応があるか楽しみだね。"
-        },
-        {
-          "who": "さら",
-          "text": "私も見に行きたいな。赤ちゃんパンダに癒されたい！"
-        },
-        {
-          "who": "しな",
-          "text": "じゃあ、次はレッサーパンダの生態について調べてみようか。"
-        },
-        {
-          "who": "さら",
-          "text": "いいね、それ！どんなfascinatingな秘密があるんだろう。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "voice": "sarashina2.2-3b"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -675,6 +675,28 @@
       "summary": "AlibabaがAIエージェント向け新モデル「Qwen3.7-Max」を発表、35時間の自律作業と1000回超のツール呼び出しに対応",
       "sources": [
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93R1lrUDhGY1k0czE0ZXJSazR3MnRlOW16Njk4cnZ2S1JIcmlFQkduVkh5bHJpSDlwaXRBS3JYT1lvdjNpLU5uanowNlVGRU1lSWoxLUd6UQ?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "date": "2026-11-18",
+      "company": "openai",
+      "title": "OpenAI、新AIモデル「GPT-6.2 Astra」と「GPT-6.2 So",
+      "summary": "OpenAIが新しい大規模言語モデル「GPT-6.2 Astra」と「GPT-6.2 Sol」を発表したことを伝える記事。具体的な機能や詳細は不明だが、両者ともGPTシリーズの最新モデルである.",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBacHdaRFVnZkZYRklxQTdSaFpFcW1XdGpEVFJfazM4cDZGM1d1RWwyak9zZ2RiQUxqbXVkR2o4eERJOU5UckxEdjhXRnBNdXo4MVFXWjRGY3NldnJ3NHJsYnVIeWtJVjg?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen-3-5",
+      "date": "2026-02-20",
+      "company": "alibaba",
+      "title": "中国発AIモデル「Qwen 3.5-Plus」発表",
+      "summary": "アリババが中国発AIモデル「Qwen 3.5-Plus」を公開。GoogleのGemini 3に匹敵する性能を、API価格で1/18～36Kr Japanで提供。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TNHNlbWZ5c3U0LWd3d19CWWJIMDdubHhYSWZ4ajE1aE9qWXFpY09odENIaEVMaEtKQk5n?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

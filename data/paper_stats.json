@@ -1,7 +1,13 @@
 {
-  "fetched_at": "2026-12-10",
+  "fetched_at": "2026-12-13",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
+    "arxiv-2304.13913": {
+      "citations": 4,
+      "influential": 2,
+      "s2_url": "https://www.semanticscholar.org/paper/8888ec9f2e99e98d367a12eeec656d768155af76",
+      "matched_by": "arXiv:2304.13913"
+    },
     "jamc-qa": {
       "citations": 1,
       "influential": 0,

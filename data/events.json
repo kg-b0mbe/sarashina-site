@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -675,6 +675,17 @@
       "summary": "AlibabaがAIエージェント向け新モデル「Qwen3.7-Max」を発表、35時間の自律作業と1000回超のツール呼び出しに対応",
       "sources": [
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93R1lrUDhGY1k0czE0ZXJSazR3MnRlOW16Njk4cnZ2S1JIcmlFQkduVkh5bHJpSDlwaXRBS3JYT1lvdjNpLU5uanowNlVGRU1lSWoxLUd6UQ?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen-4",
+      "date": "2026-09-22",
+      "company": "alibaba",
+      "title": "Qwen 4発表",
+      "summary": "アリババがAIモデルQwen 4を披露し、10兆パラメータ計画を発表した",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UUY2MjRoSHlnSGszcXF1NE9xX05iczFOSjdiTkZwREM3andFWUs5eXEtVnRSUEFocm9mWWk4UjZQUHB1SXhGbU9teHRCdVc2VHQzSUp6TkU5dUJfcHZ0TmtVLVR1Mzd6Uy1Yb0x1NFQ5dHJZbDAw?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

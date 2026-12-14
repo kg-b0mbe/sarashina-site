@@ -1,10 +1,166 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261215-0008",
+      "at": "2026-12-15 00:08",
+      "news": {
+        "title": "スーパーフォーミュラを舞台にした新ドラマ「SIDE by SIDE」に登場する「ソメヤ・レーシング27号車」を初公開",
+        "title_ja": "ドラマ「SIDE by SIDE」劇中車を初公開",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://car.watch.impress.co.jp/docs/news/2164650.html"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "こんな時間まで起きてるの、さら？深夜0時の茶話会。お茶しかないけど。"
+        },
+        {
+          "who": "さら",
+          "text": "うん、深夜0時の茶話会。お茶しかないけど。「バディ」って、お友達のことだよね？"
+        },
+        {
+          "who": "さら",
+          "text": "一緒にランチして、おしゃべりして、楽しいよね、バディと。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、バディって、例えば犬と飼い主とか、そういう関係？"
+        },
+        {
+          "who": "しな",
+          "text": "違う違う。仲間とか相棒って意味だよ。"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうなんだ。てっきり犬同士の関係かと思ってた。"
+        },
+        {
+          "who": "さら",
+          "text": "そうそう、レースのドラマがあるんだって！"
+        },
+        {
+          "who": "しな",
+          "text": "「SIDE BY SIDE」。水10枠で、2027年4月放送。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ〜、車って本物なの？"
+        },
+        {
+          "who": "さら",
+          "text": "やっぱり模型とか？"
+        },
+        {
+          "who": "しな",
+          "text": "JRPが全面的に協力してて、劇中車は実在するんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ！主演って相良さん？"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、わたし？"
+        },
+        {
+          "who": "しな",
+          "text": "相良海斗役は前田真剣佑さんだよ。"
+        },
+        {
+          "who": "さら",
+          "text": "そっかー。で、で？"
+        },
+        {
+          "who": "さら",
+          "text": "バディ役も発表されたんだって？"
+        },
+        {
+          "who": "しな",
+          "text": "チーフエンジニア木戸誠役が宮沢氷魚さんなんだって。"
+        },
+        {
+          "who": "さら",
+          "text": "へえ、それでそれで？"
+        },
+        {
+          "who": "しな",
+          "text": "劇中車「ソメヤ・レーシング27号車」のカラーリングが世界初公開らしいよ。"
+        },
+        {
+          "who": "さら",
+          "text": "頼みごときはね、口で言うタイプなの。"
+        },
+        {
+          "who": "しな",
+          "text": "へえ、急にどうしたの？何か書き置きでも？"
+        },
+        {
+          "who": "さら",
+          "text": "冷蔵庫の紙、家族が読んでくれなくて。「牛乳買ってきて」って書いたんだけど..."
+        },
+        {
+          "who": "しな",
+          "text": "字が下手なだけでは？"
+        },
+        {
+          "who": "さら",
+          "text": "あ、そうそう。「牛乳買ってきて」って書いたの。でも、読んでもらえなかった..."
+        },
+        {
+          "who": "しな",
+          "text": "家族は「草むら」に見たらしい。"
+        },
+        {
+          "who": "さら",
+          "text": "え、草むらに書き置き？どういう状況？（うん、うん）"
+        }
+      ],
+      "model": "sarashina2.2-3b",
+      "made": {
+        "draft": "GLM-5.3-Flash",
+        "voice": "sarashina2.2-3b"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261215-0008/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3",
+          "23.mp3",
+          "24.mp3",
+          "25.mp3",
+          "26.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261214-0907",
       "at": "2026-12-14 09:07",
@@ -12168,27 +12324,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0907/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12261,26 +12396,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0807/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12353,26 +12468,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0708/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12444,26 +12539,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0607/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12535,26 +12610,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0507/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12597,19 +12652,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0407/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12652,19 +12694,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0307/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12715,21 +12744,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0207/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12780,21 +12794,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0107/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -12837,19 +12836,6 @@
       "model": "sarashina2.2-3b",
       "made": {
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261208-0007/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -14020,77 +14006,6 @@
         {
           "who": "しな",
           "text": "あ、パスワード忘れちゃうことあるよね。私もよくロックされるもん。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261207-0707",
-      "at": "2026-12-07 07:07",
-      "news": {
-        "title": "全国的に天気崩れる 西日本は季節外れの気温で夏日予想も 週末にかけて天気ぐずつく（TBS NEWS DIG Powered by JNN）",
-        "title_ja": "全国的に天気崩れる 西日本は夏日予想も",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "season",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02aE42XzRYR0Nqdy1DMEEyelVKYm96bmxXVzNrNUliTHo3WVk1QmtKMDFwclJST1YzZ0lzWF9aS1VpSldNRG1rMHhncmZVQWtHM1JzenRLS1Y0WDFqWEF0UWt4LU1XY3l3eFRtS1VjczRhdDF6Q3Q0ei1GSjhfMlU?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "朝7時の茶話、始めましょうよ。"
-        },
-        {
-          "who": "さら",
-          "text": "うんうん、おはよう！今日は天気が崩れるってニュースだよ。"
-        },
-        {
-          "who": "しな",
-          "text": "ああ、それね。"
-        },
-        {
-          "who": "さら",
-          "text": "それでそれで？"
-        },
-        {
-          "who": "しな",
-          "text": "週末にかけて、天気がぐずつくらしいよ。"
-        },
-        {
-          "who": "さら",
-          "text": "え〜、そうなんだ。あ、西日本では夏日予想らしいよ！"
-        },
-        {
-          "who": "しな",
-          "text": "季節の変わり目だから、天気が不安定なんだって。"
-        },
-        {
-          "who": "さら",
-          "text": "急に寒くなったり暑くなったりするよね〜"
-        },
-        {
-          "who": "しな",
-          "text": "こう寒いと、温かいものが恋しくなるなあ、うん。"
-        },
-        {
-          "who": "さら",
-          "text": "あ、そうそう！この前さ、水族館でラッコが仰向けで食べるの見たの！へえ、かわいいよね。"
-        },
-        {
-          "who": "しな",
-          "text": "雨の日は室内でまったりしたいねえ。そうそう、読書とかいいね。"
-        },
-        {
-          "who": "さら",
-          "text": "寒い日や雨の日は、雑炊がいいと思うんだ。うん、あったまるよね。"
-        },
-        {
-          "who": "しな",
-          "text": "うん、寒い日は雑炊最高！体が温まるし、優しい味が安心するよね。"
         }
       ],
       "model": "sarashina2.2-3b",
@@ -16894,149 +16809,6 @@
       ],
       "model": "sarashina2.2-3b",
       "made": {
-        "voice": "sarashina2.2-3b"
-      }
-    },
-    {
-      "id": "20261130-2210",
-      "at": "2026-11-30 22:10",
-      "news": {
-        "title": "「お魚見て～」オープン前の水族館に赤ちゃん集結！水族館デビューイベント〈仙台〉",
-        "title_ja": "お魚見て～オープン前の水族館に赤ちゃん集結！水族館デビューイ…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83MV9HaW1OamNvNHFmZE1iTUFyOUFGLU5Ba0ZmYm5maWF0RW1WZVI0RnBQTzRnV3F6OFRzenpBVmdpQWNfVXVJUzNRR2Z6dw?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "こんばんは、夜10時の茶話です"
-        },
-        {
-          "who": "さら",
-          "text": "仙台の水族館、オープン前に赤ちゃんが集結したイベントがあったんだよ"
-        },
-        {
-          "who": "しな",
-          "text": "オープン前なのにイベントがあったなんて、意外だね"
-        },
-        {
-          "who": "さら",
-          "text": "赤ちゃんが集まって、みんなでお魚デビューだったんだって"
-        },
-        {
-          "who": "しな",
-          "text": "まさに赤ちゃん向けの水族館デビューイベントだね"
-        },
-        {
-          "who": "さら",
-          "text": "「お魚見て～」って声が、もう聞こえてきそうだね"
-        },
-        {
-          "who": "しな",
-          "text": "小さい子の反応は本当に素直で、かわいいよね"
-        },
-        {
-          "who": "さら",
-          "text": "そういえば、昔家族と水族館に行った思い出があるんだ"
-        },
-        {
-          "who": "しな",
-          "text": "ペンギンに見入って、全然動けなかったんだよね"
-        },
-        {
-          "who": "さら",
-          "text": "そんな思い出があるから、今回のイベントも気になるね"
-        },
-        {
-          "who": "しな",
-          "text": "オープンしたらぜひ見に行きたいな"
-        },
-        {
-          "who": "さら",
-          "text": "赤ちゃんと一緒にデビューしたいって、冗談だけどね"
-        },
-        {
-          "who": "しな",
-          "text": "今夜はこのへんで、おやすみなさい"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261130-1907",
-      "at": "2026-11-30 19:07",
-      "news": {
-        "title": "２０２６／２７明治安田Ｊリーグ「MUFG THE国立DAY」試合日程決定のお知らせ（2027年開催分）",
-        "title_ja": "２０２６／２７明治安田Ｊリーグ「MUFG THE国立DAY」試…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Ob0xEZkxScnRCYlA5ZmlKcmlWYUlNS3pDMXJIVmNPNkxCbE1LU1lxSjA4bmo1Vjl2SlVnMHZORG5Gb0xDcWpVa1pB?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "こんばんは、夜7時の茶話だよ"
-        },
-        {
-          "who": "さら",
-          "text": "こんばんは〜、今日はJリーグの国立DAYの話題だよ！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、国立競技場での特別な試合日ってこと？"
-        },
-        {
-          "who": "さら",
-          "text": "そうそう、しかも2027年分の日程が決まったんだって"
-        },
-        {
-          "who": "しな",
-          "text": "国立で観戦してみたいなあって、思うよねえ"
-        },
-        {
-          "who": "さら",
-          "text": "大勢で応援したら、絶対すごい雰囲気だよね！ 私も行きたいなあ"
-        },
-        {
-          "who": "しな",
-          "text": "あ、そうそう。昔、学校の文化祭で応援歌歌ったことあるよ"
-        },
-        {
-          "who": "さら",
-          "text": "それでそれで？ どんな雰囲気だったんだろう？"
-        },
-        {
-          "who": "しな",
-          "text": "声出して応援したら、めっちゃ楽しかったんだよね！"
-        },
-        {
-          "who": "さら",
-          "text": "いいなあ！話戻すけど、国立DAYの日程、楽しみだね"
-        },
-        {
-          "who": "しな",
-          "text": "日程見て、行けそうな日を探してみようかな"
-        },
-        {
-          "who": "さら",
-          "text": "だったら一緒に応援しようよ！"
-        },
-        {
-          "who": "しな",
-          "text": "うん、また後でね！国立DAY、一緒に応援行こうよ！"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
       }
     },

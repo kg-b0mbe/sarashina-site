@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-16",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
     "arxiv-2304.13913": {
@@ -45,8 +45,8 @@
       "matched_by": "title"
     },
     "sarashina2.2-tts": {
-      "citations": 8,
-      "influential": 2,
+      "citations": 9,
+      "influential": 3,
       "s2_url": "https://www.semanticscholar.org/paper/ce0f3683ed472db6346203b0956191af9713a379",
       "matched_by": "arXiv:2606.25369"
     },

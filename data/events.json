@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -697,6 +697,17 @@
       "summary": "アリババクラウドがオープンソースの大規模言語モデル「Qwen 2.5」を公開。100種類のモデルで29以上の言語に対応。",
       "sources": [
         "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sZVZlNkRSc0I2TW9EY1NZNXZrNW9kWFhkYlgxZDJNbkZXYmJ4aFNvUHBqTHlvNC1mWGRv?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "date": "2026-08-18",
+      "company": "openai",
+      "title": "OpenAI、Cerebras基盤の「Ultrafst」発表",
+      "summary": "OpenAIがCerebrasのチップを活用したGPT-5.6 Solの高速版「Ultrafst」を発表。最大14倍高速化を実現",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNkZYMG5xS0piYkEwalNUVDY0bi1YWmI4R1R4NTl6dE9uOWhCTzFTVlZNdnBuNzhidmhVR1hhOElORUZscGQ1SjI1amRkQWJnV1Jla0M2RWRfR1NiVndHS0gwWVNvZzRYOGRFWEczUmM?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

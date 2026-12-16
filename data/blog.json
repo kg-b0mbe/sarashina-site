@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/160000",
+      "date": "2026-12-16",
+      "title": "Sarashina3.2 TTS: 正確に読み、自然に話す日本語音声合成モデル",
+      "tag": "model",
+      "models": [
+        "sarashina3.2-tts"
+      ],
+      "categories": [],
+      "team": null
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/105641",
+      "date": "2026-12-16",
+      "title": "更級日記をSarashina翻訳：現代語訳で英訳も良くなる",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": null
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/15/111146",
       "date": "2026-12-15",

@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/17/115944",
+      "date": "2026-12-17",
+      "title": "日本語に強い国産LLMなら記憶力で丸ごと辞書を作れる説?!",
+      "tag": "research",
+      "models": [],
+      "categories": [
+        "Sarashina Cookbook"
+      ],
+      "team": "Search PFチーム"
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/17/095638",
+      "date": "2026-12-17",
+      "title": "AIエージェント向けサンドボックス環境の紹介",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": "MLPFチーム"
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nf834d796c260",
+      "date": "2026-12-17",
+      "title": "DevRel日記#10 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」 Part 2",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "model",
+      "models": []
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/160000",
       "date": "2026-12-16",

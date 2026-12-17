@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-18",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
     "arxiv-2304.13913": {
@@ -39,7 +39,7 @@
       "matched_by": "title"
     },
     "persona-dpo": {
-      "citations": 8,
+      "citations": 9,
       "influential": 0,
       "s2_url": "https://www.semanticscholar.org/paper/50859f5e573f5e8297a814f3e793de7beb7ed350",
       "matched_by": "title"

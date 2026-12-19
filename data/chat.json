@@ -1,10 +1,157 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "field_notes": {
     "episodes": "新しい順。updater/chat.py が2時間ごとに先頭へ追加し、最新120回だけ残す。"
   },
   "episodes": [
+    {
+      "id": "20261220-0010",
+      "at": "2026-12-20 00:10",
+      "news": {
+        "title": "G大阪、ジェバリの劇的弾で“苦手”町田に勝利! 中断前に今季リーグ戦初の3連勝",
+        "title_ja": "G大阪、ジェバリ弾で町田に初白星",
+        "paper_id": null,
+        "lang": "ja",
+        "kind": "light",
+        "link": "https://web.gekisaka.jp/news/jleague/detail/?465473-465473-fl"
+      },
+      "lines": [
+        {
+          "who": "しな",
+          "text": "ただいま23時、サッカートークへようこそ"
+        },
+        {
+          "who": "さら",
+          "text": "苦手な店にやっと勝てた！やったー！"
+        },
+        {
+          "who": "しな",
+          "text": "店じゃなくて、サッカーの話だよ"
+        },
+        {
+          "who": "さら",
+          "text": "G大阪が町田に1対0で勝ったんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "対町田のJ1初白星、ついに取ったね"
+        },
+        {
+          "who": "さら",
+          "text": "3連勝って、どんな意味があるの？"
+        },
+        {
+          "who": "しな",
+          "text": "今季リーグ戦初の3連勝、公式戦では4連勝だよ"
+        },
+        {
+          "who": "さら",
+          "text": "前半に町田のゴールが消えたって、すごーい！"
+        },
+        {
+          "who": "しな",
+          "text": "実はオフサイド判定で取り消しになったんだ"
+        },
+        {
+          "who": "さら",
+          "text": "旗を振る人、まさにヒーローだね！"
+        },
+        {
+          "who": "しな",
+          "text": "審判が旗を振るだけ、特別な力はないんだよ"
+        },
+        {
+          "who": "さら",
+          "text": "後半のシュートがポストに嫌われた、残念！"
+        },
+        {
+          "who": "しな",
+          "text": "右ポストに当たって、決勝点へつながったね"
+        },
+        {
+          "who": "さら",
+          "text": "後半42分、ジェバリが右足でシュート決めた！"
+        },
+        {
+          "who": "しな",
+          "text": "ゴール右に突き刺さった、完璧だった"
+        },
+        {
+          "who": "さら",
+          "text": "私も輪投げで外しまくってたんだよね"
+        },
+        {
+          "who": "しな",
+          "text": "え、何の話？"
+        },
+        {
+          "who": "さら",
+          "text": "輪投げ、全然入らなくて…"
+        },
+        {
+          "who": "しな",
+          "text": "入賞賞品はまだ手にしてないんだよね"
+        },
+        {
+          "who": "さら",
+          "text": "それで？試合に戻ろう"
+        },
+        {
+          "who": "しな",
+          "text": "町田は初の2連敗でリーグ中断に入ったよ"
+        },
+        {
+          "who": "さら",
+          "text": "苦手な店にも今度挑戦してみる！"
+        },
+        {
+          "who": "しな",
+          "text": "店は関係ないから、やめておこう"
+        },
+        {
+          "who": "さら",
+          "text": "それじゃ、またね…"
+        }
+      ],
+      "model": "sarashina3.2-mini-thinking",
+      "made": {
+        "plan": "GLM-5.3-Flash",
+        "writer": "sarashina3.2-mini-thinking",
+        "writer_label": "Sarashina3.2"
+      },
+      "audio": {
+        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261220-0010/",
+        "files": [
+          "00.mp3",
+          "01.mp3",
+          "02.mp3",
+          "03.mp3",
+          "04.mp3",
+          "05.mp3",
+          "06.mp3",
+          "07.mp3",
+          "08.mp3",
+          "09.mp3",
+          "10.mp3",
+          "11.mp3",
+          "12.mp3",
+          "13.mp3",
+          "14.mp3",
+          "15.mp3",
+          "16.mp3",
+          "17.mp3",
+          "18.mp3",
+          "19.mp3",
+          "20.mp3",
+          "21.mp3",
+          "22.mp3",
+          "23.mp3",
+          "24.mp3"
+        ],
+        "by": "Sarashina3.2 TTS"
+      }
+    },
     {
       "id": "20261219-2308",
       "at": "2026-12-19 23:08",
@@ -15382,38 +15529,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1908/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3",
-          "25.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -15533,38 +15648,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1810/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3",
-          "25.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -15680,37 +15763,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1710/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -15827,37 +15879,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1609/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -15974,37 +15995,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1509/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16128,39 +16118,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1408/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3",
-          "25.mp3",
-          "26.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16268,35 +16225,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1309/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16408,36 +16336,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1208/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16550,36 +16448,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-1107/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16697,37 +16565,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0908/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16844,37 +16681,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0807/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -16990,37 +16796,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0708/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17136,37 +16911,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0608/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17283,37 +17027,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0509/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17433,38 +17146,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0408/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3",
-          "24.mp3",
-          "25.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17576,36 +17257,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0308/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17714,35 +17365,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0207/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17854,36 +17476,6 @@
       "made": {
         "draft": "GLM-5.3-Flash",
         "voice": "sarashina2.2-3b"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0110/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3",
-          "23.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -17992,35 +17584,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      },
-      "audio": {
-        "base": "https://kg-b0mbe.github.io/sarashina-audio/20261213-0008/",
-        "files": [
-          "00.mp3",
-          "01.mp3",
-          "02.mp3",
-          "03.mp3",
-          "04.mp3",
-          "05.mp3",
-          "06.mp3",
-          "07.mp3",
-          "08.mp3",
-          "09.mp3",
-          "10.mp3",
-          "11.mp3",
-          "12.mp3",
-          "13.mp3",
-          "14.mp3",
-          "15.mp3",
-          "16.mp3",
-          "17.mp3",
-          "18.mp3",
-          "19.mp3",
-          "20.mp3",
-          "21.mp3",
-          "22.mp3"
-        ],
-        "by": "Sarashina3.2 TTS"
       }
     },
     {
@@ -26611,150 +26174,6 @@
       }
     },
     {
-      "id": "20261205-2208",
-      "at": "2026-12-05 22:08",
-      "news": {
-        "title": "2026年最高の「ふたご座流星群」が活動開始、12月14日に極大 1時間に150個の流星や火球も",
-        "title_ja": "2026年最高の「ふたご座流星群」が活動開始、12月14日に極…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1BZamx4dDVDTngzdjZiNm5YQXdfdWtHTDhCOWxtbi1hajNEZDFjQkVUTDdEajVsZlJoRWZiR0VuTjNTc2RkV19sWklUbkxpSkNMS003Q1dpWE44SDNhU0tHRkNNVV9CaWVHTWFvN2hlcWM5aFg5R1BYY3cyckRoa2FwRUJTaU9q?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "夜10時だね、お茶でもどう？"
-        },
-        {
-          "who": "さら",
-          "text": "ねえ、ふたご座流星群のニュース見たよ。"
-        },
-        {
-          "who": "しな",
-          "text": "ふたご座か、どんな感じ？"
-        },
-        {
-          "who": "さら",
-          "text": "12月14日がピークらしいんだ。"
-        },
-        {
-          "who": "しな",
-          "text": "1時間に150個も流れるかもしれないって。"
-        },
-        {
-          "who": "さら",
-          "text": "それに火球も出るかもで、胸が高鳴るね。"
-        },
-        {
-          "who": "しな",
-          "text": "子供の頃、庭で星が流れたときのこと思い出すよ。"
-        },
-        {
-          "who": "さら",
-          "text": "そのときは願い事をささやいたっけ。"
-        },
-        {
-          "who": "しな",
-          "text": "今年はみんなで観測できたらいいね。"
-        },
-        {
-          "who": "さら",
-          "text": "寒い夜だけど、ぜひ見に行きたいな。"
-        },
-        {
-          "who": "しな",
-          "text": "暖かいコート着て、空を見上げよう。"
-        },
-        {
-          "who": "さら",
-          "text": "夜空の楽しみ、ずっと応援したいね。"
-        },
-        {
-          "who": "しな",
-          "text": "それじゃ、おやすみなさい。"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261205-1907",
-      "at": "2026-12-05 19:07",
-      "news": {
-        "title": "「ふれいあいはうす」に新しい仲間 モルモットの赤ちゃん3頭もすくすく 長野・須坂市動物園 飼育員日誌",
-        "title_ja": "ふれいあいはうすに新しい仲間 モルモットの赤ちゃん3頭もすく…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSVdiSkx1d1JfQnVsN3VKbXgyWG02bHNIdWRlejIyOTJqNEQtaU81aHBOV3lMZ3R0cEtlRk44ckRfajZQUEg2enFFM3lnRll0Vk5Fc3BnbFBhN1hkZWYzcExsOWVHT3BVcXNLNE1uY1VqNkN1dmc?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "こんばんは、夜7時の茶話です"
-        },
-        {
-          "who": "さら",
-          "text": "面白い見出しを見つけたんだけど、聞いてくれる？"
-        },
-        {
-          "who": "しな",
-          "text": "須坂市動物園のモルモットの赤ちゃん3頭のこと？詳しく教えて"
-        },
-        {
-          "who": "さら",
-          "text": "『ふれいあいはうす』に新しい仲間が加わったんだよ"
-        },
-        {
-          "who": "しな",
-          "text": "飼育員日誌にすくすく育っているって書いてあったんだ"
-        },
-        {
-          "who": "さら",
-          "text": "小さくてふわふわ、どんな姿か想像するだけで癒されるね"
-        },
-        {
-          "who": "しな",
-          "text": "ふれあい体験ができる施設だから、すぐ近くで見られそうだよ"
-        },
-        {
-          "who": "さら",
-          "text": "そういえば昔、ふれあい広場でウサギを抱いたこと思い出した"
-        },
-        {
-          "who": "しな",
-          "text": "懐かしいね、でも今はモルモットの赤ちゃんに戻ろうか"
-        },
-        {
-          "who": "さら",
-          "text": "赤ちゃんが元気に育つのが今から楽しみだな"
-        },
-        {
-          "who": "しな",
-          "text": "飼育員さんたちの世話の甲斐があって、ほっとするね"
-        },
-        {
-          "who": "さら",
-          "text": "これからも須坂市動物園を応援したいって思う"
-        },
-        {
-          "who": "しな",
-          "text": "またあとでね"
-        }
-      ],
-      "model": "sarashina3.2-mini-thinking",
-      "made": {
-        "plan": "GLM-5.3-Flash",
-        "writer": "sarashina3.2-mini-thinking",
-        "writer_label": "Sarashina3.2"
-      }
-    },
-    {
       "id": "20261205-1608",
       "at": "2026-12-05 16:08",
       "news": {
@@ -26967,77 +26386,6 @@
         "plan": "GLM-5.3-Flash",
         "writer": "sarashina3.2-mini-thinking",
         "writer_label": "Sarashina3.2"
-      }
-    },
-    {
-      "id": "20261205-0707",
-      "at": "2026-12-05 07:07",
-      "news": {
-        "title": "Jリーグから消えた「代表の視線」 森保ラスト戦後に生じた“空白期間”…急がれる大岩新体制の始動（FOOTBALL ZONE）",
-        "title_ja": "Jリーグから消えた「代表の視線」 森保ラスト戦後に生じた“空白…",
-        "paper_id": null,
-        "lang": "ja",
-        "kind": "light",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05bUpLQXltbFlobzZDelBRZ3JxX2p1XzZRRkU2d2JzbzRTRmxIN3RvQ2FiSVBKUEFCa1FHTmxLMGhPT3I4MU9wVUlOWFJpOHpTSllpaFZpZnF3QV9YTVltWV9DdmJNWDZiVGpiZ0VJanU0b0ZELVgzX0haTkdJRE0?oc=5"
-      },
-      "lines": [
-        {
-          "who": "しな",
-          "text": "おはよう、さら。朝7時の茶話の時間だよ、へえ！"
-        },
-        {
-          "who": "しな",
-          "text": "今日の調子はどう？うん、さらは？"
-        },
-        {
-          "who": "さら",
-          "text": "おはよう！うん、絶好調！あ、面白い見出しを見つけたんだ。"
-        },
-        {
-          "who": "さら",
-          "text": "ねえねえ、聞いて聞いて！"
-        },
-        {
-          "who": "しな",
-          "text": "へえ、日本代表の監督交代の話？なになに！"
-        },
-        {
-          "who": "さら",
-          "text": "代表の視線が消えた空白期間？どういうこと？!"
-        },
-        {
-          "who": "さら",
-          "text": "ふむふむ、空白期間ってどういうことなのかなあ..."
-        },
-        {
-          "who": "しな",
-          "text": "うん、気になるね。空白期間について詳しく知りたいね。"
-        },
-        {
-          "who": "さら",
-          "text": "次の監督が決まるまで"
-        },
-        {
-          "who": "さら",
-          "text": "うん、空白期間ってそういう意味なのかあ..."
-        },
-        {
-          "who": "しな",
-          "text": "へえ、新監督の名前も挙がってるよ。"
-        },
-        {
-          "who": "さら",
-          "text": "おお、そうなんだ！"
-        },
-        {
-          "who": "さら",
-          "text": "早く新体制始まってほしいよねえ、うん。"
-        }
-      ],
-      "model": "sarashina2.2-3b",
-      "made": {
-        "draft": "GLM-5.3-Flash",
-        "voice": "sarashina2.2-3b"
       }
     },
     {

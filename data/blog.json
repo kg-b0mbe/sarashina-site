@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-21",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
+      "date": "2026-12-20",
+      "title": "ド忘れ検索と Sarashina3 の活用【NTCIR-19 参加報告】",
+      "tag": "event",
+      "models": [],
+      "categories": [
+        "Sarashina3",
+        "Conference",
+        "Publications"
+      ],
+      "team": null
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/17/115944",
       "date": "2026-12-17",

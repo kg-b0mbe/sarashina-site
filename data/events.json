@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-23",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -697,6 +697,17 @@
       "summary": "アリババクラウドがオープンソースの大規模言語モデル「Qwen 2.5」を公開。100種類のモデルで29以上の言語に対応。",
       "sources": [
         "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sZVZlNkRSc0I2TW9EY1NZNXZrNW9kWFhkYlgxZDJNbkZXYmJ4aFNvUHBqTHlvNC1mWGRv?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "qwen3-6",
+      "date": "2026-04-17",
+      "company": "alibaba",
+      "title": "Qwen3.6-35B-A3B公開",
+      "summary": "Germ4より高性能な中華AI「Qwen3.6-35B-A3B」がオープンモデルとして公開される",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpcDJRUlRJSW0ycE05VXI3UVl5MERKQUh3YkFWZG5xWERBajI2WU5UbEdQOEM0QWRoZHg0TGtoZ1lRYUpQTzFSeWotOWs1anRRaERuOHZ3OTZ3QmcwbUk0?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

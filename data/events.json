@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-24",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -697,6 +697,28 @@
       "summary": "アリババクラウドがオープンソースの大規模言語モデル「Qwen 2.5」を公開。100種類のモデルで29以上の言語に対応。",
       "sources": [
         "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sZVZlNkRSc0I2TW9EY1NZNXZrNW9kWFhkYlgxZDJNbkZXYmJ4aFNvUHBqTHlvNC1mWGRv?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "date": "2026-12-22",
+      "company": "anthropic",
+      "title": "Anthropic、Claude Sonnet 5.6とOpus 5.6を発表",
+      "summary": "Anthropic社がAIモデルClaude Sonnet 5.6とOpus 5.6を発表した記事。また、米国議会が初の予測市場法案を可決したことも伝えている。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UT0Q2cURzMU1yZUk4WVdkMm9FX1lPVVdmc3dSMVpiTU1ZckJpU3phVzdlOXlmc21yN3BlU0d5aUEzT0pvaU1GSXNiWjZabk1GQzl2bzM3MVljZFkwak1ZbThZNDBtdW9uanlyd2ttV1FmbklzeGVXZGFqY3lDSjQ?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
+    },
+    {
+      "id": "kimi-k3-2",
+      "date": "2026-12-22",
+      "company": "moonshot",
+      "title": "Moonshot AI、Kimi K3.2 Flashを発表",
+      "summary": "Moonshot AIが初のFlashモデル「Kimi K3.2 Flash」を発表。出力100万トークン1.2ドル、重みは数週間以内に公開予定。",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZWkxfUG95UjVSXzhQSl92aFhIN2NSN294dU5RNGNFSlIwV3VEb0lXSFFpVXRMUVV0ZERF?oc=5"
       ],
       "drafted_by": "sarashina2.2-3b"
     }

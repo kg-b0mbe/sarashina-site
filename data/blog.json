@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-24",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+      "date": "2026-12-23",
+      "title": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": "HCIチーム"
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/nee2a2113620f",
+      "date": "2026-12-23",
+      "title": "DevRel日記#12 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」 Part 4",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "model",
+      "models": []
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/21/115533",
       "date": "2026-12-21",

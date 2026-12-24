@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212",
+      "date": "2026-12-24",
+      "title": "Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": "Search PFチーム"
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
       "date": "2026-12-23",

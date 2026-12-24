@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-25",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -159,6 +159,18 @@
         "https://www.sbintuitions.co.jp/blog/entry/2025/03/06/112144",
         "https://www.sbintuitions.co.jp/blog/entry/2025/03/07/093143"
       ]
+    },
+    {
+      "id": "auto-2026-12-24-a1c7cf",
+      "date": "2026-12-24",
+      "kind": "release",
+      "title": "Sarashina3.2v embedding公開",
+      "summary": "SB Intuitionsが日本語に強いマルチモーダル埋め込みモデル「Sarashina3.2v embedding」を公開。テキストと画像の横断検索や各種評価タスクに対応。",
+      "models": [],
+      "sources": [
+        "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ],
   "world": [

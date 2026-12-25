@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-26",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -159,6 +159,18 @@
         "https://www.sbintuitions.co.jp/blog/entry/2025/03/06/112144",
         "https://www.sbintuitions.co.jp/blog/entry/2025/03/07/093143"
       ]
+    },
+    {
+      "id": "auto-2026-12-24-80d48d",
+      "date": "2026-12-24",
+      "kind": "release",
+      "title": "Sarashina3.2v embbedding公開",
+      "summary": "Sarashina3.2v embbedding, 日本語に強いマルチモーダル埋め込みモデルを発表。Sarashinaシリーズの最新成果。",
+      "models": [],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQVXNpUVFiZjlNYUZ5dVdHX29ET1VqM3cwMVE3bUljXzVuNEROVER3a0VPbnZvN3hISGpBT1ZvWFkwOU4xYXBZc0d5Nm03WlIwZzhNM0JPSVEwbzVJMG01UFpCS3lSbzczVVhr?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ],
   "world": [

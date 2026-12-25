@@ -1,8 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
+      "date": "2026-12-25",
+      "title": "『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張",
+      "tag": "evaluation",
+      "models": [],
+      "categories": [],
+      "team": "プロダクト開発本部"
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/135946",
+      "date": "2026-12-25",
+      "title": "今年のSarashina、来年のSarashina",
+      "tag": "model",
+      "models": [],
+      "categories": [],
+      "team": null
+    },
+    {
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/093052",
+      "date": "2026-12-25",
+      "title": "ゆっくり動画作成にSarashina3.2 TTSを使うよ",
+      "tag": "howto",
+      "models": [
+        "sarashina3.2-tts"
+      ],
+      "categories": [],
+      "team": null
+    },
+    {
+      "url": "https://note.com/sb_intuitions/n/n77ac6e269214",
+      "date": "2026-12-25",
+      "title": "DevRel日記#13 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」 Part 5",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "model",
+      "models": []
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212",
       "date": "2026-12-24",

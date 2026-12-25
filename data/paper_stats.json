@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24",
+  "fetched_at": "2026-12-26",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
     "arxiv-2304.13913": {
@@ -21,7 +21,7 @@
       "matched_by": "title"
     },
     "kana-reward-rl": {
-      "citations": 0,
+      "citations": 1,
       "influential": 0,
       "s2_url": "https://www.semanticscholar.org/paper/4c4f7a26a85d17c7e5e12e5fdfdc24585fccd99c",
       "matched_by": "arXiv:2610.07575"

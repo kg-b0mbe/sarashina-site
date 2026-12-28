@@ -1,8 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-29",
   "source": "https://www.sbintuitions.co.jp/blog/archive",
   "posts": [
+    {
+      "url": "https://note.com/sb_intuitions/n/n3791919e9943",
+      "date": "2026-12-28",
+      "title": "DevRel日記#14 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」 最終編",
+      "team": "DevRelチーム",
+      "source": "note",
+      "categories": [],
+      "tag": "model",
+      "models": []
+    },
     {
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
       "date": "2026-12-25",

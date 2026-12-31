@@ -174,6 +174,17 @@
       ]
     },
     {
+      "id": "llm-jp-13b",
+      "date": "2023-10-20",
+      "company": "nii",
+      "title": "LLM-jp-13B 公開",
+      "summary": "NIIが主宰する勉強会LLM-jpの最初の成果。日本語と英語で一から学習した130億パラメータのモデルを、オープンなライセンスで公開した。",
+      "sources": [
+        "https://www.nii.ac.jp/news/release/2023/1020.html",
+        "https://llm-jp.nii.ac.jp/en/news/llm-jp-13b-is-now-available"
+      ]
+    },
+    {
       "id": "gemini-1",
       "date": "2023-12-06",
       "company": "google",
@@ -181,6 +192,28 @@
       "summary": "Ultra・Pro・Nanoの3サイズ。最初からマルチモーダルで学習したモデルとして登場し、Bardに搭載。",
       "sources": [
         "https://news.mynavi.jp/article/20231207-2834930/"
+      ]
+    },
+    {
+      "id": "swallow",
+      "date": "2023-12-19",
+      "company": "swallow",
+      "title": "Swallow 公開",
+      "summary": "MetaのLlama 2に日本語を追加で学習させ、日本語の力を伸ばしたモデル。以後、海外のオープンモデルを日本語向けに鍛える「Swallow」シリーズが続く。",
+      "sources": [
+        "https://www.titech.ac.jp/news/2023/068089.html",
+        "https://pc.watch.impress.co.jp/docs/news/1556104.html"
+      ]
+    },
+    {
+      "id": "tsuzumi",
+      "date": "2024-03-25",
+      "company": "ntt",
+      "title": "tsuzumi 商用提供開始",
+      "summary": "NTTが一から開発した軽量なLLM。70億パラメータのモデルから提供を始め、オンプレミスでも使えることを打ち出した。",
+      "sources": [
+        "https://group.ntt/jp/magazine/blog/tsuzumi20240325/",
+        "https://cloud.watch.impress.co.jp/docs/news/1579138.html"
       ]
     },
     {
@@ -204,6 +237,39 @@
       ]
     },
     {
+      "id": "llama-3-elyza-jp",
+      "date": "2024-06-26",
+      "company": "elyza",
+      "title": "Llama-3-ELYZA-JP 発表",
+      "summary": "Llama 3に日本語を追加で学習させたモデル。70Bは日本語のベンチマークでGPT-4などと同等以上としている。8Bは商用利用できる形で公開。",
+      "sources": [
+        "https://www.watch.impress.co.jp/docs/news/1603370.html",
+        "https://it.impress.co.jp/articles/-/26511"
+      ]
+    },
+    {
+      "id": "plamo-beta",
+      "date": "2024-08-07",
+      "company": "pfn",
+      "title": "PLaMo β版のトライアル開始",
+      "summary": "GENIACで開発した1,000億パラメータのフルスクラッチモデル「PLaMo-100B」をもとにしたAPIを、期間限定で無料公開した。",
+      "sources": [
+        "https://forest.watch.impress.co.jp/docs/news/1615727.html",
+        "https://www.watch.impress.co.jp/docs/news/1614637.html"
+      ]
+    },
+    {
+      "id": "llm-jp-3-172b",
+      "date": "2024-12-24",
+      "company": "nii",
+      "title": "LLM-jp-3 172B 公開",
+      "summary": "約1,720億パラメータのモデルを一から学習して公開。学習データまで含めてすべてオープンなモデルとしては世界最大規模とした。",
+      "sources": [
+        "https://www.nii.ac.jp/news/release/2024/1224.html",
+        "https://gihyo.jp/article/2024/12/llm-jp-3-172b-instruct3"
+      ]
+    },
+    {
       "id": "deepseek-v3",
       "date": "2024-12-26",
       "company": "deepseek",
@@ -223,6 +289,16 @@
       "sources": [
         "https://forbesjapan.com/articles/detail/76755",
         "https://www.businessinsider.jp/article/stock-selloff-ai-deepseek-nvidia-investing-bull-market-strategy-2025-1/"
+      ]
+    },
+    {
+      "id": "plamo-2",
+      "date": "2025-02-25",
+      "company": "pfn",
+      "title": "PLaMo 2 8B 公開",
+      "summary": "フルスクラッチの「PLaMo 2」シリーズの8BモデルをHugging Faceで公開。個人や中小規模の企業は商用でも使えるライセンスにした。",
+      "sources": [
+        "https://forest.watch.impress.co.jp/docs/news/1668415.html"
       ]
     },
     {
@@ -269,13 +345,14 @@
       ]
     },
     {
-      "id": "kimi-k2-thinking",
-      "date": "2025-11-06",
-      "company": "moonshot",
-      "title": "Kimi K2 Thinking 公開",
-      "summary": "K2に考える力を加えたオープンな推論モデル。人の手を借りずに200〜300回続けて道具を呼び出せるとされた。",
+      "id": "tsuzumi-2",
+      "date": "2025-10-20",
+      "company": "ntt",
+      "title": "tsuzumi 2 提供開始",
+      "summary": "300億パラメータの次世代版。GPU1基で動く軽さを保ちながら、金融・医療・自治体の専門知識を強化した。",
       "sources": [
-        "https://siliconangle.com/2025/11/07/moonshot-launches-open-source-kimi-k2-thinking-ai-trillion-parameters-reasoning-capabilities/"
+        "https://group.ntt/jp/newsrelease/2025/10/20/251020a.html",
+        "https://it.impress.co.jp/articles/-/28511"
       ]
     },
     {
@@ -286,16 +363,6 @@
       "summary": "Gemini 3 Proを公開。推論とマルチモーダル理解で前世代のGemini 2.5 Proを大きく上回る。",
       "sources": [
         "https://news.mynavi.jp/article/20251119-3687422/"
-      ]
-    },
-    {
-      "id": "claude-opus-4-6",
-      "date": "2026-02-05",
-      "company": "anthropic",
-      "title": "Claude Opus 4.6 発表",
-      "summary": "コーディングと長時間の作業継続を強化。Opusクラスで初めて100万トークンの文脈（ベータ）に対応。",
-      "sources": [
-        "https://itbrief.co.uk/story/anthropic-unveils-claude-opus-4-6-for-deeper-coding-work"
       ]
     },
     {
@@ -310,14 +377,25 @@
       ]
     },
     {
-      "id": "qwen3-5",
-      "date": "2026-02-16",
-      "company": "alibaba",
-      "title": "Qwen3.5 公開（アリババ）",
-      "summary": "文章・画像・動画をはじめから一緒に学んだネイティブなマルチモーダルモデル。旗艦の397B-A17Bを重みごと公開し、春節前の中国勢の新モデルラッシュの一つになった。",
+      "id": "gennai-kokusan",
+      "date": "2026-03-06",
+      "company": "digital",
+      "title": "デジタル庁、政府の生成AI「源内」で試す国産LLM7件を選定",
+      "summary": "15件の応募から、tsuzumi 2・Sarashina2 mini・PLaMo 2.0 Prime・cotomi v3・Takane 32B・Llama-3.1-ELYZA-JP-70B・CC Gov-LLMを選んだ。全府省庁で試し、2027年度の政府調達を検討する。",
       "sources": [
-        "https://www.alibabagroup.com/document-1960233590314762240",
-        "https://gigazine.net/gsc_news/en/20260217-qwen3-5-397b-a17b"
+        "https://www.digital.go.jp/news/10d55c63-b3e1-42b9-9cc5-93a06943ae0e",
+        "https://codezine.jp/news/detail/23569"
+      ]
+    },
+    {
+      "id": "llm-jp-4",
+      "date": "2026-04-03",
+      "company": "nii",
+      "title": "LLM-jp-4 公開",
+      "summary": "約12兆トークンの学習コーパスで一から学習した8BとMoEの32B-A3Bを、オープンソースライセンスで公開。一部のベンチマークでGPT-4oやQwen3-8Bを上回るとした。",
+      "sources": [
+        "https://www.nii.ac.jp/news/release/2026/0403.html",
+        "https://current.ndl.go.jp/car/277042"
       ]
     },
     {
@@ -342,16 +420,6 @@
       ]
     },
     {
-      "id": "gemini-3-5-flash",
-      "date": "2026-05",
-      "company": "google",
-      "title": "Gemini 3.5 Flash 発表（Google I/O 2026）",
-      "summary": "Gemini 3.5ファミリーの第一弾。高速なFlash系ながらGemini 3.1 Pro並みの賢さ。",
-      "sources": [
-        "https://k-tai.watch.impress.co.jp/docs/news/2110020.html"
-      ]
-    },
-    {
       "id": "claude-fable-5",
       "date": "2026-06-09",
       "company": "anthropic",
@@ -362,24 +430,14 @@
       ]
     },
     {
-      "id": "glm-5-2",
-      "date": "2026-06-13",
-      "company": "zhipu",
-      "title": "GLM-5.2 公開（Z.ai）",
-      "summary": "長時間の自律的なコーディング向けの旗艦モデル。100万トークンの文脈に対応し、重みはMITライセンスで公開。",
+      "id": "plamo-3-prime",
+      "date": "2026-06-22",
+      "company": "pfn",
+      "title": "PLaMo 3.0 Prime 正式リリース",
+      "summary": "フルスクラッチのPLaMoの最新フラッグシップ。推論する（Reasoning）モデルと速く答えるモデルの2種類を用意し、扱える長さを256kに広げた。",
       "sources": [
-        "https://aiweekly.co/alerts/zais-glm-52-brings-1m-token-context-to-open-weight-coding",
-        "https://infoworld.com/article/4186136/z-ai-pitches-glm-5-2-for-long-running-software-engineering-tasks.html"
-      ]
-    },
-    {
-      "id": "gpt-5-6",
-      "date": "2026-06-26",
-      "company": "openai",
-      "title": "GPT-5.6（Sol・Terra・Luna）発表",
-      "summary": "米国政府の要請により、限定プレビューから段階的に提供。",
-      "sources": [
-        "https://openai.com/ja-JP/index/previewing-gpt-5-6-sol/"
+        "https://forest.watch.impress.co.jp/docs/news/2119200.html",
+        "https://www.watch.impress.co.jp/docs/news/2118910.html"
       ]
     },
     {
@@ -395,16 +453,6 @@
       ]
     },
     {
-      "id": "gemini-3-6-flash",
-      "date": "2026-07-21",
-      "company": "google",
-      "title": "Gemini 3.6 Flash など3モデル発表",
-      "summary": "効率と価格を重視した新モデル群。Gemini 4の事前学習も予告。",
-      "sources": [
-        "https://forest.watch.impress.co.jp/docs/news/2126740.html"
-      ]
-    },
-    {
       "id": "gpt-6-astra",
       "date": "2026-09-03",
       "company": "openai",
@@ -413,292 +461,6 @@
       "sources": [
         "https://openai.com/ja-JP/index/gpt-6-astra/"
       ]
-    },
-    {
-      "id": "claude-fable-5-1",
-      "date": "2026-09-01",
-      "company": "anthropic",
-      "title": "Claude Fable 5.1・Mythos 5.1 発表",
-      "summary": "Fable 5の後継。価格は据え置きでキャッシュの読み出しを大きく値下げし、長い作業での性能を高めた。",
-      "sources": [
-        "https://claude.com/de/changelog/claude-fable-5-1-and-mythos-5-1",
-        "https://gori.me/it/169523"
-      ]
-    },
-    {
-      "id": "claude-haiku-5-5",
-      "date": "2026-10-08",
-      "company": "anthropic",
-      "title": "Anthropic、「Claude Haiku 5.5」を発表",
-      "summary": "Anthropicが1年ぶりに小型AIモデル「Claude Haiku 5.5」を発表、最速・最安を更新したと窓の杜が伝えている。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82VEVlTzMzcVJ3ekFKcUkzTUZVakZsNE9oMndHeXJCd2tMc1pMOHVqclpyMTVXLThlOWRORmphY01uWXF6QVg5bGlyRUhrcnZ2ZEJadGNjZEFkZGJIQ0ZDUUxVNFpDSTNU?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gemini-4",
-      "date": "2026-12-05",
-      "company": "google",
-      "title": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表",
-      "summary": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表した記事。初回応答速度が平均0.39秒と高速であることが特徴。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "deepseek-v4-1",
-      "date": "2026-09-10",
-      "company": "deepseek",
-      "title": "DeepSeek-V4.1-Flash無償公開",
-      "summary": "DeepSeekシリーズの新モデル「DeepSeek-V4.1-Flash」が無償公開され、AIコミュニティでDeepSeekショック再びと話題になっている。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nVlZ2U05GWTY3bXRPVTZTMmxZUFFxVVJIcXFmOTRDUTQ2RERUenRhNlBDV3VvRXFCaFRQVVZxQS14QVBNbmpvc1NkcEhlUFVHNjUtdHVpOTI5aktyd0JzYUJUNA?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "qwen4",
-      "date": "2026-12-04",
-      "company": "alibaba",
-      "title": "アリババQwen4-35B-A3Bオープンソース化",
-      "summary": "アリババがQwen4-35B-A3Bをオープンソース化、推論ごとに30億パラメータのみ活性化し、一部能力は1000億モデルに匹敵する能力を持つと発表",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydkpTNzVRbVpCd0ZJYXVfT3ZGbFZLVHRZMGxBNTVFelprempDQ182czRENGQ3SVdrTnAybVB5SGZtOElMdTR2cGdSWHRZc0dTeGVGWkxyWHNFa1F0VVhiN3VBSGctQWRTdVpfRHZpMkJqQzJ3?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "kimi-k3-1",
-      "date": "2026-10-23",
-      "company": "moonshot",
-      "title": "Moonshot AI「Kimi K3.1」リーク",
-      "summary": "Moonshot AIの新3Dコード生成AIモデル「Kimi K3.1」がリーク、その能力に注目が集まる",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VWjlkUXBESnFfbnN2Z0xYREI4TjVYMjFIZVNUWUl2aVM0TlZZMk1JZ0ROM3JvcEFVdlE0ME5nQlFnVXl1NE1VSHlQN1BlUnB0SHJZcjZpTUktbjF5NFAwNzI5SldpOTR5UFBzZFRvOFlCRGF6?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "glm-5-4",
-      "date": "2026-12-03",
-      "company": "zhipu",
-      "title": "OrcaRouter、Z.ai「GLM-5.4」API提供開始",
-      "summary": "OrcaRouterとZ.aiが最新フラッグシップモデル「GLM-5.4」のAPI提供を開始",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kbWZtOU0tc3lFMzNsLV9ydVhkTDBwd0d4eVVObHRPcHBOODZjTHhZQmhNcXF1UHM0OVNwTnBQRHlPQnJTdlFqdEdQa1NtajVscGJ2RUZpSXBnbDJSdkhoM0ZWRXpxV1J4NkE?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gpt-6-cyber",
-      "date": "2026-11-09",
-      "company": "openai",
-      "title": "OpenAIが新モデル「GPT-6 Cyber」発表",
-      "summary": "OpenAIがFirefoxの未知の脆弱性検知に特化した新モデル「GPT-6 Cyber」を発表した。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vYWE3aEtYYm9YTW9VQUVnTHczSk9oRzFJS0FLNEJ5TGFaUDBJaEExZE9nUUJZOXlibjIxTGM5ZnJWejZxWnJYeWR2RjVrSjhwbC1YN1hoSkppUmNCR2dfblVCTGNHTmJBc2c?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "claude-fable-5-2",
-      "date": "2026-11-10",
-      "company": "anthropic",
-      "title": "Anthropic、新AIモデル「Claude Fable 5.2」「Mytho",
-      "summary": "Anthropic社が新しいフラッグシップAIモデル「Claude Fable 5.2」と「Mythos 5.2」を発表。フェルマーの最終定理の形式化を30時間で達成したと報告。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54TkJqd04wSU1qVUVQVU94Q01fYTdPTlFtZ0txYWI5OV81bEl3a0RuQklZTWhjazlkejZwcGZRLVRnWVRUMG9pa2hwc0I0ZTFzQ19kM3YyUnhFejFNZlhxNdIBZkFVX3lxTFBiNlloUDhsQ1VHYUdQYk5xcldBYnhRandOUVUzZmZSQnZnbVFjNER0eDJPUW1NNi1NZm1XUncxX1JJOU90clUwMTBCRXpxZzRESzhyZEl1VFA4WEFlV1A5cnZRVFJMZw?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gemini-3-8-flash",
-      "date": "2026-09-07",
-      "company": "google",
-      "title": "GoogleとMetaのAI新モデル相次ぎリリース",
-      "summary": "GoogleがGemini 3.8 Flash、MetaがMuse Spark 1.3というAI新モデルを発表。GoogleはAI画像生成・編集ツール「Google Pics」も提供開始。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHBGanhvWkRhejFvcDVSeEhQY2VnY2o3TVYxRm4xR0FJeXB1NndIOGdYUnU4MDk1bTFkWkl1NGw5d3BxbFRtWEcyLTVLdW13aUE3ZU1OaXM0cGFJS2pxWndkRk9ocmxvdFZzZUxjZm9WbDl1aE1PWHhFb0dfRl9sWjk1ZDBEcjA3?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "qwen3-8",
-      "date": "2026-08-18",
-      "company": "alibaba",
-      "title": "Alibaba「Qwen」シリーズ新モデル発表",
-      "summary": "AlibabaのAI「Qwen」シリーズが半年で30億ダウンロードを達成し、新モデル「Qwen3.8-27B」のウェイトが公開された。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BZHJVZURnYnBvTEdfVVFyYkg1eGswQThDeUlZanNzUkVVeUZzNFlPcnE5ZHlmLUkxUmdETUxnODlmSDI4TWZxN3dvczBWbEJ1NGpadmRhajlCckhWd0pGV3lvQzZscXNaZnBuXzdKbkRYZWFPTTVlcDB3?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "kimi-k2-6",
-      "date": "2026-04-23",
-      "company": "moonshot",
-      "title": "中国Moonshot、「Kimi K2.6」公開",
-      "summary": "中国MoonshotがオープンソースのAIモデル「Kimi K2.6」を公開。視覚情報対応、長時間コーディングとAgent性能を強化",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BdkxqaE1HWkxmNWdmbExwMnJxaUFKc2pLZFNWN1QzcVUzdXlBNXRZZjloZlpkS3hFZ3RKOF9aQ1dxaGZGT29US1lXTFJrbTRuam9nSHVGN1d6ZmZzc3o0bzlqb3hVRXBKUFpXTEJBYnNsa2p1?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "glm-5-3",
-      "date": "2026-08-14",
-      "company": "zhipu",
-      "title": "中国Zhipu、オープンソース「GLM-5.3」発表 - 脆弱性検出でAnthr",
-      "summary": "中国企業ZhipuがオープンソースのAIモデル「GLM-5.3」を発表。このモデルは、Anthropicの制限付きモデルを脆弱性検出において上回ったとBigGoファイナンスが伝えている。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVmxwZXpVc21OSUx4aVl0STNnS254cW80b1hTVHhhNjlEblYySUlzZ3FpZnVzeEpPeE9oTThadTZ1ZlZGUnFKRVFOODdsNEMxbnBMV3dVOGZnOVVrZlJXd2ZOQmZveDJENUQzREpHMGQ2bnF0?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gpt-6-1-sol",
-      "date": "2026-10-01",
-      "company": "openai",
-      "title": "OpenAI、新AIモデル「GPT-6.1 Sol」発表",
-      "summary": "OpenAIが高コスト効率の新AIモデル「GPT-6.1 Sol」を発表。Astraに迫る性能を5分の1の価格で提供し、注目を集めている。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRSnVMNXZiSERZVE5oYno1aW9SOTY0eFdJUTB5bW1Lck5wY3RMX3FqUkttOXdQNVVRQkxnVXpocHY0M2NubnV3ckIxLVFXN3M1c0k3YWNXUXlWUTRpOXF1eEtmR0Q?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gemini-3-5-pro",
-      "date": "2026-07-06",
-      "company": "google",
-      "title": "Gemini 3.5 Pro発表延期",
-      "summary": "グーグルがGemini 3.5 Proの発表を7月17日に延期し、アーキテクチャを完全再構築すると発表",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yZWZ4bmVMRE9IMWxFblVZOEQ5S09FWGplUkpaaVVuSjdCYzJzTlVKaHUxT3FlTUlhYmtyWUE4WFh2ejRoZ1R0R19Ld2hRbk5FMEJUREExTXFTVTlLaEVFZUpxeXc3TWZUVG9EUkYyQTJvY3Fj?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "deepseek-v3-2",
-      "date": "2025-12-04",
-      "company": "deepseek",
-      "title": "DeepSeek-V3.2 発表",
-      "summary": "中国DeepSeekがエージェント向け推論ファーストモデルとしてGPT-5級と評価される「DeepSeek-V3.2」をオープンウェイト公開。また、Gemini 3.0 Pro並みの性能を持つ「Speciale」も同時発表。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FZbmNvblN5YUpzUDRiWkdpWGlKbnhVNlJPdEZocHh0M0JfUGF3U2FOd1Nsa3lxNENpZlVsajdNOTJYY0pjR2hGcWl6c09UM09rZGwtYUtqdlhPU3VndmtWSjVYMzBxTENRY05JcXBKMk1MZGwyX1BzV1QtU2JSYUtRWkdZRllFc3c?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "qwen-3-8",
-      "date": "2026-08-03",
-      "company": "alibaba",
-      "title": "アリババ、最新モデル「Qwen 3.8-Max」公開",
-      "summary": "アリババが中国AIの躍進を象徴する最新モデル「Qwen 3.8-Max」を公開したことを伝える記事",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE43MmJSNVFaUmNkZ2p5Q2pENTZkU3NEeVJBZmZSU3Fqc2VfMHlKS05fQ1QyYWlDNjhpbUp3d2ZEUWM1cU92M0pFM2JEUTBEOVpVWFRzUGNFTUtQU1AtMjM0bWU3YTNVS3BJN0NyLWV1alYwMkxrRGZF?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "kimi-k2-5",
-      "date": "2026-01-29",
-      "company": "moonshot",
-      "title": "Moonshot AI「Kimi K2.5」発表",
-      "summary": "Moonshot AIがオープンソース推論モデル「Kimi K2.5」を公開された。中国AIテックによるオープンソースモデルの相次ぎ発表の一つ。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUWUzOVAtdllSYnFWeEt6TWMxMnA5cGhKakppT0lLaVNwdHNpa2tvOERmVmJIODZjM2JkOWxlSVRFY0ZlTjY2VmNGaUJMWEdudF9ZdUE2NEVMUDJxYVI4OENyNTdoYWRQYWFFR3hfeTA1UDhzYU81SzRybng0ODRLREdjM1pjY191UXhtVEJ4d0NQdjVRcFJB?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "glm-5-5",
-      "date": "2026-10-06",
-      "company": "zhipu",
-      "title": "GLM-5.5の発表",
-      "summary": "GLM-5.5というAIモデルがPasquale Pillitteriによってリークされ、Mythos 5.1とGPT-6 Astraを上回る性能が主張されている",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1obGg3RkNKOGJuUDJVSWlOX2pOT1M0UEZCdzRlc3lhbXdDRG45Q3BBSEFqeV9FZ01MVHdXOGUwbGlEUjYwVlVPVWVIdkx2VzBYdDQ4MXpsUUhERV9DVGtpcG1INEM3ZVlfcy1Sa3NyM09qSWNjRzA5TzZ3?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gpt-6-3-astra",
-      "date": "2026-12-12",
-      "company": "openai",
-      "title": "OpenAIが「GPT-6.3 Astra」発表",
-      "summary": "OpenAIがAIモデル「GPT-6.3 Astra」を発表したことを伝える記事。アルトマンCEOが「我々は復活した」と宣言したことがポイント。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycm0wU1BNQjE2UEhDTFhCT29JR3RIUU1nOUV2S2hYWmdQRnlTTi1iRTVyMWYwWHlRbTh4clNvRWxwWVZKQmFrYk92aThUUHh1Z0ZvMXRqQkVpWklsSzVPQ0hFRFA3dmwwSWdCRnFBSFhpUlJjNVhlRHZLYk50YUE?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "claude-opus-5-5",
-      "date": "2026-09-23",
-      "company": "anthropic",
-      "title": "Anthropicが「Claude Opus 5.5」を発表",
-      "summary": "AnthropicがAIモデル「Claude Opus 5.5」を発表。Opus 5と比較してコスト40％減、30％以上高速化し、コーディング性能も向上",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NOWt3UWhiX01xSFBXWFFxWEM3LVhGTVVNaTFOZEtOVnZZejBYTkY3c1BHT1ZPc3ljc1VIV09GQjdzaTZVajEzbm1BUFdJZmFKdlJOcXlXQmFwOXkyWTFYOA?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gemini-3-7-flash",
-      "date": "2026-08-14",
-      "company": "google",
-      "title": "Google、「Gemini 3.7 Flash」を発表",
-      "summary": "GoogleがAIモデル「Gemini 3.7 Flash」をわずか3週間で発表、性能アップと年末までの半額提供を告知",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ydUVLQVJtcjJkX2xmY0ppOFZQVl9FRFhSTWEyS242ZG1vYmlaREVkLW55OGJTTzVNV1R2UTFFLWVmU21KUVNKeEkxZXNBM1JmSENLYW81QzdWSmJZaDhJd0hwNXFrdUlF?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "deepseek-v3-1",
-      "date": "2025-08-28",
-      "company": "deepseek",
-      "title": "新AIモデル「DeepSeek-V3.1」登場",
-      "summary": "8400億トークンで強化された思考と即答を両搭載する新しいAIモデル。より長い文章に対応。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE8tT1MxUUhDVURFUlZhdXFJNTM3Mm5STFpia2tSZFgteXJFTFpPSGRzVDdNV25oMGFudXZ1VUtCWHNCTC15UmtHaU1QUmdvZGpHWGpueTFKWHVFdG9QTEUzcElIckxlV2hWQzJrWjhrbWF0Zw?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "qwen3-7",
-      "date": "2026-05-21",
-      "company": "alibaba",
-      "title": "Alibabaが「Qwen3.7-Max」を発表",
-      "summary": "AlibabaがAIエージェント向け新モデル「Qwen3.7-Max」を発表、35時間の自律作業と1000回超のツール呼び出しに対応",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93R1lrUDhGY1k0czE0ZXJSazR3MnRlOW16Njk4cnZ2S1JIcmlFQkduVkh5bHJpSDlwaXRBS3JYT1lvdjNpLU5uanowNlVGRU1lSWoxLUd6UQ?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "gpt-6-1-terra",
-      "date": "2026-11-01",
-      "company": "openai",
-      "title": "OpenAIが「GPT-6.1 Terra」を発表",
-      "summary": "OpenAIが新しい大規模言語モデル「GPT-6.1 Terra」を発表した。Googleの「Gemini 4 Carbon」と同時期に発表されたこのモデルは、API料金が従来の半額となり、注目を集めている。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5naEt0OTBicUdhQUxHQmtRQmgtOTlqSVZ2NkpCcmdDODFldFNkUkpjX21fYVdkMXM1cHFEWk53a3IzM0RHRlBsVjRoR3JSTlNRcE1HU25EUzEzbjRUNzJLQjdGV1p6MzhRODNrYlpPMNIBaEFVX3lxTE5VOG5OVzkxWUFkVDVIa1R0V2FocXY4dWg2TW82X3JlZkNkY3Y2Z3g0QUIzZXFqSEhkaHVfbGtJZFFDRXVMVzZhMW1Jc3pUbXRaY1RoY2tYUEowVHh5VXRKb3kwQjNLeEk3?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
-    },
-    {
-      "id": "qwen-2-5",
-      "date": "2024-09-25",
-      "company": "alibaba",
-      "title": "アリババクラウド、オープンソース新LLM「Qwen 2.5」公開",
-      "summary": "アリババクラウドがオープンソースの大規模言語モデル「Qwen 2.5」を公開。100種類のモデルで29以上の言語に対応。",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sZVZlNkRSc0I2TW9EY1NZNXZrNW9kWFhkYlgxZDJNbkZXYmJ4aFNvUHBqTHlvNC1mWGRv?oc=5"
-      ],
-      "drafted_by": "sarashina2.2-3b"
     }
   ]
 }

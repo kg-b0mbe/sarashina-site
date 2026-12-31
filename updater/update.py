@@ -266,8 +266,15 @@ WORLD_QUERIES = {
 }
 
 
+def world_generation(key):
+    """モデル名から世代を取り出す。例：「GPT-6.1 Sol」→「GPT-6」、「Claude Opus 5.5」→「Claude Opus 5」"""
+    m = re.match(r"(.*?\d+)", key)
+    return m.group(1) if m else key
+
+
 def collect_world(events_doc, state):
-    """海外の主要モデル発表。タイトルからモデル名を取り出し、既に載っているものは除く。"""
+    """海外の主要モデル発表。年譜には影響の大きい発表だけを載せるので、提案するのは新しい世代（小数点のない番号）だけ。
+    「GPT-6.1」「Gemini 3.7 Flash」のような小さな更新や、年譜にもう載っている世代の派生は提案しない。"""
     existing = " ".join(w["title"] for w in events_doc.get("world", []))
     seen_keys = set(state["world_keys"])
     picks = []
@@ -279,6 +286,8 @@ def collect_world(events_doc, state):
             key = m.group(0).strip()
             if key in existing or key in seen_keys or it["link"] in state["urls"]:
                 continue
+            if re.search(r"\d+\.\d+", key) or world_generation(key) in existing:
+                continue  # 小さな更新、または載っている世代の派生
             picks.append({**it, "company": company, "key": key})
             seen_keys.add(key)
             break  # 1社につき1回1件まで

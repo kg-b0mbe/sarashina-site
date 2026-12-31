@@ -30,6 +30,10 @@
 .ev.k-china h3 { font-family: var(--mincho); font-weight: 600; font-size: 14px; color: var(--sub); }
 .ev.k-china p { color: var(--sub); font-size: 13px; }
 .ev.k-china .type { color: var(--c-china); }
+.ev.k-japan { --c: var(--c-japan); border-left-style: dotted; }
+.ev.k-japan h3 { font-family: var(--mincho); font-weight: 600; font-size: 14px; color: var(--sub); }
+.ev.k-japan p { color: var(--sub); font-size: 13px; }
+.ev.k-japan .type { color: var(--suou); }
 .ev.hl { border-left-width: 6px; background: linear-gradient(90deg, rgba(180,134,46,.12), rgba(180,134,46,0) 85%); padding: 12px 14px 18px 18px; margin: 6px 0 18px; }
 .ev.hl h3 { font-size: 22px; }
 .ev.hl .lead { font-size: 15px; margin: 2px 0 10px; }
@@ -59,7 +63,8 @@
       <button class="opt" data-v="events" aria-pressed="false">主な出来事だけ</button>
     </div>
     <div class="filter-row">
-      <span class="label">海外</span>
+      <span class="label">ほかの動き</span>
+      <button class="opt" id="f-japan" aria-pressed="true">国内の動き</button>
       <button class="opt" id="f-world" aria-pressed="true">米国の動き</button>
       <button class="opt" id="f-china" aria-pressed="true">中国の動き</button>
     </div>
@@ -73,13 +78,15 @@
       <span style="--c: var(--c-release)">モデル発表</span>
       <span style="--c: var(--c-service)">サービス</span>
       <span style="--c: var(--c-hf)">Hugging Faceで公開</span>
+      <span style="--c: var(--c-japan)">国内の動き</span>
       <span style="--c: var(--c-world)">米国の動き</span>
       <span style="--c: var(--c-china)">中国の動き</span>
     </div>
   </div>
   <div id="timeline"></div>
   <p class="note">
-    海外の動きの日付は、各社の現地時間での発表日です。中国の動きは、DeepSeek・アリババ（Qwen）・Moonshot AI（Kimi）・Z.ai（GLM）の主な公開を載せています。<br>
+    Sarashina以外の動きは、全体の流れがわかるように、影響の大きかった発表だけにしぼっています。国内の動きは、日本語のLLMがどう育ってきたかを知るために、LLM-jp（国立情報学研究所）・PLaMo（Preferred Networks）・tsuzumi（NTT）などの主な公開を載せています。<br>
+    海外の動きの日付は、各社の現地時間での発表日です。中国の動きは、DeepSeek・アリババ（Qwen）・Moonshot AI（Kimi）・Z.ai（GLM）の主な公開です。<br>
     モデル名を押すと、モデル目録の該当箇所に移ります。
   </p>
 </main>
@@ -93,9 +100,12 @@
   DATA.models.forEach(function (m) { byId[m.id] = m; });
   var TYPE = { company: '会社', release: 'モデル発表', service: 'サービス', milestone: '節目', hf: 'Hugging Faceで公開' };
   var COMPANY = { openai: 'OpenAI', anthropic: 'Anthropic', google: 'Google',
-    deepseek: 'DeepSeek', alibaba: 'Alibaba（Qwen）', moonshot: 'Moonshot AI（Kimi）', zhipu: 'Z.ai（GLM）' };
+    deepseek: 'DeepSeek', alibaba: 'Alibaba（Qwen）', moonshot: 'Moonshot AI（Kimi）', zhipu: 'Z.ai（GLM）',
+    nii: '国立情報学研究所（LLM-jp）', swallow: '東京科学大学・産総研（Swallow）', ntt: 'NTT（tsuzumi）', elyza: 'ELYZA',
+    pfn: 'Preferred Networks（PLaMo）', digital: 'デジタル庁' };
+  var JAPAN = { nii: 1, swallow: 1, ntt: 1, elyza: 1, pfn: 1, digital: 1 };
   var CHINA = { deepseek: 1, alibaba: 1, moonshot: 1, zhipu: 1 };
-  var state = { scope: 'all', order: 'asc', world: true, china: true };
+  var state = { scope: 'all', order: 'asc', world: true, china: true, japan: true };
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -108,7 +118,7 @@
       sources: e.sources, drafted_by: e.drafted_by };
   });
   (DATA.world || []).forEach(function (w) {
-    items.push({ date: w.date, kind: CHINA[w.company] ? 'china' : 'world', company: w.company, title: w.title, summary: w.summary,
+    items.push({ date: w.date, kind: JAPAN[w.company] ? 'japan' : CHINA[w.company] ? 'china' : 'world', company: w.company, title: w.title, summary: w.summary,
       models: [], sources: w.sources, drafted_by: w.drafted_by });
   });
   // 「Sarashinaサービス」無償ベータ版：その後このサービスに加わったモデルを、この出来事の中にまとめて見せる
@@ -142,6 +152,7 @@
     var list = items.filter(function (it) {
       if (it.kind === 'world') return state.world;
       if (it.kind === 'china') return state.china;
+      if (it.kind === 'japan') return state.japan;
       return state.scope === 'all' || it.kind !== 'hf';
     });
     list.sort(function (a, b) {
@@ -156,7 +167,7 @@
     });
     document.getElementById('timeline').innerHTML = years.map(function (g) {
       return '<section class="year"><div class="year-num">' + g.y + '</div><div>' + g.items.map(function (it) {
-        var type = (it.kind === 'world' || it.kind === 'china') ? COMPANY[it.company] : TYPE[it.kind];
+        var type = (it.kind === 'world' || it.kind === 'china' || it.kind === 'japan') ? COMPANY[it.company] : TYPE[it.kind];
         var hl = SVC && it.id === SVC.id, svc = !hl && it.date > (SVC ? SVC.date : '9') && it.models.some(function (id) { return onSvc[id]; });
         return '<div class="ev k-' + it.kind + (hl ? ' hl' : '') + '"' + (hl ? ' id="sarashina-service"' : '') + '>' +
           '<div class="meta"><span>' + fmtDate(it.date) + '</span><span class="type">' + esc(hl ? '節目・サービス' : type) + '</span>' + (svc ? '<span class="svc">Sarashinaサービスで公開</span>' : '') +
@@ -188,6 +199,8 @@
   group('f-scope', 'scope'); group('f-order', 'order');
   var wb = document.getElementById('f-world');
   wb.addEventListener('click', function () { state.world = !state.world; wb.setAttribute('aria-pressed', String(state.world)); render(); });
+  var jb = document.getElementById('f-japan');
+  jb.addEventListener('click', function () { state.japan = !state.japan; jb.setAttribute('aria-pressed', String(state.japan)); render(); });
   var cb = document.getElementById('f-china');
   cb.addEventListener('click', function () { state.china = !state.china; cb.setAttribute('aria-pressed', String(state.china)); render(); });
   document.getElementById('updated').textContent = DATA.updated_at;

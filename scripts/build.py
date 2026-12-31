@@ -110,7 +110,8 @@ def validate_papers(doc, model_ids):
             errors.append(f"{where}: リンクと出典は https:// で、出典は最低1つ必要です")
     return errors
 EVENT_KINDS = {"company", "release", "service", "milestone"}
-COMPANIES = {"openai", "anthropic", "google", "deepseek", "alibaba", "moonshot", "zhipu"}  # 後ろ4つは中国
+COMPANIES = {"openai", "anthropic", "google", "deepseek", "alibaba", "moonshot", "zhipu",  # 後ろ4つは中国
+             "nii", "swallow", "ntt", "elyza", "pfn", "digital"}  # 国内（Sarashina以外）
 
 KINDS = {"base", "instruct", "thinking", "vision", "ocr", "tts", "asr",
          "embedding", "rerank", "guard", "translate"}
@@ -388,7 +389,7 @@ def main():
             (OUT_DIR / "img" / f.name).write_bytes(f.read_bytes())
     # 茶話のページが、開いたまま新しい会話を読み込むためのファイル
     (OUT_DIR / "chat.json").write_text(json.dumps(chat, ensure_ascii=False), encoding="utf-8")
-    print(f"OK: {len(doc['models'])}モデル・{len(ev['events'])}件の出来事・{len(ev.get('world', []))}件の海外の動き・"
+    print(f"OK: {len(doc['models'])}モデル・{len(ev['events'])}件の出来事・{len(ev.get('world', []))}件のほかの動き・"
           f"{len(papers['papers'])}本の論文・{len(kokusan['rounds'])}番の歌合 → docs/")
 
 

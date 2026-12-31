@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2027-01-01",
   "field_notes": {
     "date": "発表日・提供開始日。YYYY-MM-DD か YYYY-MM。",
     "kind": "company=会社・体制 / release=モデル公開 / service=サービス・API提供 / milestone=その他の節目",
@@ -461,6 +461,17 @@
       "sources": [
         "https://openai.com/ja-JP/index/gpt-6-astra/"
       ]
+    },
+    {
+      "id": "claude-opus-5",
+      "date": "2026-07-25",
+      "company": "anthropic",
+      "title": "Anthropicが「Claude Opus 5」を発表",
+      "summary": "Anthropicが新AIモデル「Claude Opus 5」を発表、Fable5に匹敵する性能を半額で提供",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FaTZsbU9ZM1o3V0hQWEZJa1pSRTNhZ1dER1FWZnhvTk9yelRzZVQtZVhpVkFTa28zcmJyaWpEZXlOdU1fU1o2bXFmZWtyMUxnRXU0?oc=5"
+      ],
+      "drafted_by": "sarashina2.2-3b"
     }
   ]
 }

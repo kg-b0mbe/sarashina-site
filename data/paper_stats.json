@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26",
+  "fetched_at": "2027-01-01",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
     "arxiv-2304.13913": {
@@ -15,7 +15,7 @@
       "matched_by": "title"
     },
     "jmteb": {
-      "citations": 2,
+      "citations": 3,
       "influential": 0,
       "s2_url": "https://www.semanticscholar.org/paper/19eaeab07caaf3793297f3662022d8c196739a93",
       "matched_by": "title"
@@ -39,7 +39,7 @@
       "matched_by": "title"
     },
     "persona-dpo": {
-      "citations": 11,
+      "citations": 12,
       "influential": 0,
       "s2_url": "https://www.semanticscholar.org/paper/50859f5e573f5e8297a814f3e793de7beb7ed350",
       "matched_by": "title"

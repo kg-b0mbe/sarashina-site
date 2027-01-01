@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01",
+  "fetched_at": "2027-01-02",
   "source": "Semantic Scholar Academic Graph API",
   "papers": {
     "arxiv-2304.13913": {
@@ -33,7 +33,7 @@
       "matched_by": "title"
     },
     "mergeprint": {
-      "citations": 17,
+      "citations": 18,
       "influential": 0,
       "s2_url": "https://www.semanticscholar.org/paper/f7b6508268b576f406c8b14a58be987335c4ac19",
       "matched_by": "title"
